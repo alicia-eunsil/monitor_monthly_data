@@ -315,22 +315,36 @@ def normalize_records(
     config: DatasetConfig,
     records: list[Dict],
     region_scope: str = "province",
+    *,
+    reject_conflicting_duplicates: bool = False,
 ) -> pd.DataFrame:
     if not records:
         return pd.DataFrame()
 
     df = pd.DataFrame(records)
+    if reject_conflicting_duplicates:
+        df = df.rename(columns={
+            column: f"{column}_CD" for column in df.columns
+            if re.fullmatch(r"C\d+", column)
+            and f"{column}_CD" not in df.columns
+            and f"{column}_OBJ_CD" not in df.columns
+        })
     value_col = _pick_first(df.columns, ["DT", "DATA_VALUE", "VALUE"])
     period_col = _pick_first(df.columns, ["PRD_DE", "PRDDE"])
     indicator_id_col = _pick_first(df.columns, ["ITM_ID", "ITMID"])
     indicator_nm_col = _pick_first(df.columns, ["ITM_NM", "ITMNM"])
     unit_col = _pick_first(df.columns, ["UNIT_NM", "UNITNM"])
     name_dims, code_dims = _dimension_columns(df)
+    if reject_conflicting_duplicates:
+        name_dims = [
+            col for col in name_dims
+            if not col.endswith("_OBJ_NM") or f"C{_dim_no(col)}_NM" not in name_dims
+        ]
 
     region_candidates = TARGET_REGIONS
     if region_scope == "gyeonggi31":
         region_candidates = GYEONGGI_SIGUNGU + list(GYEONGGI_DISTRICT_TO_CITY.keys()) + ["경기도"]
-    region_name_col = _select_region_column(
+    region_name_col = ("C1_NM" if reject_conflicting_duplicates and "C1_NM" in name_dims else None) or _select_region_column(
         df,
         name_dims,
         code_dims,
@@ -355,6 +369,18 @@ def normalize_records(
             if category_name_col:
                 category_code_col = _matching_code_col(category_name_col, code_dims)
 
+    unit_values = df[unit_col].fillna("").astype(str).str.strip() if unit_col else pd.Series("", index=df.index)
+    indicator_names = df[indicator_nm_col].fillna("").astype(str).str.strip() if indicator_nm_col else pd.Series("", index=df.index)
+    if reject_conflicting_duplicates:
+        unit_suffix = indicator_names.str.extract(r"\s*\((천명|명|%|％)\)\s*$", expand=False)
+        unit_values = unit_suffix.where(unit_suffix.notna(), unit_values).fillna("")
+        indicator_names = indicator_names.str.replace(r"\s*\((천명|명|%|％)\)\s*$", "", regex=True)
+        if config.prd_se == "H" and indicator_id_col:
+            rse = df[indicator_id_col].astype(str).isin(
+                {"T9", "T10"} if config.key == "activity" else {"T2"} if config.key in {"industry", "occupation"} else set()
+            )
+            unit_values = unit_values.mask(rse & unit_values.eq(""), "%")
+
     out = pd.DataFrame(
         {
             "dataset_key": config.key,
@@ -362,11 +388,11 @@ def normalize_records(
             "prd_se": config.prd_se,
             "period": df[period_col].astype(str).map(lambda x: _to_timestamp(x, config.prd_se)) if period_col else pd.NaT,
             "value": df[value_col].map(_to_float) if value_col else np.nan,
-            "unit": df[unit_col].astype(str).str.strip() if unit_col else "",
+            "unit": unit_values,
             "region_code": df[region_code_col].astype(str).str.strip() if region_code_col else "",
             "region_name": df[region_name_col].astype(str).str.strip() if region_name_col else "",
             "indicator_code": df[indicator_id_col].astype(str).str.strip() if indicator_id_col else "",
-            "indicator_name": df[indicator_nm_col].astype(str).str.strip() if indicator_nm_col else "",
+            "indicator_name": indicator_names,
             "category_code": (
                 category_code_series.astype(str).str.strip()
                 if category_code_series is not None
@@ -383,12 +409,19 @@ def normalize_records(
     out["raw_region_name"] = out["region_name"].astype(str)
     out["region_name"] = out["region_name"].replace({"계": "전국", "합계": "전국"})
     out.loc[out["region_code"].astype(str).str.strip() == "00", "region_name"] = "전국"
-    out["region_name"] = out["region_name"].map(canonical_region)
+    if reject_conflicting_duplicates and region_scope == "province":
+        province_names = {pattern: name for name, patterns in REGION_PATTERNS.items() for pattern in patterns}
+        province_names["전북특별자치도"] = "전라북도"
+        province_names["전남광주통합특별시"] = "전남광주통합특별시"
+        out["region_name"] = out["region_name"].str.replace(r"\s+", "", regex=True).map(province_names)
+    else:
+        out["region_name"] = out["region_name"].map(canonical_region)
     out["indicator_name"] = out["indicator_name"].replace("", pd.NA).fillna(out["indicator_code"])
     out["indicator_name"] = out["indicator_name"].replace("", "값")
     if region_scope == "province":
-        province_filtered = out[out["region_name"].isin(TARGET_REGIONS)].copy()
-        if province_filtered.empty and not out.empty:
+        allowed_regions = [*TARGET_REGIONS, "전남광주통합특별시"] if reject_conflicting_duplicates else TARGET_REGIONS
+        province_filtered = out[out["region_name"].isin(allowed_regions)].copy()
+        if province_filtered.empty and not out.empty and not reject_conflicting_duplicates:
             out["_compact_region_name"] = out["raw_region_name"].astype(str).map(_compact_text)
             matched_frames = []
             for canonical, patterns in REGION_PATTERNS.items():
@@ -453,16 +486,13 @@ def normalize_records(
     out["period"] = pd.to_datetime(out["period"], errors="coerce")
     out = out.dropna(subset=["period", "value"])
     out = out.sort_values(["region_name", "indicator_name", "category_name", "period"])
-    out = out.drop_duplicates(
-        subset=[
-            "dataset_key",
-            "region_name",
-            "indicator_name",
-            "category_name",
-            "period",
-        ],
-        keep="last",
-    )
+    series_keys = ["dataset_key", "region_name", "indicator_name", "category_name", "period"]
+    if reject_conflicting_duplicates:
+        duplicates = out[out.duplicated(series_keys, keep=False)]
+        distinct = duplicates.drop_duplicates(series_keys + ["value", "unit"])
+        if distinct.duplicated(series_keys).any():
+            raise ValueError("conflicting_duplicate_observations")
+    out = out.drop_duplicates(subset=series_keys, keep="last")
     out["period_yyyymm"] = out["period"].dt.strftime("%Y%m")
     out = out.drop(columns=["raw_region_name"], errors="ignore")
     return out

@@ -389,7 +389,7 @@ def _get_cached_events(event_source: pd.DataFrame, scope_tag: str) -> pd.DataFra
 
 def _get_sigungu_rate_comparison(df: pd.DataFrame, regions: List[str]) -> pd.DataFrame:
     cache = st.session_state.setdefault("_sigungu_rate_comparison_cache", {})
-    key = (_frame_signature(df), tuple(regions))
+    key = ("calendar-yoy-v1", _frame_signature(df), tuple(regions))
     if key in cache:
         return cache[key]
 
@@ -401,6 +401,10 @@ def _get_sigungu_rate_comparison(df: pd.DataFrame, regions: List[str]) -> pd.Dat
         row: Dict[str, object] = {
             "시군": region,
             "기준": _fmt_period(meta.get("latest_period"), str(meta.get("prd_se", "H"))),
+            "비교 기준": (
+                f"{_fmt_period(meta.get('prev_period'), str(meta.get('prd_se', 'H')))} → "
+                f"{_fmt_period(meta.get('latest_period'), str(meta.get('prd_se', 'H')))}"
+            ),
         }
         for _, factor in factor_df.iterrows():
             rate_name = str(factor.get("지표", "")).strip()
@@ -429,11 +433,11 @@ def _get_sigungu_rate_comparison(df: pd.DataFrame, regions: List[str]) -> pd.Dat
                 driver_summary = "원인 확인 불가"
             elif abs(float(numerator_effect)) >= abs(float(denominator_effect)):
                 delta_direction = "증가" if float(numerator_delta) > 0 else "감소" if float(numerator_delta) < 0 else "보합"
-                driver_summary = f"{numerator_name} {delta_direction} 영향"
+                driver_summary = f"{numerator_name} {delta_direction}"
             else:
                 delta_direction = "증가" if float(denominator_delta) > 0 else "감소" if float(denominator_delta) < 0 else "보합"
-                driver_summary = f"{denominator_name} {delta_direction} 영향"
-            row[f"{rate_name} 요약"] = f"{rate_direction} · {driver_summary}"
+                driver_summary = f"{denominator_name} {delta_direction}"
+            row[f"{rate_name} 요약"] = f"전년동기 대비 {rate_direction} · 주된 요인: {driver_summary}"
         rows.append(row)
 
     result = pd.DataFrame(rows)
@@ -676,7 +680,7 @@ def _render_current_level_summary(df: pd.DataFrame, region: str, labels: Dict[st
                 sub = (
                     f"{delta_text}<br>"
                     "<span style='font-size:0.84rem;font-weight:500;line-height:1.35;'>"
-                    "(전년동월대비)</span>"
+                    f"({labels.get('yoy', '전년동월')}대비)</span>"
                 )
             else:
                 sub = ""
@@ -748,8 +752,8 @@ def _render_sigungu_comparison_summary(df: pd.DataFrame, regions: List[str]) -> 
     with metric_cols[2]:
         _card("분모 영향 우세", f"{int(denominator_led.sum())}곳", "두 지표 중 하나 이상", keep_empty_slots=True)
     with metric_cols[3]:
-        latest_label = str(comparison["기준"].dropna().iloc[0]) if not comparison["기준"].dropna().empty else "-"
-        _card("비교 기준", latest_label, f"분석 가능 {len(comparison)}개 시군", keep_empty_slots=True)
+        comparison_label = str(comparison["비교 기준"].dropna().iloc[0]) if not comparison["비교 기준"].dropna().empty else "-"
+        _card("전년동기 비교", comparison_label, f"분석 가능 {len(comparison)}개 시군", keep_empty_slots=True)
 
     filter_col, sort_col = st.columns(2)
     with filter_col:
@@ -791,7 +795,7 @@ def _render_sigungu_comparison_summary(df: pd.DataFrame, regions: List[str]) -> 
     view = view.reset_index(drop=True)
 
     st.markdown("##### 시군 종합표")
-    st.caption("표의 행을 선택하면 ‘선택 시군 상세’ 탭의 지역이 함께 변경됩니다.")
+    st.caption("모든 증감과 영향은 전년 같은 반기 기준입니다. 표의 행을 선택하면 ‘선택 시군 상세’ 탭의 지역도 변경됩니다.")
     display_columns = [
         "시군",
         "고용률 증감(%p)",
@@ -802,7 +806,7 @@ def _render_sigungu_comparison_summary(df: pd.DataFrame, regions: List[str]) -> 
         "실업률 요약",
         "실업자 영향(%p)",
         "경제활동인구 영향(%p)",
-        "기준",
+        "비교 기준",
     ]
     table_event = st.dataframe(
         view[display_columns],

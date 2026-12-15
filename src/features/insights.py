@@ -1,7 +1,6 @@
 ﻿from typing import Any, Callable, Dict, List, Optional
 from uuid import uuid4
 
-import altair as alt
 import numpy as np
 import pandas as pd
 import streamlit as st
@@ -221,12 +220,11 @@ def pick_employment_indicator(indicators: List[str]) -> str:
 
 def find_prev_period(periods: List[pd.Timestamp], latest: pd.Timestamp, lag: int) -> Optional[pd.Timestamp]:
     sorted_periods = sorted(pd.to_datetime(periods).dropna().tolist())
-    if latest not in sorted_periods:
-        return None
-    idx = sorted_periods.index(latest)
-    if idx < lag:
-        return None
-    return pd.Timestamp(sorted_periods[idx - lag])
+    target_period = pd.Timestamp(latest) - pd.DateOffset(years=1)
+    for period in sorted_periods:
+        if pd.Timestamp(period) == target_period:
+            return pd.Timestamp(period)
+    return None
 
 
 def _filter_decomposition_categories(view_df: pd.DataFrame, dataset_key: str) -> pd.DataFrame:
@@ -488,7 +486,7 @@ def build_activity_snapshot(df: pd.DataFrame, region: str, lag: int) -> tuple[pd
     latest_period = pd.Timestamp(periods[-1])
     prev_period = find_prev_period(periods, latest_period, lag)
     if prev_period is None:
-        meta["message"] = "전년 비교 가능한 시점이 부족합니다."
+        meta["message"] = "전년동기 비교가 가능한 같은 반기 데이터가 없습니다."
         return pd.DataFrame(), meta
 
     base["norm_indicator"] = base["indicator_name"].apply(norm_indicator_name)
@@ -1225,6 +1223,8 @@ def render_ai_insights(
     selected_month: Optional[str] = None,
     show_ai: bool = True,
 ) -> None:
+    import altair as alt
+
     analysis_df = source_df if isinstance(source_df, pd.DataFrame) and not source_df.empty else df
     region = ""
     base_region = "전국"

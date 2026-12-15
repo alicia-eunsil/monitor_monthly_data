@@ -1,0 +1,4604 @@
+{
+  "schema_version": 1,
+  "mode": "all_datasets",
+  "datasets": {
+    "province/activity": {
+      "scope": "province",
+      "dataset": "activity",
+      "title": "경제활동인구현황",
+      "org_id": "101",
+      "table_id": "DT_1DA7004S",
+      "source_url": "https://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=DT_1DA7004S",
+      "frequency": "M",
+      "status": "success",
+      "data_changed": true,
+      "row_count": 51599,
+      "last_attempt_at": "2026-12-15T01:16:14+00:00",
+      "last_success_at": "2026-12-15T01:16:14+00:00",
+      "last_data_change_at": "2026-12-15T01:16:14+00:00",
+      "first_period": "1999-06",
+      "latest_period": "2026-10",
+      "files": [
+        {
+          "path": "datasets/province/activity/history/1999.csv",
+          "kind": "history",
+          "rows": 1071,
+          "bytes": 134885,
+          "sha256": "f37d42e8df67364de4c3c6834b70238f28973a66477de5819e853995211fa3e7"
+        },
+        {
+          "path": "datasets/province/activity/history/2000.csv",
+          "kind": "history",
+          "rows": 1836,
+          "bytes": 387366,
+          "sha256": "15cb200cedb6c016102762c5b9be63b2079c1fa8a6b60b50832a5b1aaf5b9321"
+        },
+        {
+          "path": "datasets/province/activity/history/2001.csv",
+          "kind": "history",
+          "rows": 1838,
+          "bytes": 439748,
+          "sha256": "d8b8bddcfebd8fa1f495acc29ca46b01bc0bbeca18786da774041d7822334375"
+        },
+        {
+          "path": "datasets/province/activity/history/2002.csv",
+          "kind": "history",
+          "rows": 1836,
+          "bytes": 440675,
+          "sha256": "e127d9967768872927b663809826178b482767c8801c06f974bbd27e9cc567ca"
+        },
+        {
+          "path": "datasets/province/activity/history/2003.csv",
+          "kind": "history",
+          "rows": 1836,
+          "bytes": 440978,
+          "sha256": "fd73446036568774a00919359357a6efb7429fd12f83537fe2c295485194eaa3"
+        },
+        {
+          "path": "datasets/province/activity/history/2004.csv",
+          "kind": "history",
+          "rows": 1836,
+          "bytes": 440243,
+          "sha256": "6e0cc771f065b100228656db9ef6e55d881655f25b629850a4ea09c070d04bee"
+        },
+        {
+          "path": "datasets/province/activity/history/2005.csv",
+          "kind": "history",
+          "rows": 1836,
+          "bytes": 440895,
+          "sha256": "d4bdf9502c244aecf5140d7ded5b268de29b92574e722e2d7b3b2a454ce237f0"
+        },
+        {
+          "path": "datasets/province/activity/history/2006.csv",
+          "kind": "history",
+          "rows": 1836,
+          "bytes": 440487,
+          "sha256": "254c938c55198a192282e23890071747a836914ada6ce66b53d6a721ac0c0cd7"
+        },
+        {
+          "path": "datasets/province/activity/history/2007.csv",
+          "kind": "history",
+          "rows": 1836,
+          "bytes": 439748,
+          "sha256": "a3b6da96177155f5ba09813d98f758a3f5a6271183fe9f328727991ed3a8a2d2"
+        },
+        {
+          "path": "datasets/province/activity/history/2008.csv",
+          "kind": "history",
+          "rows": 1836,
+          "bytes": 439976,
+          "sha256": "6686b5870cbdbfdfa5db183675e10e1eb9a691c0e1a76de26ed6d82512f03580"
+        },
+        {
+          "path": "datasets/province/activity/history/2009.csv",
+          "kind": "history",
+          "rows": 1836,
+          "bytes": 439924,
+          "sha256": "42a2b0c000e10ff9fb9d7cdc0969f3c436fee942aa4ed9232ab8ab8518a050e4"
+        },
+        {
+          "path": "datasets/province/activity/history/2010.csv",
+          "kind": "history",
+          "rows": 1836,
+          "bytes": 437964,
+          "sha256": "5dc30a0f5380268a1f0b968b1b0b87479ec7fa3a44b89422618d8f49369e0bab"
+        },
+        {
+          "path": "datasets/province/activity/history/2011.csv",
+          "kind": "history",
+          "rows": 1836,
+          "bytes": 437378,
+          "sha256": "15f6e9ad6596109261aa9d47d8d90e0dd04a8736386c1c997e5fa3665eb71e59"
+        },
+        {
+          "path": "datasets/province/activity/history/2012.csv",
+          "kind": "history",
+          "rows": 1836,
+          "bytes": 439201,
+          "sha256": "2a02fa689198d94fabb61458ed6a316a6c645f2f1ec815c9f1e3b6e8a6142052"
+        },
+        {
+          "path": "datasets/province/activity/history/2013.csv",
+          "kind": "history",
+          "rows": 1836,
+          "bytes": 436853,
+          "sha256": "83b6b1d3861be5995e8c2341d9e9f87280f10e214b4a43c953d13cd46fa4376f"
+        },
+        {
+          "path": "datasets/province/activity/history/2014.csv",
+          "kind": "history",
+          "rows": 1836,
+          "bytes": 436766,
+          "sha256": "26391d8868045a241e67db7967db818416a726e46b68107d391c6e7e1f2b3b2e"
+        },
+        {
+          "path": "datasets/province/activity/history/2015.csv",
+          "kind": "history",
+          "rows": 1836,
+          "bytes": 438632,
+          "sha256": "8d8879637fb8493e5474bc08633cbf5557fc0efcfe04aba0fbbc9b0beaba432a"
+        },
+        {
+          "path": "datasets/province/activity/history/2016.csv",
+          "kind": "history",
+          "rows": 1836,
+          "bytes": 438631,
+          "sha256": "de02db0966eebe5a7ba3ee578cff87cadc636337339b0660bddfd8a74b8facc1"
+        },
+        {
+          "path": "datasets/province/activity/history/2017.csv",
+          "kind": "history",
+          "rows": 1944,
+          "bytes": 455150,
+          "sha256": "323b6bf8ad6702ee3938dcb17cf731361a130d0f636402d2c98acc17a17b4f65"
+        },
+        {
+          "path": "datasets/province/activity/history/2018.csv",
+          "kind": "history",
+          "rows": 1944,
+          "bytes": 467233,
+          "sha256": "b66d05d851d0b29d57d448d194ed1b2dde5fafcd08ecfe9c48c41bdf76aed22b"
+        },
+        {
+          "path": "datasets/province/activity/history/2019.csv",
+          "kind": "history",
+          "rows": 1944,
+          "bytes": 465825,
+          "sha256": "8c79d899d004e929594d475096d9f197951cd350525cd902b00f4b5a194c8986"
+        },
+        {
+          "path": "datasets/province/activity/history/2020.csv",
+          "kind": "history",
+          "rows": 1944,
+          "bytes": 467095,
+          "sha256": "65dc78420bea74e94cce97f80cf6ff72d31dd52dae60c172b281beaf8657691c"
+        },
+        {
+          "path": "datasets/province/activity/history/2021.csv",
+          "kind": "history",
+          "rows": 1944,
+          "bytes": 465129,
+          "sha256": "cb04eed555d4cb879805106d8ec0b8b63d5ea3387ab31d6099fcd49db21e27ce"
+        },
+        {
+          "path": "datasets/province/activity/history/2022.csv",
+          "kind": "history",
+          "rows": 1944,
+          "bytes": 464085,
+          "sha256": "de180fe0da9a467cea106eb0d489bc9f01a5b973449543ded7763b8ae7e72b60"
+        },
+        {
+          "path": "datasets/province/activity/history/2023.csv",
+          "kind": "history",
+          "rows": 1944,
+          "bytes": 464352,
+          "sha256": "cd216ae5a4511be805cf1b40bd4016459b4556f23309461306b537b83f2a2acb"
+        },
+        {
+          "path": "datasets/province/activity/history/2024.csv",
+          "kind": "history",
+          "rows": 1944,
+          "bytes": 464974,
+          "sha256": "bba298499811efeafb3d98c55fa3242055bf18c33b18feed4f450f6138b5bc44"
+        },
+        {
+          "path": "datasets/province/activity/history/2025.csv",
+          "kind": "history",
+          "rows": 2052,
+          "bytes": 481246,
+          "sha256": "0a01c86d4b6321b55ba5c382318004b82fc772254f9362e48514f03be935ecda"
+        },
+        {
+          "path": "datasets/province/activity/history/2026.csv",
+          "kind": "history",
+          "rows": 1710,
+          "bytes": 409513,
+          "sha256": "9f082c8bcb116fea9d5e11812fc2200e84c99fce41880542975a696ed0d148ef"
+        },
+        {
+          "path": "datasets/province/activity/latest.csv",
+          "kind": "latest",
+          "rows": 171,
+          "bytes": 41486,
+          "sha256": "66e4b148c994d758d94d468f26ae487315a456f90c0fed4444f9ce2f9fa8d9bf"
+        },
+        {
+          "path": "summary/province/activity/gyeonggi_annual_trend.json",
+          "kind": "annual_trend",
+          "rows": null,
+          "bytes": 98771,
+          "sha256": "688c1286e45bb15200d7ef94ec6f2d495465117361ee4689d934ff109b79c1fa"
+        },
+        {
+          "path": "summary/province/activity/latest.json",
+          "kind": "summary",
+          "rows": null,
+          "bytes": 404009,
+          "sha256": "cc5f701fa7e5fb22144199e5e9469dbebb01a44d7d455f05af26fca69ada8e93"
+        }
+      ],
+      "new_rows": 51599,
+      "revised_rows": 0,
+      "error": null
+    },
+    "province/age": {
+      "scope": "province",
+      "dataset": "age",
+      "title": "연령별 취업자",
+      "org_id": "101",
+      "table_id": "DT_1DA7031S",
+      "source_url": "https://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=DT_1DA7031S",
+      "frequency": "M",
+      "status": "success",
+      "data_changed": true,
+      "row_count": 59931,
+      "last_attempt_at": "2026-12-15T01:16:14+00:00",
+      "last_success_at": "2026-12-15T01:16:14+00:00",
+      "last_data_change_at": "2026-12-15T01:16:14+00:00",
+      "first_period": "1998-01",
+      "latest_period": "2026-10",
+      "files": [
+        {
+          "path": "datasets/province/age/history/1998.csv",
+          "kind": "history",
+          "rows": 1836,
+          "bytes": 268775,
+          "sha256": "d8479c821ed52f2e9166f7b20c7727f229b9dcd5cc58101842e1fb6818f2eb1c"
+        },
+        {
+          "path": "datasets/province/age/history/1999.csv",
+          "kind": "history",
+          "rows": 1955,
+          "bytes": 418514,
+          "sha256": "7a32101138d5e64608b9956eb4df70d02cd0b7a80322bc49bbeb61ad6af40bb1"
+        },
+        {
+          "path": "datasets/province/age/history/2000.csv",
+          "kind": "history",
+          "rows": 2040,
+          "bytes": 541388,
+          "sha256": "4bab46c8538a041bc873cd666efe2bc2bcf2782bb23c8697fea78c04421782fc"
+        },
+        {
+          "path": "datasets/province/age/history/2001.csv",
+          "kind": "history",
+          "rows": 2040,
+          "bytes": 550741,
+          "sha256": "04443dd573b66fc377007c8a948062af6e237a1d6a1823b827a676b4af1d6030"
+        },
+        {
+          "path": "datasets/province/age/history/2002.csv",
+          "kind": "history",
+          "rows": 2040,
+          "bytes": 549499,
+          "sha256": "98fd4233c52d4c3f504b3d276a757e9f33c8def27816c9590df7e33c8553c3e7"
+        },
+        {
+          "path": "datasets/province/age/history/2003.csv",
+          "kind": "history",
+          "rows": 2040,
+          "bytes": 553804,
+          "sha256": "1f96e30f9139ea959cd364c196850fc3fd9e7ef3c31e8db8e3dd7080c4647ec5"
+        },
+        {
+          "path": "datasets/province/age/history/2004.csv",
+          "kind": "history",
+          "rows": 2040,
+          "bytes": 549915,
+          "sha256": "0d01628fc050dbc59648499da4756524382bb2904076295e5c8b4c90fb22bb46"
+        },
+        {
+          "path": "datasets/province/age/history/2005.csv",
+          "kind": "history",
+          "rows": 2040,
+          "bytes": 553833,
+          "sha256": "69c042633369e05eeedcc14e47e4af25a2aa7a16e193606969728a6ede2d1029"
+        },
+        {
+          "path": "datasets/province/age/history/2006.csv",
+          "kind": "history",
+          "rows": 2040,
+          "bytes": 552114,
+          "sha256": "aa8f8b2d58a1c99cfa628a298c2af1f52e955de18da7d70f5a08653845193f69"
+        },
+        {
+          "path": "datasets/province/age/history/2007.csv",
+          "kind": "history",
+          "rows": 2040,
+          "bytes": 550254,
+          "sha256": "3cdae3a39139b12f4ec5c78f61ee077409e405e0e68e59837ee4fb31324e3e2d"
+        },
+        {
+          "path": "datasets/province/age/history/2008.csv",
+          "kind": "history",
+          "rows": 2040,
+          "bytes": 551710,
+          "sha256": "f6e2aa5c86e5a9d12ca293631cb658f22f7e235e941600b7a2c3d185f5a0f29f"
+        },
+        {
+          "path": "datasets/province/age/history/2009.csv",
+          "kind": "history",
+          "rows": 2040,
+          "bytes": 550089,
+          "sha256": "4893cf13f6a0f89a2dbc4030493e9df9b13cfb0640367bc79ba082df93d0078a"
+        },
+        {
+          "path": "datasets/province/age/history/2010.csv",
+          "kind": "history",
+          "rows": 2040,
+          "bytes": 550513,
+          "sha256": "73facb308be9e9afa6cdf55569751d25f0dccb43f82f47ffd569896ec245cd65"
+        },
+        {
+          "path": "datasets/province/age/history/2011.csv",
+          "kind": "history",
+          "rows": 2040,
+          "bytes": 549875,
+          "sha256": "a19772857faf863d0277772948769c09e906273bad7dd066f132115c4757d563"
+        },
+        {
+          "path": "datasets/province/age/history/2012.csv",
+          "kind": "history",
+          "rows": 2040,
+          "bytes": 549769,
+          "sha256": "77f319ade64841d548ff0036243400fd65ff283e57d7e799bb699ac7366be123"
+        },
+        {
+          "path": "datasets/province/age/history/2013.csv",
+          "kind": "history",
+          "rows": 2040,
+          "bytes": 550082,
+          "sha256": "4d4e77abb0a024aa6ccfe91ae18314ad83aac4d84e81bd87f3e86d30b22dbac1"
+        },
+        {
+          "path": "datasets/province/age/history/2014.csv",
+          "kind": "history",
+          "rows": 2040,
+          "bytes": 549367,
+          "sha256": "a69df29d2d5a9ced49bb6e54244f437688b11300befa3412cf1381fa492b8388"
+        },
+        {
+          "path": "datasets/province/age/history/2015.csv",
+          "kind": "history",
+          "rows": 2040,
+          "bytes": 550634,
+          "sha256": "8655994f810949efd1e63de4fb9f91e19e46b34d678a479b675352fa76dfb9c6"
+        },
+        {
+          "path": "datasets/province/age/history/2016.csv",
+          "kind": "history",
+          "rows": 2040,
+          "bytes": 551478,
+          "sha256": "273333d3f01c4a5ea3aa3ddb33db58ab29a460dd947673c76f514e4b2f7aef78"
+        },
+        {
+          "path": "datasets/province/age/history/2017.csv",
+          "kind": "history",
+          "rows": 2160,
+          "bytes": 571920,
+          "sha256": "94e2464ec88bdc5730433f53155c2a83f1fb2c0de8da524ba90b5f46a8c2dd32"
+        },
+        {
+          "path": "datasets/province/age/history/2018.csv",
+          "kind": "history",
+          "rows": 2160,
+          "bytes": 585768,
+          "sha256": "5c37e03eb15fa065b380ed27128e9ae695ca56b6cccc6e245dd040143c803cd2"
+        },
+        {
+          "path": "datasets/province/age/history/2019.csv",
+          "kind": "history",
+          "rows": 2160,
+          "bytes": 585486,
+          "sha256": "1be9b9a18848743dedabacb14dd17213c0b54bbd57dd98bb3537d71d073df0b7"
+        },
+        {
+          "path": "datasets/province/age/history/2020.csv",
+          "kind": "history",
+          "rows": 2160,
+          "bytes": 586824,
+          "sha256": "8e24821270bb762ab91b995be391595c1859e3524a8d2dc5ec2afb023f189b1f"
+        },
+        {
+          "path": "datasets/province/age/history/2021.csv",
+          "kind": "history",
+          "rows": 2160,
+          "bytes": 585220,
+          "sha256": "cf1e494687ffe70f867f900d6eb675fe859d11adc93a17d0a75518a98089c4f5"
+        },
+        {
+          "path": "datasets/province/age/history/2022.csv",
+          "kind": "history",
+          "rows": 2160,
+          "bytes": 582729,
+          "sha256": "c662ee509a4028928c3dece1957666504e2f6c79ac19936346d92afae1ef2627"
+        },
+        {
+          "path": "datasets/province/age/history/2023.csv",
+          "kind": "history",
+          "rows": 2160,
+          "bytes": 583160,
+          "sha256": "c97ff3897596d4576ea93e11b782e70f9fe158ac4ba3862057adb52178df4acb"
+        },
+        {
+          "path": "datasets/province/age/history/2024.csv",
+          "kind": "history",
+          "rows": 2160,
+          "bytes": 584343,
+          "sha256": "7be4c67e79f25dc69e22f2e9e86dc904bbbfa68e812b28b32e412e2dfd498611"
+        },
+        {
+          "path": "datasets/province/age/history/2025.csv",
+          "kind": "history",
+          "rows": 2280,
+          "bytes": 606232,
+          "sha256": "25ffcb8312426ddf4d8288c9a0f07e2a77c4ea92db3cdb7fee23346121b3b061"
+        },
+        {
+          "path": "datasets/province/age/history/2026.csv",
+          "kind": "history",
+          "rows": 1900,
+          "bytes": 517478,
+          "sha256": "b3a76247f2f33aaa23f556747306784c7d92872295551565ca0466d2f20d8de5"
+        },
+        {
+          "path": "datasets/province/age/latest.csv",
+          "kind": "latest",
+          "rows": 190,
+          "bytes": 52387,
+          "sha256": "02c23f4f6e312bf091b754a8b7185831ab9669e1bf3faefbddc5a28983f2cf53"
+        },
+        {
+          "path": "summary/province/age/latest.json",
+          "kind": "summary",
+          "rows": null,
+          "bytes": 466875,
+          "sha256": "5d56e470ab02d72a96262382ccc032ba9cf0398a9618030b08788872b3838a0b"
+        }
+      ],
+      "new_rows": 59931,
+      "revised_rows": 0,
+      "error": null
+    },
+    "province/status": {
+      "scope": "province",
+      "dataset": "status",
+      "title": "종사상지위별 취업자",
+      "org_id": "101",
+      "table_id": "DT_1DA7035S",
+      "source_url": "https://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=DT_1DA7035S",
+      "frequency": "M",
+      "status": "success",
+      "data_changed": true,
+      "row_count": 60220,
+      "last_attempt_at": "2026-12-15T01:16:14+00:00",
+      "last_success_at": "2026-12-15T01:16:14+00:00",
+      "last_data_change_at": "2026-12-15T01:16:14+00:00",
+      "first_period": "1998-01",
+      "latest_period": "2026-10",
+      "files": [
+        {
+          "path": "datasets/province/status/history/1998.csv",
+          "kind": "history",
+          "rows": 2040,
+          "bytes": 342379,
+          "sha256": "5e9649b3d09943945286e5c09369681a9a6d4bd586819f5cd627498aeac4cb3c"
+        },
+        {
+          "path": "datasets/province/status/history/1999.csv",
+          "kind": "history",
+          "rows": 2040,
+          "bytes": 495512,
+          "sha256": "df0b05fca4fd7210dfc6527d3cacf45401852c2fb3319ebfb3fd211b34c6c396"
+        },
+        {
+          "path": "datasets/province/status/history/2000.csv",
+          "kind": "history",
+          "rows": 2040,
+          "bytes": 588937,
+          "sha256": "ce854114c6e0d5e7f3a2c149af3e602336849afd548538583ec8069347a13d72"
+        },
+        {
+          "path": "datasets/province/status/history/2001.csv",
+          "kind": "history",
+          "rows": 2040,
+          "bytes": 593658,
+          "sha256": "48bdff2692878736d339f60af64e4eeb003babeb5717c524ebb07483d696f547"
+        },
+        {
+          "path": "datasets/province/status/history/2002.csv",
+          "kind": "history",
+          "rows": 2040,
+          "bytes": 593519,
+          "sha256": "5ae2df4296bb6e9b2466b2e2940bee7f8f869b42dc08933144abfa61adbf8f3e"
+        },
+        {
+          "path": "datasets/province/status/history/2003.csv",
+          "kind": "history",
+          "rows": 2040,
+          "bytes": 594455,
+          "sha256": "31c917161b1bf170102144f236ad8ca9c58910706abfdc98045c110bf8d34813"
+        },
+        {
+          "path": "datasets/province/status/history/2004.csv",
+          "kind": "history",
+          "rows": 2040,
+          "bytes": 593822,
+          "sha256": "4ecdb94296fab51381eece28fcfbf4b3233da14b958d24c80a294a045b97109f"
+        },
+        {
+          "path": "datasets/province/status/history/2005.csv",
+          "kind": "history",
+          "rows": 2040,
+          "bytes": 596307,
+          "sha256": "8f4a4e4f6e78b46bbc00d687cd60db03e1ee4fa27b198b2a66939001a9323baf"
+        },
+        {
+          "path": "datasets/province/status/history/2006.csv",
+          "kind": "history",
+          "rows": 2040,
+          "bytes": 594493,
+          "sha256": "2a5fe4bbc589dc7a93f8d7fa9727abf1a900aba4dbe7f69f82fbf0cac9c4bfa1"
+        },
+        {
+          "path": "datasets/province/status/history/2007.csv",
+          "kind": "history",
+          "rows": 2040,
+          "bytes": 594128,
+          "sha256": "557acbfd92e70c9b7c38ce6501e798ff1db0c9ce41aeb52fe25cd6c4b85b15f8"
+        },
+        {
+          "path": "datasets/province/status/history/2008.csv",
+          "kind": "history",
+          "rows": 2040,
+          "bytes": 594782,
+          "sha256": "c8d976c52dc6aecc70121ba86967e850ea4ef2566da862e5b1c02ac871470084"
+        },
+        {
+          "path": "datasets/province/status/history/2009.csv",
+          "kind": "history",
+          "rows": 2040,
+          "bytes": 595657,
+          "sha256": "a8d1d7a96e2159b33d3aaa3d87eb8cc7de82719295557655c888b1740ecb3f29"
+        },
+        {
+          "path": "datasets/province/status/history/2010.csv",
+          "kind": "history",
+          "rows": 2040,
+          "bytes": 595011,
+          "sha256": "ecdc5f1f6e6a4325a88d06b9b4b9cc414430674757d60e9a99f7cf1fcd3ffc1f"
+        },
+        {
+          "path": "datasets/province/status/history/2011.csv",
+          "kind": "history",
+          "rows": 2040,
+          "bytes": 593141,
+          "sha256": "3ea91e2fa08d27525bcf8dbfb5064e49d4d85355646556fe38aa5fcf3d470c88"
+        },
+        {
+          "path": "datasets/province/status/history/2012.csv",
+          "kind": "history",
+          "rows": 2040,
+          "bytes": 594163,
+          "sha256": "e84d87425a79c0f27153efe5907ebfc1bdbdba746f7c12b5b1c30ca4ae0d664a"
+        },
+        {
+          "path": "datasets/province/status/history/2013.csv",
+          "kind": "history",
+          "rows": 2040,
+          "bytes": 594221,
+          "sha256": "7ec62860299861f3d985e9df4410de968512e28eab19f7f5bee143edffdf2297"
+        },
+        {
+          "path": "datasets/province/status/history/2014.csv",
+          "kind": "history",
+          "rows": 2040,
+          "bytes": 592614,
+          "sha256": "f4e57df954fb27d41d78908c7bfaead7d771f9d288f6bf35dc37cbd590d7c33d"
+        },
+        {
+          "path": "datasets/province/status/history/2015.csv",
+          "kind": "history",
+          "rows": 2040,
+          "bytes": 594415,
+          "sha256": "22d8ee6d094a6c4b6f6bad4d79d59115e0e1993b1098e20d3dd91225c1c42d41"
+        },
+        {
+          "path": "datasets/province/status/history/2016.csv",
+          "kind": "history",
+          "rows": 2040,
+          "bytes": 594287,
+          "sha256": "afc69bfc6b030eb55f38de2cb424dc83c08562ff9a4cc85255aa19d2f3fce05e"
+        },
+        {
+          "path": "datasets/province/status/history/2017.csv",
+          "kind": "history",
+          "rows": 2160,
+          "bytes": 617214,
+          "sha256": "0ff78eacfc7da044fb9179dbe7fbec0b02d1175585a056c929ad3152e908f973"
+        },
+        {
+          "path": "datasets/province/status/history/2018.csv",
+          "kind": "history",
+          "rows": 2160,
+          "bytes": 629906,
+          "sha256": "0b5f1c77d7d8aa6d90d47b255c3220487f38e25a9791041de514458b3f18bf58"
+        },
+        {
+          "path": "datasets/province/status/history/2019.csv",
+          "kind": "history",
+          "rows": 2160,
+          "bytes": 630674,
+          "sha256": "45edf91db71bf7418a1cd04763b6412145e760896a2a9302d871746294c00c87"
+        },
+        {
+          "path": "datasets/province/status/history/2020.csv",
+          "kind": "history",
+          "rows": 2160,
+          "bytes": 632026,
+          "sha256": "a6a9b18cd27e3920096511d4049dd5b5db16173bd8030f9007b5b4186d902c09"
+        },
+        {
+          "path": "datasets/province/status/history/2021.csv",
+          "kind": "history",
+          "rows": 2160,
+          "bytes": 629426,
+          "sha256": "c199ac526295592b1fd2956b5c710d4da2b9edae8c589ba39e2bcddd3ef020ed"
+        },
+        {
+          "path": "datasets/province/status/history/2022.csv",
+          "kind": "history",
+          "rows": 2160,
+          "bytes": 627785,
+          "sha256": "2aab7067d5cf39c23a9a4d1823e7cb296eebb15b35bd733dbf204f9b6538c504"
+        },
+        {
+          "path": "datasets/province/status/history/2023.csv",
+          "kind": "history",
+          "rows": 2160,
+          "bytes": 629541,
+          "sha256": "407952f08f5a78d79939e9f07e263506b470243fb89a7c17e7b6519dbb223a36"
+        },
+        {
+          "path": "datasets/province/status/history/2024.csv",
+          "kind": "history",
+          "rows": 2160,
+          "bytes": 631730,
+          "sha256": "7fe199387e53f7e6e038e4f3de0ff5aeddca3fc0c028a0710cf86a6dc740bd12"
+        },
+        {
+          "path": "datasets/province/status/history/2025.csv",
+          "kind": "history",
+          "rows": 2280,
+          "bytes": 654202,
+          "sha256": "3d0cccafa0e3e4421f9a04c5f5b312cce39d514d7a9afd65d560f008afa412c0"
+        },
+        {
+          "path": "datasets/province/status/history/2026.csv",
+          "kind": "history",
+          "rows": 1900,
+          "bytes": 555344,
+          "sha256": "40ccfd0b7da90e3f0c46342d452a573d7c1d4450bce22ac55055079aff3816e2"
+        },
+        {
+          "path": "datasets/province/status/latest.csv",
+          "kind": "latest",
+          "rows": 190,
+          "bytes": 55634,
+          "sha256": "c47bdaaf8839066b307837742a62dcc52c4b52bcb4f14271c632ffc10d2693e9"
+        },
+        {
+          "path": "summary/province/status/latest.json",
+          "kind": "summary",
+          "rows": null,
+          "bytes": 456352,
+          "sha256": "ffe7a1ca4d876107c1ae7a93bb0663c7e0c6e463381a17410c58f2b50edbc1af"
+        }
+      ],
+      "new_rows": 60220,
+      "revised_rows": 0,
+      "error": null
+    },
+    "province/industry": {
+      "scope": "province",
+      "dataset": "industry",
+      "title": "산업별 취업자수",
+      "org_id": "101",
+      "table_id": "DT_1DA7E33S_NEW",
+      "source_url": "https://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=DT_1DA7E33S_NEW",
+      "frequency": "M",
+      "status": "success",
+      "data_changed": true,
+      "row_count": 29630,
+      "last_attempt_at": "2026-12-15T01:16:14+00:00",
+      "last_success_at": "2026-12-15T01:16:14+00:00",
+      "last_data_change_at": "2026-12-15T01:16:14+00:00",
+      "first_period": "2013-01",
+      "latest_period": "2026-10",
+      "files": [
+        {
+          "path": "datasets/province/industry/history/2013.csv",
+          "kind": "history",
+          "rows": 2052,
+          "bytes": 389775,
+          "sha256": "4c45fadf59914293cd42a8159c185af8a208cdc11fafddd69d39e17913964c1d"
+        },
+        {
+          "path": "datasets/province/industry/history/2014.csv",
+          "kind": "history",
+          "rows": 2052,
+          "bytes": 611524,
+          "sha256": "368d06ceeaa7e55f1430612ef2f7429e7a51a55cc0000442fdbd29f6617d925a"
+        },
+        {
+          "path": "datasets/province/industry/history/2015.csv",
+          "kind": "history",
+          "rows": 2052,
+          "bytes": 610337,
+          "sha256": "6a2b9959af45793b801b2f4d212898bb861f8477b8d0da357aeaee69fcb59730"
+        },
+        {
+          "path": "datasets/province/industry/history/2016.csv",
+          "kind": "history",
+          "rows": 2052,
+          "bytes": 610951,
+          "sha256": "5245f8485bcae1510537323d77864e1a3b8f6ea1500dd2234179cc0d05dd43be"
+        },
+        {
+          "path": "datasets/province/industry/history/2017.csv",
+          "kind": "history",
+          "rows": 2160,
+          "bytes": 634196,
+          "sha256": "e0b32d630163ca315ef1bdc37ccc1677ca128ae6cd76dbd8eb5aa1e779db4630"
+        },
+        {
+          "path": "datasets/province/industry/history/2018.csv",
+          "kind": "history",
+          "rows": 2160,
+          "bytes": 645007,
+          "sha256": "71d2c3c2007410c6cf5da6db2f333851dcfe660e6f38c796c8e91b32c743577a"
+        },
+        {
+          "path": "datasets/province/industry/history/2019.csv",
+          "kind": "history",
+          "rows": 2160,
+          "bytes": 645220,
+          "sha256": "295e415e665087a99ec702061ef3fb54493aa138919114b517559e6420cf7733"
+        },
+        {
+          "path": "datasets/province/industry/history/2020.csv",
+          "kind": "history",
+          "rows": 2160,
+          "bytes": 646662,
+          "sha256": "15b5f8518422d48a89a7eac4ee8922b2eb31f72d7103de1399db3fadeca1dae9"
+        },
+        {
+          "path": "datasets/province/industry/history/2021.csv",
+          "kind": "history",
+          "rows": 2160,
+          "bytes": 643650,
+          "sha256": "84927e090f83957c6ce45b86960e61ddab0df9127232ddb2e60fc9a29e8c6191"
+        },
+        {
+          "path": "datasets/province/industry/history/2022.csv",
+          "kind": "history",
+          "rows": 2160,
+          "bytes": 642391,
+          "sha256": "16bdacb66d462292ae8bed91def1ae10e5c3986b2156c03d50800b89aa36d7bf"
+        },
+        {
+          "path": "datasets/province/industry/history/2023.csv",
+          "kind": "history",
+          "rows": 2158,
+          "bytes": 644438,
+          "sha256": "7109479e0d17af6f4cb88d2c40a7f9a53404a0139ba2b71a8adb8a790b51b72a"
+        },
+        {
+          "path": "datasets/province/industry/history/2024.csv",
+          "kind": "history",
+          "rows": 2160,
+          "bytes": 644250,
+          "sha256": "2c2174e73ed783ec5eb46f50114a004eb55070fa12091d6e083ad21174777dc7"
+        },
+        {
+          "path": "datasets/province/industry/history/2025.csv",
+          "kind": "history",
+          "rows": 2258,
+          "bytes": 663501,
+          "sha256": "d9e6004b53be07f0b4a5ba6eb17b9cd3d53d9bf2bde5534fdd1422864aa058dc"
+        },
+        {
+          "path": "datasets/province/industry/history/2026.csv",
+          "kind": "history",
+          "rows": 1886,
+          "bytes": 563780,
+          "sha256": "6a77432b5e99cd0805dcdf3f026979ef34943a4e74d98d9b81168da141532c30"
+        },
+        {
+          "path": "datasets/province/industry/latest.csv",
+          "kind": "latest",
+          "rows": 189,
+          "bytes": 56669,
+          "sha256": "f446d14c052d7337f7702093439e4531d9f25cb262c4eb5552fa03b21d868b09"
+        },
+        {
+          "path": "summary/province/industry/latest.json",
+          "kind": "summary",
+          "rows": null,
+          "bytes": 465663,
+          "sha256": "46bfb674c1da32d8710d5e9343cf6f513164124766cea7709494ddb63d4d7e0d"
+        }
+      ],
+      "new_rows": 29630,
+      "revised_rows": 0,
+      "error": null
+    },
+    "province/occupation": {
+      "scope": "province",
+      "dataset": "occupation",
+      "title": "직종별 취업자수",
+      "org_id": "101",
+      "table_id": "DT_1DA7E34S_NEW",
+      "source_url": "https://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=DT_1DA7E34S_NEW",
+      "frequency": "M",
+      "status": "success",
+      "data_changed": true,
+      "row_count": 38503,
+      "last_attempt_at": "2026-12-15T01:16:14+00:00",
+      "last_success_at": "2026-12-15T01:16:14+00:00",
+      "last_data_change_at": "2026-12-15T01:16:14+00:00",
+      "first_period": "2013-01",
+      "latest_period": "2026-10",
+      "files": [
+        {
+          "path": "datasets/province/occupation/history/2013.csv",
+          "kind": "history",
+          "rows": 2652,
+          "bytes": 504389,
+          "sha256": "ff03001aebac99252e4052dbe47389406b22c80645903ca1dd3d8463911e03ef"
+        },
+        {
+          "path": "datasets/province/occupation/history/2014.csv",
+          "kind": "history",
+          "rows": 2652,
+          "bytes": 789506,
+          "sha256": "44e9621d6ecb9dd99c1c26bd3082de3d931db1da06e04cb248b31b8c9a110ea8"
+        },
+        {
+          "path": "datasets/province/occupation/history/2015.csv",
+          "kind": "history",
+          "rows": 2652,
+          "bytes": 791195,
+          "sha256": "dea9746e5ed91f9ffe3f9e89badfd691048e425ffe77429162c009265d75e570"
+        },
+        {
+          "path": "datasets/province/occupation/history/2016.csv",
+          "kind": "history",
+          "rows": 2652,
+          "bytes": 791359,
+          "sha256": "03d83c561b0322fdb8a3a027a209c7d420dfb77f57454c36c9b88e3104200a70"
+        },
+        {
+          "path": "datasets/province/occupation/history/2017/강원특별자치도.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 47588,
+          "sha256": "dd4133c0bb28a7774a685653de5ae856ee6cc417b8a63f0971c3ec5c3a6bd823"
+        },
+        {
+          "path": "datasets/province/occupation/history/2017/경기도.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 45801,
+          "sha256": "c3d50ed3f096455d20375d39ceb3ad5c94aa7e354ff8760dd39e330c69919eff"
+        },
+        {
+          "path": "datasets/province/occupation/history/2017/경상남도.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46707,
+          "sha256": "d49929eeb4421152830ba574e45cb659bc66efd15a57d76a9254c884c9363172"
+        },
+        {
+          "path": "datasets/province/occupation/history/2017/경상북도.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46826,
+          "sha256": "fdfda176260a63d8a818afda8606786179c1128e779506dc14371d1193640ffc"
+        },
+        {
+          "path": "datasets/province/occupation/history/2017/광주광역시.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46706,
+          "sha256": "b2d8f5ecc5f87cde3af2d642e8448024cc95e4bc8e984cae9b18ca7f3844e596"
+        },
+        {
+          "path": "datasets/province/occupation/history/2017/대구광역시.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 47040,
+          "sha256": "2fa95137dd78f2b00346105acc900580aebbc8eb3da41f26d89177b8baada5ca"
+        },
+        {
+          "path": "datasets/province/occupation/history/2017/대전광역시.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46993,
+          "sha256": "155235277e9b83d8368623123f4278126a2b18c551b5438f414b3d4d9e92089a"
+        },
+        {
+          "path": "datasets/province/occupation/history/2017/부산광역시.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 47213,
+          "sha256": "38b767676b67daea02e759d0a732070d0e068fef4af0641bcc955caa14e1fae4"
+        },
+        {
+          "path": "datasets/province/occupation/history/2017/서울특별시.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 47294,
+          "sha256": "c9e4b910fb943c485b57f206a06968b70d24c18e29667a48cf38c99b589e6199"
+        },
+        {
+          "path": "datasets/province/occupation/history/2017/세종특별자치시.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 30725,
+          "sha256": "034957c76e4ecad95a0703dac7cc3bf38aa6f11b17345552a95620b143aacf71"
+        },
+        {
+          "path": "datasets/province/occupation/history/2017/울산광역시.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46724,
+          "sha256": "d8a27a3affb64d1776f0f343bfdb26e306425c564eaccb34ec575b9b51ee65c4"
+        },
+        {
+          "path": "datasets/province/occupation/history/2017/인천광역시.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46980,
+          "sha256": "7dfcb4223addf9695de8a5c10fe0d4099a46f7c1522b640ad7502d237a9986a3"
+        },
+        {
+          "path": "datasets/province/occupation/history/2017/전국.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 45851,
+          "sha256": "bcea37942f76d70b5592fe1282282512c7ac5e4e405c2879399ff459726e1948"
+        },
+        {
+          "path": "datasets/province/occupation/history/2017/전라남도.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46417,
+          "sha256": "c4d96973024a86719ec9235a9ae11993528b84e12acbeb14f05ede5b5f528b44"
+        },
+        {
+          "path": "datasets/province/occupation/history/2017/전라북도.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46607,
+          "sha256": "6a35a8ac81e5890ff16d1db0577c6fa203de0e60b74b867e985214ad1644c589"
+        },
+        {
+          "path": "datasets/province/occupation/history/2017/제주특별자치도.csv",
+          "kind": "history",
+          "rows": 155,
+          "bytes": 47265,
+          "sha256": "1d6fff235ae5bb62810c279b163c18796ea2759bfb90985a81eadef1f293ba32"
+        },
+        {
+          "path": "datasets/province/occupation/history/2017/충청남도.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46631,
+          "sha256": "b4054f5e98dedf6572e326666ed29fb7807c0dc2cfca226080fd2610f6f9261e"
+        },
+        {
+          "path": "datasets/province/occupation/history/2017/충청북도.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46682,
+          "sha256": "cad800c729a0a3e10390793b3d056db32b18d4927de77038e46b6b5d12d3477f"
+        },
+        {
+          "path": "datasets/province/occupation/history/2018/강원특별자치도.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 47860,
+          "sha256": "4c4f3db2d7b813388c073d7ae6cc0630c867c956e04cebac5c25955315c4c792"
+        },
+        {
+          "path": "datasets/province/occupation/history/2018/경기도.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46185,
+          "sha256": "f447983f5c742269706e0ca0a4b1867a7e470a4616283a31beeea89eb2b28929"
+        },
+        {
+          "path": "datasets/province/occupation/history/2018/경상남도.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46599,
+          "sha256": "e3218c1680f26f9bb62c6bc1c151e8c37eb1cc6c853d3331d266ca471db3bce2"
+        },
+        {
+          "path": "datasets/province/occupation/history/2018/경상북도.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46736,
+          "sha256": "4d1b68218493e9278afd29443780bbd18ae7df049131037c8ee477115ec06a95"
+        },
+        {
+          "path": "datasets/province/occupation/history/2018/광주광역시.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46889,
+          "sha256": "051254a7ecb8077d0eb056d7b0a82acb1663e78fb646cacbb39b9124b5a685e2"
+        },
+        {
+          "path": "datasets/province/occupation/history/2018/대구광역시.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46947,
+          "sha256": "d648dc60a9557ad917f30eb8494ca04941dd449809d3799e028b0a303f2f098d"
+        },
+        {
+          "path": "datasets/province/occupation/history/2018/대전광역시.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46837,
+          "sha256": "2e359bc155a103d37bc236e1aef8d0e3d68645721cb232df374d76a045630d2c"
+        },
+        {
+          "path": "datasets/province/occupation/history/2018/부산광역시.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 47129,
+          "sha256": "716514dac682dd7ffc7287e5b02340ff418f56ccaa82e3b5be42dda285b5c388"
+        },
+        {
+          "path": "datasets/province/occupation/history/2018/서울특별시.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 47688,
+          "sha256": "375ddd0fd280c70d91da462d7a73ad08c61b9e5928bd17fa208a8b752a2e7cf1"
+        },
+        {
+          "path": "datasets/province/occupation/history/2018/세종특별자치시.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46660,
+          "sha256": "73a2d3cdb8801fbc9f299b95d8e18ae908791eb73849c6c5e85215f2d447a1a2"
+        },
+        {
+          "path": "datasets/province/occupation/history/2018/울산광역시.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 47083,
+          "sha256": "6752888b8ddb4b01fc73ae05cab238607cc76612fc1ea43d167d24a05b4b95b1"
+        },
+        {
+          "path": "datasets/province/occupation/history/2018/인천광역시.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46643,
+          "sha256": "0c803ffb6bfce25c0bf8b37a21355da6f8d465b85744271efe170d3cf3b75920"
+        },
+        {
+          "path": "datasets/province/occupation/history/2018/전국.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 45773,
+          "sha256": "6a01f40f4e0455dd049f60c62201758ab04cdac7c2047af2b065300efdeb0425"
+        },
+        {
+          "path": "datasets/province/occupation/history/2018/전라남도.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46157,
+          "sha256": "de34df0e43162cda9480744eb400abf89a72843a1bb9085655d40766c9aab5e9"
+        },
+        {
+          "path": "datasets/province/occupation/history/2018/전라북도.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46774,
+          "sha256": "ec814dd3478836e50f915a3ba658f44d52d5613f80e6ef3df3e4bebdb5edf0fb"
+        },
+        {
+          "path": "datasets/province/occupation/history/2018/제주특별자치도.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 47389,
+          "sha256": "a62cf89e3e36a88a7ba9d59fac56798fb364bec61c87f520e286e15f86e28fe0"
+        },
+        {
+          "path": "datasets/province/occupation/history/2018/충청남도.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46524,
+          "sha256": "6b0a9286a6624105e88a8d54d0a4d15a346d65cc46246a9ca8493035fbe81297"
+        },
+        {
+          "path": "datasets/province/occupation/history/2018/충청북도.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46089,
+          "sha256": "624df521bc375ef5d489db8e78a12f2a93a52730d26eccd13a655b11e5b60c53"
+        },
+        {
+          "path": "datasets/province/occupation/history/2019/강원특별자치도.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 47692,
+          "sha256": "88935563eafc86d77d89387e15e3237dc38384966f635d8b7761cc2129bd03fe"
+        },
+        {
+          "path": "datasets/province/occupation/history/2019/경기도.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 45933,
+          "sha256": "3d4d06ea70f903f04902fb7a63ddd3e04d00a3f7fe25805260cbcdd2c3cb37ce"
+        },
+        {
+          "path": "datasets/province/occupation/history/2019/경상남도.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46669,
+          "sha256": "f6b08d4d14a0fb6827ee9e21085a696f36b3deabc18205ca94ecbf55976422d9"
+        },
+        {
+          "path": "datasets/province/occupation/history/2019/경상북도.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46512,
+          "sha256": "40644cf855798d3ceabd6c3fdce8b19a436715773185cc0b4c9c02ed7e5da3b8"
+        },
+        {
+          "path": "datasets/province/occupation/history/2019/광주광역시.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 47157,
+          "sha256": "d750b265c536d2981c8ef2fb25e051b26c156b7ee1c9694da3a1957e0526f5d4"
+        },
+        {
+          "path": "datasets/province/occupation/history/2019/대구광역시.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46940,
+          "sha256": "c1ce8770675bdd286fd780ff4422ea11b968b28322227d24181679e40e8f902d"
+        },
+        {
+          "path": "datasets/province/occupation/history/2019/대전광역시.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46621,
+          "sha256": "31c2cf648efc14de7b70e570f6952e9c94384145aee97764bdb0c881f8c62410"
+        },
+        {
+          "path": "datasets/province/occupation/history/2019/부산광역시.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46883,
+          "sha256": "1939b105333e10bbea5deb13449b9aaefb47505ada6ca8af9cdd98b61b3a7274"
+        },
+        {
+          "path": "datasets/province/occupation/history/2019/서울특별시.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 47394,
+          "sha256": "d705dd0f6636743078a32bc3b7ad468afd09d4f216c8140524b67311a04e8bbc"
+        },
+        {
+          "path": "datasets/province/occupation/history/2019/세종특별자치시.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 47011,
+          "sha256": "7ac714a35dfdc2680d3734ff28d11dad8d7a95b54c2841038da50fa20ec0d2ee"
+        },
+        {
+          "path": "datasets/province/occupation/history/2019/울산광역시.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46894,
+          "sha256": "9a4a710b5bacfb7619417d456dea7cf1c342a25e4b589d2138f519907e1faf16"
+        },
+        {
+          "path": "datasets/province/occupation/history/2019/인천광역시.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46799,
+          "sha256": "fb9f3427a286ae3f57b39c8ff907a278b87addd8fc7a6f990dfbf74cbfee21db"
+        },
+        {
+          "path": "datasets/province/occupation/history/2019/전국.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 45910,
+          "sha256": "3da5f23f3dffa12c0b09cebb6194cdb2d1f3664cbd54b794929fc77b73cd9ffd"
+        },
+        {
+          "path": "datasets/province/occupation/history/2019/전라남도.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46382,
+          "sha256": "9946a97b75e4625af7249ee5b6385d583fc8999d47d4091e7d32afa9f3de6a76"
+        },
+        {
+          "path": "datasets/province/occupation/history/2019/전라북도.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46573,
+          "sha256": "ad1edea77ee5dc21d116c535563c0338b9f3e0122a2f3304e45be0de633e1795"
+        },
+        {
+          "path": "datasets/province/occupation/history/2019/제주특별자치도.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 47107,
+          "sha256": "3ff615d892a226b329342839b09dd5c10b79a4ded78a079a30e02020588fa972"
+        },
+        {
+          "path": "datasets/province/occupation/history/2019/충청남도.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46525,
+          "sha256": "e32d2cdda714bf70db6863064dc7f45a32504675d8c663c282ffe7c5f9ced670"
+        },
+        {
+          "path": "datasets/province/occupation/history/2019/충청북도.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46773,
+          "sha256": "f5db89c271a402d3508a34306252634e44612470346096fdb8e03b5411bc4474"
+        },
+        {
+          "path": "datasets/province/occupation/history/2020/강원특별자치도.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 47869,
+          "sha256": "ae05cfead15a69044da09e31d37f5d03aad78887afd33202817c28acf9d4d6ee"
+        },
+        {
+          "path": "datasets/province/occupation/history/2020/경기도.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46095,
+          "sha256": "b9bb88ee625a00864744fcfaf0322eec1ce73eddaf2a0855da48d28f1fd05b0f"
+        },
+        {
+          "path": "datasets/province/occupation/history/2020/경상남도.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 47103,
+          "sha256": "4d4201bf0c24207420884254b902a9af9b3c6843610e0b6b5f7dea10e3c040d4"
+        },
+        {
+          "path": "datasets/province/occupation/history/2020/경상북도.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46617,
+          "sha256": "c59fe7b698bb317955c3f7216ebe6ced3c7a970a4b19a498ce80c37af68d12af"
+        },
+        {
+          "path": "datasets/province/occupation/history/2020/광주광역시.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 47084,
+          "sha256": "21f060e8ec88ac6030db6a911fb6ff1600bb1e08af007a4ac0000a319940fcfa"
+        },
+        {
+          "path": "datasets/province/occupation/history/2020/대구광역시.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 47482,
+          "sha256": "ab5277dbc4478858aee4bb6d7a3ebe5328cce6c46b37bd97e3ae181a6ef33b8e"
+        },
+        {
+          "path": "datasets/province/occupation/history/2020/대전광역시.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 47155,
+          "sha256": "4db385cddd447089ead86d963feebef9ed67cc7514adef9be98b9a0e313526ee"
+        },
+        {
+          "path": "datasets/province/occupation/history/2020/부산광역시.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 47149,
+          "sha256": "7c245f90e5fb5ceb9ee4a84ae43b04ed7b4c08fb198ac6727e0676e0b24109af"
+        },
+        {
+          "path": "datasets/province/occupation/history/2020/서울특별시.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 47253,
+          "sha256": "0bc9edfb8f95809981f0c87acf81b9e515f9b92efdc2a1f2fb363cd876b5cde5"
+        },
+        {
+          "path": "datasets/province/occupation/history/2020/세종특별자치시.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 47452,
+          "sha256": "a45b110ce18ee1e81dc7a4d0b85eb0d105e0e2682b5eb26340ae184f52299e72"
+        },
+        {
+          "path": "datasets/province/occupation/history/2020/울산광역시.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46786,
+          "sha256": "3adce8c1de41ee8591d6364202496f02cab87be53f4507f0cb5bc00e96a5727d"
+        },
+        {
+          "path": "datasets/province/occupation/history/2020/인천광역시.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 47255,
+          "sha256": "50ef744654b66255ed0d0cb6546a2a967e01540fb944029a6d4205ee16c9f3bf"
+        },
+        {
+          "path": "datasets/province/occupation/history/2020/전국.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46427,
+          "sha256": "08c9f4c5394e60bf8d00682c5a61c689b61ee564a8a03ee04b7492362e8241da"
+        },
+        {
+          "path": "datasets/province/occupation/history/2020/전라남도.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46530,
+          "sha256": "0d767b19d190980da5c573971ae187e03f7a5702318bce52bc1dff4f71ba931f"
+        },
+        {
+          "path": "datasets/province/occupation/history/2020/전라북도.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46875,
+          "sha256": "a677794347835554c7929402e7b278fea05e3cf6878054e8a78612fb6482df9a"
+        },
+        {
+          "path": "datasets/province/occupation/history/2020/제주특별자치도.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 47669,
+          "sha256": "c30be034eb0967dc71f4418589e20d6b8600002d5bf162db1d0576eaba3c99a1"
+        },
+        {
+          "path": "datasets/province/occupation/history/2020/충청남도.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46801,
+          "sha256": "f2c80863797f0f43075bd54542b2f07de903df32a5bcb43997e9559832253ed2"
+        },
+        {
+          "path": "datasets/province/occupation/history/2020/충청북도.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46796,
+          "sha256": "6ecee9884eb1d16a3ae0d2567691fde85b6267eb6474320fb907f871f5eeb74d"
+        },
+        {
+          "path": "datasets/province/occupation/history/2021/강원특별자치도.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 47806,
+          "sha256": "b129dbe741da10124ad8e65ae30622e4be327cb392cea5f707fb26cd1b6cbea2"
+        },
+        {
+          "path": "datasets/province/occupation/history/2021/경기도.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 45989,
+          "sha256": "d982b97805d7de3856bd062f6958893e2c5ddef06a65d428fdb5ff914fafa975"
+        },
+        {
+          "path": "datasets/province/occupation/history/2021/경상남도.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46799,
+          "sha256": "7efce7004fe902f74388b1067009de48f827650ae69a7d44b1eb6735a03f5558"
+        },
+        {
+          "path": "datasets/province/occupation/history/2021/경상북도.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46572,
+          "sha256": "5a40ae7ec1b13d42bda264bc203bf257b86e2804eedd2d5f0a3c98e79c5c0422"
+        },
+        {
+          "path": "datasets/province/occupation/history/2021/광주광역시.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46948,
+          "sha256": "62a969b7887c84d18465b2de78198f6eee731da99795cff6b951ad9722e7556f"
+        },
+        {
+          "path": "datasets/province/occupation/history/2021/대구광역시.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46763,
+          "sha256": "e451fee139250a80a4bc804328f911834ee066c429c24ff143ee79e02f9a8674"
+        },
+        {
+          "path": "datasets/province/occupation/history/2021/대전광역시.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 47241,
+          "sha256": "c01040953576f17e4a6252f1d6c902be8a28bf8da5af6534aecfeb51a9b44519"
+        },
+        {
+          "path": "datasets/province/occupation/history/2021/부산광역시.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46989,
+          "sha256": "80e798b88a4034a488b5b0d45f7f3d1352abf8976014c40daf8a1558c25251f1"
+        },
+        {
+          "path": "datasets/province/occupation/history/2021/서울특별시.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 47275,
+          "sha256": "0b55b1e0268ced94317a02372bf6a110dbe3e772365dc25f14751b3f0a606d30"
+        },
+        {
+          "path": "datasets/province/occupation/history/2021/세종특별자치시.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 47623,
+          "sha256": "4af11247f0f53053cc72ccffb7373588d94acab9e697fae861261d8744b13d65"
+        },
+        {
+          "path": "datasets/province/occupation/history/2021/울산광역시.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 47210,
+          "sha256": "8877652d209dfbf12dd30279f879dad43aa2b94af32978964faff7cac809a483"
+        },
+        {
+          "path": "datasets/province/occupation/history/2021/인천광역시.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46957,
+          "sha256": "e4b16e2a33ad5df6860ef1d5197883d91e7949a4ccfef962c008314af1806bb4"
+        },
+        {
+          "path": "datasets/province/occupation/history/2021/전국.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 45962,
+          "sha256": "26478fe5b579e4403400737da81ed2719e3b3b4367251c9949cb7758ae069652"
+        },
+        {
+          "path": "datasets/province/occupation/history/2021/전라남도.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46830,
+          "sha256": "53f2a6429f6d59f5eb2982a134065798608c9812553bcc835cdb6d0659e710ff"
+        },
+        {
+          "path": "datasets/province/occupation/history/2021/전라북도.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46278,
+          "sha256": "8bde56fb316840d617dc778374ec5d7dcbbbfa5cef26abec7d38a9b91453a19d"
+        },
+        {
+          "path": "datasets/province/occupation/history/2021/제주특별자치도.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 47586,
+          "sha256": "a15f4bece0220631d020ae1a5887ae9f91fd974df44393d7a96e221c0deb447b"
+        },
+        {
+          "path": "datasets/province/occupation/history/2021/충청남도.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46516,
+          "sha256": "f131bfd6c23647f2eb2464d072e24d7be6ecffb78ba7d5ff194d7ebc22545e79"
+        },
+        {
+          "path": "datasets/province/occupation/history/2021/충청북도.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46365,
+          "sha256": "6f6c398922fc380e292d327b8b0f4fa103bf60522eaa4dbef15464579b8f7bd3"
+        },
+        {
+          "path": "datasets/province/occupation/history/2022/강원특별자치도.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 48200,
+          "sha256": "6b7789d934b36ef56995b464ec72c9be7baeca859fc5d54353a40b755e41e04c"
+        },
+        {
+          "path": "datasets/province/occupation/history/2022/경기도.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46003,
+          "sha256": "865b6eaa28f8963d2bac7e9097a002b34e9433541e54475c17326e9e4efa7f63"
+        },
+        {
+          "path": "datasets/province/occupation/history/2022/경상남도.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46475,
+          "sha256": "7d0943c2b4a6f097b23155f1fdece73db0765db26be4b25a9ef7cce8b7843bf7"
+        },
+        {
+          "path": "datasets/province/occupation/history/2022/경상북도.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46610,
+          "sha256": "eb8af5c6800528d1f0680abdb1ba0155950403356d73d66c8b57f1b1f89abbcc"
+        },
+        {
+          "path": "datasets/province/occupation/history/2022/광주광역시.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46838,
+          "sha256": "6fdb0798d53f2349dc48c6af9faa262d82bf96c4aa32634a964ccd86cad4a0d3"
+        },
+        {
+          "path": "datasets/province/occupation/history/2022/대구광역시.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 47051,
+          "sha256": "d947cb596ef2af3318dd4dadfda8a536e1cce5b835d0f52569bb034a8df863a6"
+        },
+        {
+          "path": "datasets/province/occupation/history/2022/대전광역시.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 47307,
+          "sha256": "e9168d2fbc8ad0a23c439c6130511181eacf831b239bd3f16e36aa7ca52243d9"
+        },
+        {
+          "path": "datasets/province/occupation/history/2022/부산광역시.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 47039,
+          "sha256": "a56ae8e40fdd54933e564e693900c58ff113e7396579507d8866e50ef1c09770"
+        },
+        {
+          "path": "datasets/province/occupation/history/2022/서울특별시.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 47186,
+          "sha256": "a8a45575655474270843f982d67a7f918b996dc21f94a299c4723a0df8f30484"
+        },
+        {
+          "path": "datasets/province/occupation/history/2022/세종특별자치시.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 47259,
+          "sha256": "33da9a274804790c656b589871b455d8356dfaec166ada0b13f505895fb395f4"
+        },
+        {
+          "path": "datasets/province/occupation/history/2022/울산광역시.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46863,
+          "sha256": "0714fb8321f350ab246927cf7cf4f923a741a2648cdcd61ea4fe667805cf3cba"
+        },
+        {
+          "path": "datasets/province/occupation/history/2022/인천광역시.csv",
+          "kind": "history",
+          "rows": 155,
+          "bytes": 46343,
+          "sha256": "04c4ebad7d7280c22ee53b8dedd9b11b281db866c751abaa67038bc6cc6452ec"
+        },
+        {
+          "path": "datasets/province/occupation/history/2022/전국.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 45705,
+          "sha256": "04e05580a74dd97d7cbf469406fbb13cf650052ce6e79c103e316c7f97a572f8"
+        },
+        {
+          "path": "datasets/province/occupation/history/2022/전라남도.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46066,
+          "sha256": "90854a829555f68e5390d0209b4ceb3beecbdbbb6974b6f54e6b8995b37d77af"
+        },
+        {
+          "path": "datasets/province/occupation/history/2022/전라북도.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46756,
+          "sha256": "1b556915387d560346e0bea30dbeb68723710dd11624ab29a2ece7982000b066"
+        },
+        {
+          "path": "datasets/province/occupation/history/2022/제주특별자치도.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 47251,
+          "sha256": "70aa4a7d09629fb7b933f630229b04d6e7aee7b286b76f76d45d0b618eb54416"
+        },
+        {
+          "path": "datasets/province/occupation/history/2022/충청남도.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46739,
+          "sha256": "27d92a6e4d60fae05be49dfb857aefbd8b29a45698f2222570ea5a88670ba08d"
+        },
+        {
+          "path": "datasets/province/occupation/history/2022/충청북도.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46632,
+          "sha256": "24c9fcf740cd63f803a8ff5a967a967b5d9664c57dda14b6f511caa4737fd861"
+        },
+        {
+          "path": "datasets/province/occupation/history/2023/강원특별자치도.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 47920,
+          "sha256": "d503bf7c177e571c134a35de97be0ecf033d261a083a4f8babb249722a343de8"
+        },
+        {
+          "path": "datasets/province/occupation/history/2023/경기도.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46213,
+          "sha256": "42e994d0267343d4b967b68cac8fd79ed378326d2c02cf5f5ac1f4256d030663"
+        },
+        {
+          "path": "datasets/province/occupation/history/2023/경상남도.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46789,
+          "sha256": "959eb591319ab459587ac4b571a0b2f67415a66dfd94e20b21ea38bb9e1f5bcf"
+        },
+        {
+          "path": "datasets/province/occupation/history/2023/경상북도.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46119,
+          "sha256": "7a17d8adfa3936e7e944ddd76e9967a7d4313851f6429451f868a6d0f9041c2b"
+        },
+        {
+          "path": "datasets/province/occupation/history/2023/광주광역시.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46569,
+          "sha256": "935932ae6a67d3c4e05ce9a5fe962a10eef8cd3a4d4ff24b930acfe6f4106079"
+        },
+        {
+          "path": "datasets/province/occupation/history/2023/대구광역시.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46696,
+          "sha256": "aad645d9ecdda6c99fe23decde097f3c324c5594cd5c0d7507bdd2f15715097f"
+        },
+        {
+          "path": "datasets/province/occupation/history/2023/대전광역시.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 47062,
+          "sha256": "5a8c0294286bd4ed9863cf31bb8bc47b307f29095fe3c976a1c61cc77b5ca304"
+        },
+        {
+          "path": "datasets/province/occupation/history/2023/부산광역시.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46852,
+          "sha256": "f45c100b94cc612a17ff23619178a449896a0d4ab523831903e336dca302b91b"
+        },
+        {
+          "path": "datasets/province/occupation/history/2023/서울특별시.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46868,
+          "sha256": "5e101d5c24f0865ef0a7c492fe018fe93ab534936396a4800dc5c1a5450ff9c3"
+        },
+        {
+          "path": "datasets/province/occupation/history/2023/세종특별자치시.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 47618,
+          "sha256": "d05bfaf1086193234ba527a213abab970332e529520d9e8e3a3d39d7f59c39e6"
+        },
+        {
+          "path": "datasets/province/occupation/history/2023/울산광역시.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46703,
+          "sha256": "34ff268daa241408abe401bc8f12f3fc1636fdac25f447aea37d5ce3df806807"
+        },
+        {
+          "path": "datasets/province/occupation/history/2023/인천광역시.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46667,
+          "sha256": "78c905b64e38f1605fbf261f8ef6a3adaeb4771b48bac1a57317d8fc7dbaa4d4"
+        },
+        {
+          "path": "datasets/province/occupation/history/2023/전국.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46020,
+          "sha256": "0484158c727d1470e3da5c995f3c90457691e07f91476e57c55b4cf590158259"
+        },
+        {
+          "path": "datasets/province/occupation/history/2023/전라남도.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46141,
+          "sha256": "91e9be2deff4fc0f3f476254e4524c5142259605f93f8428d3fe2c94d72c6067"
+        },
+        {
+          "path": "datasets/province/occupation/history/2023/전라북도.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46337,
+          "sha256": "f6a91109e12e4a4de1d87ff54260b93d53058eb19e8bd6082676f2a06411d973"
+        },
+        {
+          "path": "datasets/province/occupation/history/2023/제주특별자치도.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 47711,
+          "sha256": "fe489059361ba89351191df5e65493917318c576c9813db6424f8322a0dae79e"
+        },
+        {
+          "path": "datasets/province/occupation/history/2023/충청남도.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 45859,
+          "sha256": "9a210cd760ba240ac81f350dad6024c9a7b733d497de338d3c3a7b5b3a6b5cf0"
+        },
+        {
+          "path": "datasets/province/occupation/history/2023/충청북도.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46317,
+          "sha256": "a75431739222329b892580205c31e990eaffa57e6774a83f82ec40d4cb987955"
+        },
+        {
+          "path": "datasets/province/occupation/history/2024/강원특별자치도.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 48083,
+          "sha256": "0b9bdb0e580badc3710f8b030b79a840aae1663146adfbbf0977fd58b281a0c4"
+        },
+        {
+          "path": "datasets/province/occupation/history/2024/경기도.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46268,
+          "sha256": "5a769ac5a4f4c345267b8cefb8945bad034dd8323a6715c30a7c38dcdeff1a74"
+        },
+        {
+          "path": "datasets/province/occupation/history/2024/경상남도.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46455,
+          "sha256": "cb5e30c9cb5946e51139c4aeeb949546c48f86ab8ef8353e8c6093b03bc877ca"
+        },
+        {
+          "path": "datasets/province/occupation/history/2024/경상북도.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46801,
+          "sha256": "1d7414530e9cfaaf46d032d1edeb0ec42efa031559eaef325c0c9142b780383f"
+        },
+        {
+          "path": "datasets/province/occupation/history/2024/광주광역시.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46960,
+          "sha256": "e4b2e7c1a1b4093c41b2735f0f8f8b6b2bd176e4239e4a3a4e8bffa92091297b"
+        },
+        {
+          "path": "datasets/province/occupation/history/2024/대구광역시.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46973,
+          "sha256": "681b3d178648a852a95d00f844323cd3ebf7e247884a7ac052a0af899eada33f"
+        },
+        {
+          "path": "datasets/province/occupation/history/2024/대전광역시.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46797,
+          "sha256": "5fe7737ce1d433d6a9c47a6d8dd0ec1385c48e17b62acaea246c4785b0bd1ff7"
+        },
+        {
+          "path": "datasets/province/occupation/history/2024/부산광역시.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 47450,
+          "sha256": "70193c550a5a7b2ec0fb0ecb4e4c4b1274f6e72827e906041960d05fcf222503"
+        },
+        {
+          "path": "datasets/province/occupation/history/2024/서울특별시.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46858,
+          "sha256": "1311aa6f351cca02368dd468c9709489748259948f3e7f0df5604ff9a9fffb9d"
+        },
+        {
+          "path": "datasets/province/occupation/history/2024/세종특별자치시.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 47367,
+          "sha256": "0163d382dd487a377c1d76a8bbcdace217ef68cfde1ab6bc96ec8467ad10ba2f"
+        },
+        {
+          "path": "datasets/province/occupation/history/2024/울산광역시.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46765,
+          "sha256": "514311f890ad44ac307acd3cdde881b24faf49651e108b2b4b5a79f4e289f141"
+        },
+        {
+          "path": "datasets/province/occupation/history/2024/인천광역시.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46644,
+          "sha256": "5bee75b65662c90d9e6fc2b4b900171ec4f902377a7b2cc8a6b7f526f310aed6"
+        },
+        {
+          "path": "datasets/province/occupation/history/2024/전국.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 45987,
+          "sha256": "fa064555cee15032bc1932126e43dbea18b4ab7d84838135e394b13f3fc4ee5c"
+        },
+        {
+          "path": "datasets/province/occupation/history/2024/전라남도.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46534,
+          "sha256": "4f747aa39b7ac1359db3628027896ec87142d2d83485a57e3a1bcb3d08a8ccff"
+        },
+        {
+          "path": "datasets/province/occupation/history/2024/전라북도.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 45923,
+          "sha256": "9c6809f10c0ae4e2142054eb06ef04c2c1a6705e685204db9ccb71fb7b3f6469"
+        },
+        {
+          "path": "datasets/province/occupation/history/2024/제주특별자치도.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 47448,
+          "sha256": "438538ef39311d9ce337e11c390accbbb70361e2f0a7586c770a4e01657e7d52"
+        },
+        {
+          "path": "datasets/province/occupation/history/2024/충청남도.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46499,
+          "sha256": "a498031644c774ac8e508adcd23e4bfe5d420068bc48f78119acade7178d41e8"
+        },
+        {
+          "path": "datasets/province/occupation/history/2024/충청북도.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46265,
+          "sha256": "3df3a430fc51791273046185dae39dc83679c5ace453f81ea2b1531093ec3b8e"
+        },
+        {
+          "path": "datasets/province/occupation/history/2025/강원특별자치도.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 47816,
+          "sha256": "6abdacc4482955b979b136b1775fbf01f82d2aff42013f3b739e415fe244ec17"
+        },
+        {
+          "path": "datasets/province/occupation/history/2025/경기도.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46312,
+          "sha256": "cad57cab6a13bc09483b11bd93e199d6720b639888936875f6372bfb90a771bf"
+        },
+        {
+          "path": "datasets/province/occupation/history/2025/경상남도.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46748,
+          "sha256": "a8dc4e43ed9e9eb0e21119c1e5b890416782e33385cf38e04b1ea3e8b57671fa"
+        },
+        {
+          "path": "datasets/province/occupation/history/2025/경상북도.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46378,
+          "sha256": "52cf5bfc924429f29721351e788fa97da838a351eda9e60ee057c97dcad828e1"
+        },
+        {
+          "path": "datasets/province/occupation/history/2025/광주광역시.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46866,
+          "sha256": "fc3987900378d87833bdff9df548d42cd6e21f9bdda641c6f7d057ee3c1cf352"
+        },
+        {
+          "path": "datasets/province/occupation/history/2025/대구광역시.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46978,
+          "sha256": "fdf20b59e1443f483cea88f1b65c74961a471dd125b79d00a5b521b62a3bda5c"
+        },
+        {
+          "path": "datasets/province/occupation/history/2025/대전광역시.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46827,
+          "sha256": "8083f2ce30659b30a4762039dcc50a9c6b735acca48ce010cca7827f39f83c61"
+        },
+        {
+          "path": "datasets/province/occupation/history/2025/부산광역시.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46841,
+          "sha256": "36bf5ae952d5fb4d6d4f3eca4a43e06eb2bf43e6932a462b5f2bc83e8f3cb61f"
+        },
+        {
+          "path": "datasets/province/occupation/history/2025/서울특별시.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 47096,
+          "sha256": "2d3288dd31ec815366d36ba2ac5cd74fb44d5356e57864f696bbd38056fbbfa9"
+        },
+        {
+          "path": "datasets/province/occupation/history/2025/세종특별자치시.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 47739,
+          "sha256": "3860545465b7a80a735c431cb46af4184056bd41846f068e231d7ea3124717f5"
+        },
+        {
+          "path": "datasets/province/occupation/history/2025/울산광역시.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46724,
+          "sha256": "c24a066c5aa5e2a15a8a456939266041368613368258116a18029d7d4e3302dc"
+        },
+        {
+          "path": "datasets/province/occupation/history/2025/인천광역시.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46984,
+          "sha256": "e309b779529059947c80d8d700c7c76b6aa8ba2c0c127cfd88f36f1a52bb9929"
+        },
+        {
+          "path": "datasets/province/occupation/history/2025/전국.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 45893,
+          "sha256": "94ab60fdb589dbc86399d49ec7b09280c68008af947dcfeba738c3d108272286"
+        },
+        {
+          "path": "datasets/province/occupation/history/2025/전남광주통합특별시.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 32156,
+          "sha256": "18dbac11f86cb18bcab25713bfddc9a81ae2d08fb4ebb38ca309d9e94ce95682"
+        },
+        {
+          "path": "datasets/province/occupation/history/2025/전라남도.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46537,
+          "sha256": "e4d90db0c2e37ea720410b1b0abea4e23ace7dbc2e76418d7b7d93e6a4d87cb2"
+        },
+        {
+          "path": "datasets/province/occupation/history/2025/전라북도.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46815,
+          "sha256": "dda718ef6a063a3b21de3dcedd0ae13fa0ea320d44749fbbf475197c7c5985b3"
+        },
+        {
+          "path": "datasets/province/occupation/history/2025/제주특별자치도.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 47575,
+          "sha256": "d5d31a938b03179a07d37b1dbcdcb1b91cc5597f9d2b8c6a83fb28f41971003e"
+        },
+        {
+          "path": "datasets/province/occupation/history/2025/충청남도.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46052,
+          "sha256": "cb741889fcf35230c7dcb93f799714bde3a9b335ad826776ed60ed8b385762ca"
+        },
+        {
+          "path": "datasets/province/occupation/history/2025/충청북도.csv",
+          "kind": "history",
+          "rows": 156,
+          "bytes": 46415,
+          "sha256": "5f35fa08f0d7cc8cf1ecd79afd7f1df8832a143cc7b4be029c8dd3e74f10d7a6"
+        },
+        {
+          "path": "datasets/province/occupation/history/2026.csv",
+          "kind": "history",
+          "rows": 2469,
+          "bytes": 739468,
+          "sha256": "5fbdbd81ca205bcf2af7eab4f9cdacc33dddf262598a51f40498c7393f3800cf"
+        },
+        {
+          "path": "datasets/province/occupation/latest.csv",
+          "kind": "latest",
+          "rows": 247,
+          "bytes": 74303,
+          "sha256": "97c93edf1b6438a08a9505edbeacb511a7c9f75606807d013dbb6817a600cf6d"
+        },
+        {
+          "path": "summary/province/occupation/latest.json",
+          "kind": "summary",
+          "rows": null,
+          "bytes": 615782,
+          "sha256": "456360daae37c082092978f2d75b56d473022142ca6c2bea3423b9fd81d6b42f"
+        }
+      ],
+      "new_rows": 38503,
+      "revised_rows": 0,
+      "error": null
+    },
+    "province/age_unemployment_q": {
+      "scope": "province",
+      "dataset": "age_unemployment_q",
+      "title": "연령별 실업자",
+      "org_id": "101",
+      "table_id": "DT_1DA7095S",
+      "source_url": "https://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=DT_1DA7095S",
+      "frequency": "Q",
+      "status": "success",
+      "data_changed": true,
+      "row_count": 8312,
+      "last_attempt_at": "2026-12-15T01:16:14+00:00",
+      "last_success_at": "2026-12-15T01:16:14+00:00",
+      "last_data_change_at": "2026-12-15T01:16:14+00:00",
+      "first_period": "1999-Q3",
+      "latest_period": "2026-Q3",
+      "files": [
+        {
+          "path": "datasets/province/age_unemployment_q/history/1999.csv",
+          "kind": "history",
+          "rows": 102,
+          "bytes": 14468,
+          "sha256": "32bcc74bded0e4cae125cdd6116c8ae67ec26b84b3b8a2012cd6f141e28f38e8"
+        },
+        {
+          "path": "datasets/province/age_unemployment_q/history/2000.csv",
+          "kind": "history",
+          "rows": 271,
+          "bytes": 58830,
+          "sha256": "692d4827d630c764be3d352ace8ed8b9710e1efc3ab6ee2e5fc993d2e2be9aa0"
+        },
+        {
+          "path": "datasets/province/age_unemployment_q/history/2001.csv",
+          "kind": "history",
+          "rows": 271,
+          "bytes": 72454,
+          "sha256": "269c34dbaa32427a960c11b123dc96108bddf7d3272e4d2f56e151f06803bab1"
+        },
+        {
+          "path": "datasets/province/age_unemployment_q/history/2002.csv",
+          "kind": "history",
+          "rows": 264,
+          "bytes": 70732,
+          "sha256": "7a6edd4dae7515a980a3bf8cf188293838a55bc1fbcda42c3b55b445d602a649"
+        },
+        {
+          "path": "datasets/province/age_unemployment_q/history/2003.csv",
+          "kind": "history",
+          "rows": 270,
+          "bytes": 71609,
+          "sha256": "d350dac3cfc57a1baa83bb6cd8a83573756ab24367d9e205bfc80462ece9a34a"
+        },
+        {
+          "path": "datasets/province/age_unemployment_q/history/2004.csv",
+          "kind": "history",
+          "rows": 271,
+          "bytes": 72605,
+          "sha256": "072c35f9cca1cb5e841ae515f45f6ad6e05e5e49073898f3ef6027d18b3e0222"
+        },
+        {
+          "path": "datasets/province/age_unemployment_q/history/2005.csv",
+          "kind": "history",
+          "rows": 268,
+          "bytes": 71586,
+          "sha256": "fa98d0b8d98e533f0a80939034ee7277d6f311bf496146f5c6f08459d22573f7"
+        },
+        {
+          "path": "datasets/province/age_unemployment_q/history/2006.csv",
+          "kind": "history",
+          "rows": 268,
+          "bytes": 72416,
+          "sha256": "d9ed1be60fdc2c59a486301e327a3a96d7ee29aa0456d30ee91d1a902bc9cf2e"
+        },
+        {
+          "path": "datasets/province/age_unemployment_q/history/2007.csv",
+          "kind": "history",
+          "rows": 269,
+          "bytes": 72235,
+          "sha256": "50d9bc027c3c98f71b350bad45cf85dcb59e9aafa292f007e2ba3631ee71f5c2"
+        },
+        {
+          "path": "datasets/province/age_unemployment_q/history/2008.csv",
+          "kind": "history",
+          "rows": 272,
+          "bytes": 73604,
+          "sha256": "15c232c0cc2cb28707a85ed829901f10b82822ef3eadc0bcef64baa977dceef2"
+        },
+        {
+          "path": "datasets/province/age_unemployment_q/history/2009.csv",
+          "kind": "history",
+          "rows": 272,
+          "bytes": 73137,
+          "sha256": "6391a708c125da673b7d9d13a68cf90ccd2bcdc5893cbbe594b7113af9cf3c8d"
+        },
+        {
+          "path": "datasets/province/age_unemployment_q/history/2010.csv",
+          "kind": "history",
+          "rows": 272,
+          "bytes": 73225,
+          "sha256": "f3a16bfec5203f6f6ae1c5559213331f157cdb9947bf94d150238d98e78260dd"
+        },
+        {
+          "path": "datasets/province/age_unemployment_q/history/2011.csv",
+          "kind": "history",
+          "rows": 271,
+          "bytes": 73229,
+          "sha256": "0d9e1cc414025c008daec740524c1f9ec95face60d85ec524d0e617e8b28f9e1"
+        },
+        {
+          "path": "datasets/province/age_unemployment_q/history/2012.csv",
+          "kind": "history",
+          "rows": 272,
+          "bytes": 74244,
+          "sha256": "fa12f330ae1ac044cd19fdbf1681262ab4c6cbb23486d743f255419c6e5bbeac"
+        },
+        {
+          "path": "datasets/province/age_unemployment_q/history/2013.csv",
+          "kind": "history",
+          "rows": 270,
+          "bytes": 72701,
+          "sha256": "459c371d7500b88d7967de9b96468d9e26cf635313d144fd698e9089d1cfe039"
+        },
+        {
+          "path": "datasets/province/age_unemployment_q/history/2014.csv",
+          "kind": "history",
+          "rows": 272,
+          "bytes": 73233,
+          "sha256": "5bf76553291dcc3539692be239ac5b029fa8489b87df76ba435ec70805236713"
+        },
+        {
+          "path": "datasets/province/age_unemployment_q/history/2015.csv",
+          "kind": "history",
+          "rows": 272,
+          "bytes": 73820,
+          "sha256": "3bb3f3981f4d6548d1097aa0732f471fa059db9be8cdefe854997b84f702a38c"
+        },
+        {
+          "path": "datasets/province/age_unemployment_q/history/2016.csv",
+          "kind": "history",
+          "rows": 340,
+          "bytes": 85347,
+          "sha256": "9cce616ec71bb4ff20841f56d7793a5af3162359bb6a0a14ed6c32d54a04ca47"
+        },
+        {
+          "path": "datasets/province/age_unemployment_q/history/2017.csv",
+          "kind": "history",
+          "rows": 360,
+          "bytes": 96061,
+          "sha256": "0d3a60fad26f7c9044786c6abb45cfc087f1bdc699d98d4c620114ca4fc39c99"
+        },
+        {
+          "path": "datasets/province/age_unemployment_q/history/2018.csv",
+          "kind": "history",
+          "rows": 360,
+          "bytes": 98169,
+          "sha256": "3296a1abc4e7fda4ec00f377ddcc768b7d68790fc5c923e80c5c6589d7a40273"
+        },
+        {
+          "path": "datasets/province/age_unemployment_q/history/2019.csv",
+          "kind": "history",
+          "rows": 360,
+          "bytes": 99013,
+          "sha256": "197058b5f90d1f7f995d3aeac03ab98f33ee4cd5bdeb9919b5dbde864c3e17f0"
+        },
+        {
+          "path": "datasets/province/age_unemployment_q/history/2020.csv",
+          "kind": "history",
+          "rows": 360,
+          "bytes": 99457,
+          "sha256": "1e130dd63fcf9e97572886a3ca68508d9ebc6e2a0b735d2840d2577b419538b6"
+        },
+        {
+          "path": "datasets/province/age_unemployment_q/history/2021.csv",
+          "kind": "history",
+          "rows": 360,
+          "bytes": 98314,
+          "sha256": "f4ab307c36e7460febb3cea1336ad3d1c04f7a84521f2f3a056f04e0fe9bb48c"
+        },
+        {
+          "path": "datasets/province/age_unemployment_q/history/2022.csv",
+          "kind": "history",
+          "rows": 360,
+          "bytes": 98500,
+          "sha256": "6d9ea3bbbccc958d3b768cbe43cdc471a4468f6e442a92425826f5d62937f2e5"
+        },
+        {
+          "path": "datasets/province/age_unemployment_q/history/2023.csv",
+          "kind": "history",
+          "rows": 360,
+          "bytes": 97904,
+          "sha256": "dc145f577521be4acf0eb5dfff8e0c8db9c57d9ff7d2439423768f11b0eec9de"
+        },
+        {
+          "path": "datasets/province/age_unemployment_q/history/2024.csv",
+          "kind": "history",
+          "rows": 360,
+          "bytes": 98554,
+          "sha256": "c95a7c893b161949e641df2a2b87b837c4cd23ac0cb8b9a431b79ea5041d72d0"
+        },
+        {
+          "path": "datasets/province/age_unemployment_q/history/2025.csv",
+          "kind": "history",
+          "rows": 380,
+          "bytes": 102284,
+          "sha256": "4ce2c8c76540aad9a13d02eea1d95cff01c84341fb2415d15b0975abab8aa31a"
+        },
+        {
+          "path": "datasets/province/age_unemployment_q/history/2026.csv",
+          "kind": "history",
+          "rows": 285,
+          "bytes": 77964,
+          "sha256": "6a1bc3a3131e8fd8cc238fe6cdda72ccd0fe05e1596540dfae9f6b46d1cde90f"
+        },
+        {
+          "path": "datasets/province/age_unemployment_q/latest.csv",
+          "kind": "latest",
+          "rows": 95,
+          "bytes": 26201,
+          "sha256": "765bc22b2978debbda583b7441a89ce7c294e3e7151bd803b8231168d6e35482"
+        },
+        {
+          "path": "summary/province/age_unemployment_q/latest.json",
+          "kind": "summary",
+          "rows": null,
+          "bytes": 247029,
+          "sha256": "d670ab3dfbd7d205bc3e3e01d6d25a9d06475067373215de2a4f716f3ace05cc"
+        }
+      ],
+      "new_rows": 8312,
+      "revised_rows": 0,
+      "error": null
+    },
+    "province/inactive_population": {
+      "scope": "province",
+      "dataset": "inactive_population",
+      "title": "비경제활동인구",
+      "org_id": "101",
+      "table_id": "DT_1DA7146S",
+      "source_url": "https://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=DT_1DA7146S",
+      "frequency": "M",
+      "status": "success",
+      "data_changed": true,
+      "row_count": 31623,
+      "last_attempt_at": "2026-12-15T01:16:14+00:00",
+      "last_success_at": "2026-12-15T01:16:14+00:00",
+      "last_data_change_at": "2026-12-15T01:16:14+00:00",
+      "first_period": "1999-06",
+      "latest_period": "2026-10",
+      "files": [
+        {
+          "path": "datasets/province/inactive_population/history/1999.csv",
+          "kind": "history",
+          "rows": 609,
+          "bytes": 101074,
+          "sha256": "f59a849a4c37102783412c47e9abf57586e42f4da9a0dbec0d27fd0968639579"
+        },
+        {
+          "path": "datasets/province/inactive_population/history/2000.csv",
+          "kind": "history",
+          "rows": 1056,
+          "bytes": 277869,
+          "sha256": "93fbb95d2cf89e2c9d7d6ba3db107a823aa43f8e4c44c7fb4585ebb2c1c16d1f"
+        },
+        {
+          "path": "datasets/province/inactive_population/history/2001.csv",
+          "kind": "history",
+          "rows": 1044,
+          "bytes": 311885,
+          "sha256": "d6052144b827686ca4e67056e84b975b27d656ff48df8d76432d4ebf0b21da01"
+        },
+        {
+          "path": "datasets/province/inactive_population/history/2002.csv",
+          "kind": "history",
+          "rows": 1044,
+          "bytes": 312370,
+          "sha256": "f07c91a352982810b04803c881aa53f4eaa0428d8646a16d9036c9062913ea04"
+        },
+        {
+          "path": "datasets/province/inactive_population/history/2003.csv",
+          "kind": "history",
+          "rows": 1140,
+          "bytes": 330679,
+          "sha256": "9bc3ccd7a7544c2a511e049f44b2db082f4678b46331a19ff2175403a19ebf92"
+        },
+        {
+          "path": "datasets/province/inactive_population/history/2004.csv",
+          "kind": "history",
+          "rows": 1140,
+          "bytes": 342199,
+          "sha256": "1fd1ca66beb9d6b2a060ec12c68f414833a73eb76eec181ae704dbfbb891940d"
+        },
+        {
+          "path": "datasets/province/inactive_population/history/2005.csv",
+          "kind": "history",
+          "rows": 1140,
+          "bytes": 341528,
+          "sha256": "ebff924a4adde1718df6efa4647eea7b2f32b389479a5e205d47e915d5138b4d"
+        },
+        {
+          "path": "datasets/province/inactive_population/history/2006.csv",
+          "kind": "history",
+          "rows": 1140,
+          "bytes": 340904,
+          "sha256": "12cdb1bfa66ae54b7676558375d942b806f11c9d4d06d439a7e3420a10b3aa5b"
+        },
+        {
+          "path": "datasets/province/inactive_population/history/2007.csv",
+          "kind": "history",
+          "rows": 1140,
+          "bytes": 341730,
+          "sha256": "a4024d40718d3e054faff4a94e049293bd88cd250559ff8b1077309bcf749bc0"
+        },
+        {
+          "path": "datasets/province/inactive_population/history/2008.csv",
+          "kind": "history",
+          "rows": 1140,
+          "bytes": 339981,
+          "sha256": "3e0b516089adc6dfaead63e0a2c641993fd9efbafa87c1f85ec9bf39caa87b1c"
+        },
+        {
+          "path": "datasets/province/inactive_population/history/2009.csv",
+          "kind": "history",
+          "rows": 1140,
+          "bytes": 340671,
+          "sha256": "2b7baa35bbee3e160d2d110aa173071b3f11c9ee215180e6d98abc30da2eaf5e"
+        },
+        {
+          "path": "datasets/province/inactive_population/history/2010.csv",
+          "kind": "history",
+          "rows": 1140,
+          "bytes": 341729,
+          "sha256": "6360f93dce50f69340f4944bfe0353006512f060eddf2cc0815015c9df73a73f"
+        },
+        {
+          "path": "datasets/province/inactive_population/history/2011.csv",
+          "kind": "history",
+          "rows": 1140,
+          "bytes": 341597,
+          "sha256": "d6f52a63298afe93fd5aa64d918139d186b8ee78fa077da4fbae06c1e86ab516"
+        },
+        {
+          "path": "datasets/province/inactive_population/history/2012.csv",
+          "kind": "history",
+          "rows": 1140,
+          "bytes": 341403,
+          "sha256": "66573e82084046625de125b0430486fb3b0dac8dd66488259241e5fe3ed20ba3"
+        },
+        {
+          "path": "datasets/province/inactive_population/history/2013.csv",
+          "kind": "history",
+          "rows": 1140,
+          "bytes": 341978,
+          "sha256": "4f11544e042e89b34c13bb3dc599373f31148690bb561fad386ff89dd7bd22b3"
+        },
+        {
+          "path": "datasets/province/inactive_population/history/2014.csv",
+          "kind": "history",
+          "rows": 1140,
+          "bytes": 341587,
+          "sha256": "9b4414b9933d24677237fb9046285e968454f27b1c142f8fca4d741178d885fd"
+        },
+        {
+          "path": "datasets/province/inactive_population/history/2015.csv",
+          "kind": "history",
+          "rows": 1140,
+          "bytes": 341609,
+          "sha256": "d1a0dc1e8a0144644528acf5574421b08f318fdce0e9e6cc94b80de66d709e8b"
+        },
+        {
+          "path": "datasets/province/inactive_population/history/2016.csv",
+          "kind": "history",
+          "rows": 1140,
+          "bytes": 341382,
+          "sha256": "29dcef19183258291093986beda0633fd20dbf47eafcba191d2bbfe0d07acb13"
+        },
+        {
+          "path": "datasets/province/inactive_population/history/2017.csv",
+          "kind": "history",
+          "rows": 1200,
+          "bytes": 353550,
+          "sha256": "1663df3c29c61bbd2c1cc1f7a850fca64f42d8455c508ac45d89142ceac791a5"
+        },
+        {
+          "path": "datasets/province/inactive_population/history/2018.csv",
+          "kind": "history",
+          "rows": 1200,
+          "bytes": 360734,
+          "sha256": "ffe914327176aca64ab1ce707bd18a7a72ebb927260a09af1af6aa0f1e969998"
+        },
+        {
+          "path": "datasets/province/inactive_population/history/2019.csv",
+          "kind": "history",
+          "rows": 1200,
+          "bytes": 359910,
+          "sha256": "6b0a3a4c9a7519a4029347f356a5137ea8130dc57579f12cb50c7fa5a6aa934e"
+        },
+        {
+          "path": "datasets/province/inactive_population/history/2020.csv",
+          "kind": "history",
+          "rows": 1200,
+          "bytes": 360088,
+          "sha256": "11fcb7cfa45aac78fd38b9bc801c53a9e791a1753555e65aef864cc4e3df2fa4"
+        },
+        {
+          "path": "datasets/province/inactive_population/history/2021.csv",
+          "kind": "history",
+          "rows": 1200,
+          "bytes": 360310,
+          "sha256": "c6964cbb67bc68ae1ce714ad164ed2f6c0f5062794ab3da424d1f140187e7c35"
+        },
+        {
+          "path": "datasets/province/inactive_population/history/2022.csv",
+          "kind": "history",
+          "rows": 1200,
+          "bytes": 362014,
+          "sha256": "b03f72dafdc32096830aa443c998b5ca52bc5760438971fcf8c1a6cb2e34af5b"
+        },
+        {
+          "path": "datasets/province/inactive_population/history/2023.csv",
+          "kind": "history",
+          "rows": 1200,
+          "bytes": 360741,
+          "sha256": "a0581a25eefa093300c2180c20e1fe238d31ce73913eb119180d69cdc286c3ef"
+        },
+        {
+          "path": "datasets/province/inactive_population/history/2024.csv",
+          "kind": "history",
+          "rows": 1200,
+          "bytes": 359921,
+          "sha256": "d0ca1163cc79129beda777397f2f4f9e5f3f33bcc59aff9c692b5ab127eb4e2e"
+        },
+        {
+          "path": "datasets/province/inactive_population/history/2025.csv",
+          "kind": "history",
+          "rows": 1260,
+          "bytes": 373864,
+          "sha256": "1aacdc76a60a18b273b49d7536940f3d532543f3119dd625f00a1a8ea11cd157"
+        },
+        {
+          "path": "datasets/province/inactive_population/history/2026.csv",
+          "kind": "history",
+          "rows": 1050,
+          "bytes": 315040,
+          "sha256": "5c86e685c4de535163514913579fcdb582a46cce32b0459b41340eb43aff0bbf"
+        },
+        {
+          "path": "datasets/province/inactive_population/latest.csv",
+          "kind": "latest",
+          "rows": 105,
+          "bytes": 31497,
+          "sha256": "d19edfca14f7af5fc63df5c3d6b9e19869678699f46ffdf94013548f818e09dd"
+        },
+        {
+          "path": "summary/province/inactive_population/latest.json",
+          "kind": "summary",
+          "rows": null,
+          "bytes": 252847,
+          "sha256": "28b69b804ad4d29908886e15b56ed42eb0ac5adf5f5d1663e73bb3680c456b80"
+        }
+      ],
+      "new_rows": 31623,
+      "revised_rows": 0,
+      "error": null
+    },
+    "gyeonggi31/activity": {
+      "scope": "gyeonggi31",
+      "dataset": "activity",
+      "title": "경제활동인구현황",
+      "org_id": "101",
+      "table_id": "DT_1ES3A01S",
+      "source_url": "https://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=DT_1ES3A01S",
+      "frequency": "H",
+      "status": "success",
+      "data_changed": true,
+      "row_count": 7524,
+      "last_attempt_at": "2026-12-15T01:16:14+00:00",
+      "last_success_at": "2026-12-15T01:16:14+00:00",
+      "last_data_change_at": "2026-12-15T01:16:14+00:00",
+      "first_period": "2013-상반기",
+      "latest_period": "2026-상반기",
+      "files": [
+        {
+          "path": "datasets/gyeonggi31/activity/history/2013.csv",
+          "kind": "history",
+          "rows": 549,
+          "bytes": 64693,
+          "sha256": "b7d95653fc253efb2feddc52dc012b6ef5e5391386d6dc4f7969ba01d6ead874"
+        },
+        {
+          "path": "datasets/gyeonggi31/activity/history/2014.csv",
+          "kind": "history",
+          "rows": 558,
+          "bytes": 110560,
+          "sha256": "f8d7c283cdcf0df707712ca66cef3fecfa4a72daa5b974740ceba907215afb53"
+        },
+        {
+          "path": "datasets/gyeonggi31/activity/history/2015.csv",
+          "kind": "history",
+          "rows": 558,
+          "bytes": 111016,
+          "sha256": "42b0b3b8a8ee7a96d7d44756504ae40dc2a7e73c98705e9e6a0fbc9855144043"
+        },
+        {
+          "path": "datasets/gyeonggi31/activity/history/2016.csv",
+          "kind": "history",
+          "rows": 558,
+          "bytes": 111342,
+          "sha256": "6e795d63a7e009fa2070200f9fcd85c5f5d0682fe727d5eeee49e24d00190c66"
+        },
+        {
+          "path": "datasets/gyeonggi31/activity/history/2017.csv",
+          "kind": "history",
+          "rows": 558,
+          "bytes": 111087,
+          "sha256": "15fbebec09402654e26582ac44256319ecf3191f6a41acf59439394040df14ca"
+        },
+        {
+          "path": "datasets/gyeonggi31/activity/history/2018.csv",
+          "kind": "history",
+          "rows": 558,
+          "bytes": 110945,
+          "sha256": "d2f7abb46d44416ff1051d03f702b7e84446822fbf56a3ed0adde59aa7648e8f"
+        },
+        {
+          "path": "datasets/gyeonggi31/activity/history/2019.csv",
+          "kind": "history",
+          "rows": 558,
+          "bytes": 110911,
+          "sha256": "689c4e16315a92d2e3d2a6f1b50fbe0f2622d87583839bc161698d798cf9400c"
+        },
+        {
+          "path": "datasets/gyeonggi31/activity/history/2020.csv",
+          "kind": "history",
+          "rows": 558,
+          "bytes": 111231,
+          "sha256": "7618907f32519073aa65560299f1abf02199e32af6dd075b57b902f02b0dddbd"
+        },
+        {
+          "path": "datasets/gyeonggi31/activity/history/2021.csv",
+          "kind": "history",
+          "rows": 558,
+          "bytes": 110986,
+          "sha256": "0ca44a1290b371d52481d6896e4d525231e2a881e39d80a3d7301605c23ebc20"
+        },
+        {
+          "path": "datasets/gyeonggi31/activity/history/2022.csv",
+          "kind": "history",
+          "rows": 558,
+          "bytes": 110536,
+          "sha256": "f1378b3b91eb4400cee6598043f75325f06f9da322c0ae5efaeb1b35aeef2c08"
+        },
+        {
+          "path": "datasets/gyeonggi31/activity/history/2023.csv",
+          "kind": "history",
+          "rows": 558,
+          "bytes": 111789,
+          "sha256": "c634a1bc5317e41eac35683c252108a6a53f48014af038c8b912bb6104131654"
+        },
+        {
+          "path": "datasets/gyeonggi31/activity/history/2024.csv",
+          "kind": "history",
+          "rows": 558,
+          "bytes": 111428,
+          "sha256": "5aad1fbdfd243cd38f5cd303f02ef2654254f20a600031875fbccac11dff5891"
+        },
+        {
+          "path": "datasets/gyeonggi31/activity/history/2025.csv",
+          "kind": "history",
+          "rows": 558,
+          "bytes": 111975,
+          "sha256": "3a71032918aa791ea6b333c61cad89afa6616e0f4aeefdaebb2cacbfb0ab4417"
+        },
+        {
+          "path": "datasets/gyeonggi31/activity/history/2026.csv",
+          "kind": "history",
+          "rows": 279,
+          "bytes": 56143,
+          "sha256": "50a689c0b06fc72fb3efd7b5229f774c7d952e939d2222c447f347eca87e73d3"
+        },
+        {
+          "path": "datasets/gyeonggi31/activity/latest.csv",
+          "kind": "latest",
+          "rows": 279,
+          "bytes": 56143,
+          "sha256": "50a689c0b06fc72fb3efd7b5229f774c7d952e939d2222c447f347eca87e73d3"
+        },
+        {
+          "path": "summary/gyeonggi31/activity/latest.json",
+          "kind": "summary",
+          "rows": null,
+          "bytes": 762925,
+          "sha256": "ede3c6db920a050a993a3e914fad33d3295d3d6403ee0defd97469887ffeda6b"
+        }
+      ],
+      "new_rows": 7524,
+      "revised_rows": 0,
+      "error": null
+    },
+    "gyeonggi31/age": {
+      "scope": "gyeonggi31",
+      "dataset": "age",
+      "title": "연령별 취업자",
+      "org_id": "101",
+      "table_id": "DT_1ES3A03_A01S",
+      "source_url": "https://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=DT_1ES3A03_A01S",
+      "frequency": "H",
+      "status": "success",
+      "data_changed": true,
+      "row_count": 11148,
+      "last_attempt_at": "2026-12-15T01:16:14+00:00",
+      "last_success_at": "2026-12-15T01:16:14+00:00",
+      "last_data_change_at": "2026-12-15T01:16:14+00:00",
+      "first_period": "2013-상반기",
+      "latest_period": "2026-상반기",
+      "files": [
+        {
+          "path": "datasets/gyeonggi31/age/history/2013.csv",
+          "kind": "history",
+          "rows": 732,
+          "bytes": 89088,
+          "sha256": "18cbdf2d438ecff401efbf95f81babd5389687fc03f7af0db5a17fd7daba9578"
+        },
+        {
+          "path": "datasets/gyeonggi31/age/history/2014.csv",
+          "kind": "history",
+          "rows": 744,
+          "bytes": 156239,
+          "sha256": "7c1c92fba1a6e6e97a8f1101012dbf21c68341b89bde6598e6883a4ce0e480c4"
+        },
+        {
+          "path": "datasets/gyeonggi31/age/history/2015.csv",
+          "kind": "history",
+          "rows": 744,
+          "bytes": 157634,
+          "sha256": "0175bd4e41c3513776b47fa9220395027608310d153f0f220f3e32f17d9b7473"
+        },
+        {
+          "path": "datasets/gyeonggi31/age/history/2016.csv",
+          "kind": "history",
+          "rows": 744,
+          "bytes": 157369,
+          "sha256": "5ab3128a90e655c0416cab5b4839b02f71c4952a0c2201690a09fe1a81763023"
+        },
+        {
+          "path": "datasets/gyeonggi31/age/history/2017.csv",
+          "kind": "history",
+          "rows": 806,
+          "bytes": 164276,
+          "sha256": "b1c200cca1fab6793246e46dc4af6e0806b28f5aa45b2495139d89a32a5be3a1"
+        },
+        {
+          "path": "datasets/gyeonggi31/age/history/2018.csv",
+          "kind": "history",
+          "rows": 868,
+          "bytes": 179019,
+          "sha256": "8d4cff2a1aa786951a21789b505199c0d0ce87bdb897a89222dcdb656d5da505"
+        },
+        {
+          "path": "datasets/gyeonggi31/age/history/2019.csv",
+          "kind": "history",
+          "rows": 868,
+          "bytes": 183740,
+          "sha256": "1184736fec3a2d544f5c0bdc521ff08e1f02eb5d35e608f51f4b48a873a70112"
+        },
+        {
+          "path": "datasets/gyeonggi31/age/history/2020.csv",
+          "kind": "history",
+          "rows": 868,
+          "bytes": 185431,
+          "sha256": "e36a21f8f0f2292ce863da51589bfeca7da1a3576287ac7ca1bda94947cc8f72"
+        },
+        {
+          "path": "datasets/gyeonggi31/age/history/2021.csv",
+          "kind": "history",
+          "rows": 868,
+          "bytes": 183013,
+          "sha256": "7f5d919a73393d762d47e4da86db5d8bd30c04962f13746dedc0cf8c0480bae0"
+        },
+        {
+          "path": "datasets/gyeonggi31/age/history/2022.csv",
+          "kind": "history",
+          "rows": 868,
+          "bytes": 183125,
+          "sha256": "ec2c2f1062dccbe9ebca3c33782e17957cc4b44d098d751a25c425fcd554b2a1"
+        },
+        {
+          "path": "datasets/gyeonggi31/age/history/2023.csv",
+          "kind": "history",
+          "rows": 868,
+          "bytes": 184501,
+          "sha256": "90cf4367390bdea4237f736f80d4822979659104755d5e9bb290434b40b64e53"
+        },
+        {
+          "path": "datasets/gyeonggi31/age/history/2024.csv",
+          "kind": "history",
+          "rows": 868,
+          "bytes": 185304,
+          "sha256": "6c0d2660b2d0b6ae3c1dac6b6cb579317ede7385991be6d71ec664b56f420571"
+        },
+        {
+          "path": "datasets/gyeonggi31/age/history/2025.csv",
+          "kind": "history",
+          "rows": 868,
+          "bytes": 183996,
+          "sha256": "0563cc4b1dbfbbad09c73de696c2371620598bb3a3afa485113320be94e9f66f"
+        },
+        {
+          "path": "datasets/gyeonggi31/age/history/2026.csv",
+          "kind": "history",
+          "rows": 434,
+          "bytes": 93108,
+          "sha256": "0352ea25ffeb8df46eb836511f6531a3c716741b86a44b0fc77cbb8f121667ba"
+        },
+        {
+          "path": "datasets/gyeonggi31/age/latest.csv",
+          "kind": "latest",
+          "rows": 434,
+          "bytes": 93108,
+          "sha256": "0352ea25ffeb8df46eb836511f6531a3c716741b86a44b0fc77cbb8f121667ba"
+        },
+        {
+          "path": "summary/gyeonggi31/age/latest.json",
+          "kind": "summary",
+          "rows": null,
+          "bytes": 3952,
+          "sha256": "4104a9df1144cc17a600195a7229f0be8d782fd6646e6a80d38a825188c8676a"
+        },
+        {
+          "path": "summary/gyeonggi31/age/new_records/가평군-1.json",
+          "kind": "summary_part",
+          "rows": 33,
+          "bytes": 12033,
+          "sha256": "6046addadc6b22d043af627ebb57aa0ae1389349da198c8d3582a15aae49e1b8"
+        },
+        {
+          "path": "summary/gyeonggi31/age/new_records/고양시-1.json",
+          "kind": "summary_part",
+          "rows": 20,
+          "bytes": 7364,
+          "sha256": "fe002979c118d38ba7b122d7f3119f5a67ffeab35037c39a6fe4179458298635"
+        },
+        {
+          "path": "summary/gyeonggi31/age/new_records/과천시-1.json",
+          "kind": "summary_part",
+          "rows": 29,
+          "bytes": 10679,
+          "sha256": "93288e066646bb7b234a79219088a7f387bce8593786d3859c2cdc516bf16f3c"
+        },
+        {
+          "path": "summary/gyeonggi31/age/new_records/광명시-1.json",
+          "kind": "summary_part",
+          "rows": 53,
+          "bytes": 19448,
+          "sha256": "1a674b9a405a67a6c4d8b499c8ae84584110689ca78496a71a4588b6139cb733"
+        },
+        {
+          "path": "summary/gyeonggi31/age/new_records/광주시-1.json",
+          "kind": "summary_part",
+          "rows": 15,
+          "bytes": 5497,
+          "sha256": "2f7fec1e9f527e50b45591567b9f956478ceceb1335b16c47f102afd6578a7b4"
+        },
+        {
+          "path": "summary/gyeonggi31/age/new_records/구리시-1.json",
+          "kind": "summary_part",
+          "rows": 10,
+          "bytes": 3689,
+          "sha256": "655255a5692d6a27cd2d958c737cf59f356655fcb41c27dc550cb74237452618"
+        },
+        {
+          "path": "summary/gyeonggi31/age/new_records/군포시-1.json",
+          "kind": "summary_part",
+          "rows": 22,
+          "bytes": 8064,
+          "sha256": "846afcf97bb97e56f3c2ba343a31569fc0c4897e45ebc163678f695f03339cc8"
+        },
+        {
+          "path": "summary/gyeonggi31/age/new_records/김포시-1.json",
+          "kind": "summary_part",
+          "rows": 6,
+          "bytes": 2239,
+          "sha256": "cc52b90342f0033eaa6d12f278df128221c944beea935eae5d7451b76ef6f1b9"
+        },
+        {
+          "path": "summary/gyeonggi31/age/new_records/남양주시-1.json",
+          "kind": "summary_part",
+          "rows": 28,
+          "bytes": 10270,
+          "sha256": "4ef53ea9d59ff636106e6fbeb29b19da1886240e2349ede5dab8884d679829be"
+        },
+        {
+          "path": "summary/gyeonggi31/age/new_records/동두천시-1.json",
+          "kind": "summary_part",
+          "rows": 17,
+          "bytes": 6317,
+          "sha256": "750051ceaf950a02765ca2ed04e12632d0ea06f964adf96565ef9d3c0775441c"
+        },
+        {
+          "path": "summary/gyeonggi31/age/new_records/부천시-1.json",
+          "kind": "summary_part",
+          "rows": 22,
+          "bytes": 8032,
+          "sha256": "e633498cb451aae2f8f262909b284d2b7ac35dffa24223233d6d7c8e83b27cb8"
+        },
+        {
+          "path": "summary/gyeonggi31/age/new_records/성남시-1.json",
+          "kind": "summary_part",
+          "rows": 15,
+          "bytes": 5497,
+          "sha256": "34507d0f0c5c87f70e7586eda06941335c47d8ed04c21f8f4b79c5613ba35bcc"
+        },
+        {
+          "path": "summary/gyeonggi31/age/new_records/수원시-1.json",
+          "kind": "summary_part",
+          "rows": 28,
+          "bytes": 10283,
+          "sha256": "04bed39dc45a6a0e440094e6a11f30d82358bea67a939158d08481e55027b8d0"
+        },
+        {
+          "path": "summary/gyeonggi31/age/new_records/시흥시-1.json",
+          "kind": "summary_part",
+          "rows": 38,
+          "bytes": 13961,
+          "sha256": "ee84b789742191098527dec4ea1dfa4ec49c0ccef32b61326181c848d5bbe3d7"
+        },
+        {
+          "path": "summary/gyeonggi31/age/new_records/안산시-1.json",
+          "kind": "summary_part",
+          "rows": 9,
+          "bytes": 3319,
+          "sha256": "b7a2c1e183548d05c08afc0628f5f22737a55645ea1c76d74726e2554b678e53"
+        },
+        {
+          "path": "summary/gyeonggi31/age/new_records/안성시-1.json",
+          "kind": "summary_part",
+          "rows": 31,
+          "bytes": 11350,
+          "sha256": "294ed93e34ffa7a729b1ac69b1585517f71d5fe398eef0bdc245703b07861b12"
+        },
+        {
+          "path": "summary/gyeonggi31/age/new_records/안양시-1.json",
+          "kind": "summary_part",
+          "rows": 9,
+          "bytes": 3328,
+          "sha256": "90fedc57712b8c9217dc91275df085a364c672a6ebd203c70d1d1a4835753d9c"
+        },
+        {
+          "path": "summary/gyeonggi31/age/new_records/양주시-1.json",
+          "kind": "summary_part",
+          "rows": 40,
+          "bytes": 14555,
+          "sha256": "63871175ce6da66dfe97df87ec0d44d5bbe4e7541fb40d461c1fc556782655a4"
+        },
+        {
+          "path": "summary/gyeonggi31/age/new_records/양평군-1.json",
+          "kind": "summary_part",
+          "rows": 18,
+          "bytes": 6591,
+          "sha256": "eb6d5ff755893fe9ba2d50473f4e49703fa7b1b12ff4fc95918974e401513a74"
+        },
+        {
+          "path": "summary/gyeonggi31/age/new_records/여주시-1.json",
+          "kind": "summary_part",
+          "rows": 45,
+          "bytes": 16497,
+          "sha256": "63bd55ca60e140d7dca5ae681c8966d84ce37c2ea7b9d335b9362de8b476c883"
+        },
+        {
+          "path": "summary/gyeonggi31/age/new_records/연천군-1.json",
+          "kind": "summary_part",
+          "rows": 35,
+          "bytes": 12846,
+          "sha256": "33059e85ccd0961c836d9114d8c877be4afb718f32b9b60b92c04b142bd24175"
+        },
+        {
+          "path": "summary/gyeonggi31/age/new_records/오산시-1.json",
+          "kind": "summary_part",
+          "rows": 14,
+          "bytes": 5121,
+          "sha256": "29b535d956be5fc83269f3e14840b333a0de36d01e5df310d4db4c9050fbcc56"
+        },
+        {
+          "path": "summary/gyeonggi31/age/new_records/용인시-1.json",
+          "kind": "summary_part",
+          "rows": 12,
+          "bytes": 4398,
+          "sha256": "947f0c38a86ad16efd8af85f2c2e9d093e39f617fa7267da685b6328d9dfd9e0"
+        },
+        {
+          "path": "summary/gyeonggi31/age/new_records/의왕시-1.json",
+          "kind": "summary_part",
+          "rows": 21,
+          "bytes": 7757,
+          "sha256": "2b6d468b158fc59b1d8286c43f87ca9afc327bb61ec3c8efd24a4cf0850150cc"
+        },
+        {
+          "path": "summary/gyeonggi31/age/new_records/의정부시-1.json",
+          "kind": "summary_part",
+          "rows": 33,
+          "bytes": 12240,
+          "sha256": "118c6698113b98958859f6089bd1a56bf28bf4630deb9c42b39d56a970e55791"
+        },
+        {
+          "path": "summary/gyeonggi31/age/new_records/이천시-1.json",
+          "kind": "summary_part",
+          "rows": 24,
+          "bytes": 8734,
+          "sha256": "90698f5f8c25eb010a5a3b9890b9fb1f5a8fe4e6652154d3e215ad33e938e8df"
+        },
+        {
+          "path": "summary/gyeonggi31/age/new_records/파주시-1.json",
+          "kind": "summary_part",
+          "rows": 27,
+          "bytes": 9853,
+          "sha256": "b23c765db8e9f5be6a3aee15ca4c8870bb0e4288a31ce0d63a6777007290cf0e"
+        },
+        {
+          "path": "summary/gyeonggi31/age/new_records/평택시-1.json",
+          "kind": "summary_part",
+          "rows": 12,
+          "bytes": 4390,
+          "sha256": "57359e8d108c210dcd11751c76c1f0f66bc1f637833d791d01194faf67849b99"
+        },
+        {
+          "path": "summary/gyeonggi31/age/new_records/포천시-1.json",
+          "kind": "summary_part",
+          "rows": 12,
+          "bytes": 4453,
+          "sha256": "359e6789e0335620e8b6868991dd2f3f154399595a76ed46ef89752a987cc15e"
+        },
+        {
+          "path": "summary/gyeonggi31/age/new_records/하남시-1.json",
+          "kind": "summary_part",
+          "rows": 17,
+          "bytes": 6279,
+          "sha256": "4fc76eed29b8a07398d384cb79cbd326c7621f745ba205b227c38f399bb20885"
+        },
+        {
+          "path": "summary/gyeonggi31/age/new_records/화성시-1.json",
+          "kind": "summary_part",
+          "rows": 47,
+          "bytes": 17203,
+          "sha256": "98290b896c29890c9597cb5e2b992a62a78a5998e3351b84ea56236d33c1c21f"
+        },
+        {
+          "path": "summary/gyeonggi31/age/series/가평군-1.json",
+          "kind": "summary_part",
+          "rows": 14,
+          "bytes": 29258,
+          "sha256": "b18df08ca2c55500eb3ff52976a22ff4b912a38d7cc0ecd901892754ff73a065"
+        },
+        {
+          "path": "summary/gyeonggi31/age/series/고양시-1.json",
+          "kind": "summary_part",
+          "rows": 14,
+          "bytes": 29797,
+          "sha256": "304f0730be70337ee0408caea7ab21adb211c0f9f3e98a322209811404eb94d6"
+        },
+        {
+          "path": "summary/gyeonggi31/age/series/과천시-1.json",
+          "kind": "summary_part",
+          "rows": 14,
+          "bytes": 29263,
+          "sha256": "5570827d487e13ec458add3db500dd681ba4ccbaf4cacc90d662a1caacef7b6b"
+        },
+        {
+          "path": "summary/gyeonggi31/age/series/광명시-1.json",
+          "kind": "summary_part",
+          "rows": 14,
+          "bytes": 29628,
+          "sha256": "8a2dd917a5dd8cb24cd15b189247e0c97158b01ea64d096489afbaa9c57ca49a"
+        },
+        {
+          "path": "summary/gyeonggi31/age/series/광주시-1.json",
+          "kind": "summary_part",
+          "rows": 14,
+          "bytes": 29478,
+          "sha256": "a3d88f706ed0a937a762b262d2595b5f8c070d8ad25e08089571b4db59326ca2"
+        },
+        {
+          "path": "summary/gyeonggi31/age/series/구리시-1.json",
+          "kind": "summary_part",
+          "rows": 14,
+          "bytes": 29552,
+          "sha256": "aab5dd376cfc06d016ef4850fb5ace37e22b385b17c514c0219eb606701f1ee5"
+        },
+        {
+          "path": "summary/gyeonggi31/age/series/군포시-1.json",
+          "kind": "summary_part",
+          "rows": 14,
+          "bytes": 29686,
+          "sha256": "639a51b59c004e59c9a00803e212ba9e372509d44eb6f6c07da4d97863800225"
+        },
+        {
+          "path": "summary/gyeonggi31/age/series/김포시-1.json",
+          "kind": "summary_part",
+          "rows": 14,
+          "bytes": 29876,
+          "sha256": "d7cead178e006ec66833cb28923d3f2d2303227f5d1f9d1aba379ef7fbaef96d"
+        },
+        {
+          "path": "summary/gyeonggi31/age/series/남양주시-1.json",
+          "kind": "summary_part",
+          "rows": 14,
+          "bytes": 29869,
+          "sha256": "aa76708aaea0d73697a829b28eeb8718240cfcd380ae9a38a8727dc62d93bba4"
+        },
+        {
+          "path": "summary/gyeonggi31/age/series/동두천시-1.json",
+          "kind": "summary_part",
+          "rows": 14,
+          "bytes": 29418,
+          "sha256": "e56a2893547a29a1265966f5bf8652c78a81a6880a86e5da4231bd0a22e5a2a9"
+        },
+        {
+          "path": "summary/gyeonggi31/age/series/부천시-1.json",
+          "kind": "summary_part",
+          "rows": 14,
+          "bytes": 29610,
+          "sha256": "b5a29a0ddfce35ab29e20906278d6e01eead7997e9ebb1248b754bf048a32761"
+        },
+        {
+          "path": "summary/gyeonggi31/age/series/성남시-1.json",
+          "kind": "summary_part",
+          "rows": 14,
+          "bytes": 29874,
+          "sha256": "eaac5b2d3a5b9117879303b290ee74850a884515e394a996d712a3489dddccd6"
+        },
+        {
+          "path": "summary/gyeonggi31/age/series/수원시-1.json",
+          "kind": "summary_part",
+          "rows": 14,
+          "bytes": 29913,
+          "sha256": "73444a49bf3dcab5cae1d03ec26d09049ff2129c439cdb3ee55c4ecc960866d1"
+        },
+        {
+          "path": "summary/gyeonggi31/age/series/시흥시-1.json",
+          "kind": "summary_part",
+          "rows": 14,
+          "bytes": 29796,
+          "sha256": "17991d644f0e2e1af2f965a82e99ef607e2aae3becab0ba7692d5c979a01a80d"
+        },
+        {
+          "path": "summary/gyeonggi31/age/series/안산시-1.json",
+          "kind": "summary_part",
+          "rows": 14,
+          "bytes": 29785,
+          "sha256": "bea7320eaefb7739388fceda3e9f50ca18918753d3b8ba84d9c263267096bacc"
+        },
+        {
+          "path": "summary/gyeonggi31/age/series/안성시-1.json",
+          "kind": "summary_part",
+          "rows": 14,
+          "bytes": 29450,
+          "sha256": "227b74e38330bc3b531a183a04abb2ca49091fb93e1d6405c5f1d46be7242669"
+        },
+        {
+          "path": "summary/gyeonggi31/age/series/안양시-1.json",
+          "kind": "summary_part",
+          "rows": 14,
+          "bytes": 29679,
+          "sha256": "635d405f82530e3bd5763c08ef34af81187ae45610b5d50fc08f6f45f6df05f2"
+        },
+        {
+          "path": "summary/gyeonggi31/age/series/양주시-1.json",
+          "kind": "summary_part",
+          "rows": 14,
+          "bytes": 29589,
+          "sha256": "310a27aa7de0c9bcb21c68e5ef29c2f26f8c619fcd6e0f8741e9dd37e8c0842e"
+        },
+        {
+          "path": "summary/gyeonggi31/age/series/양평군-1.json",
+          "kind": "summary_part",
+          "rows": 14,
+          "bytes": 29449,
+          "sha256": "d848f5e6cceb95fe7e49748415fe9f5dcf9cc938b7b9d4a15b77b47238dbec32"
+        },
+        {
+          "path": "summary/gyeonggi31/age/series/여주시-1.json",
+          "kind": "summary_part",
+          "rows": 14,
+          "bytes": 29431,
+          "sha256": "2460ce4a2dd870add320dfe19f3208b35d3b26217410120f8e62f5d391dc75db"
+        },
+        {
+          "path": "summary/gyeonggi31/age/series/연천군-1.json",
+          "kind": "summary_part",
+          "rows": 14,
+          "bytes": 29050,
+          "sha256": "b43fe01e6fd55158dfdfbfe18f0b619f2b6a8fac3f2d595fd941a7c661d509ea"
+        },
+        {
+          "path": "summary/gyeonggi31/age/series/오산시-1.json",
+          "kind": "summary_part",
+          "rows": 14,
+          "bytes": 29555,
+          "sha256": "123c2f7a8cbdcce6356805dddf601d326426db7f8deebeb83929396b62dd5f79"
+        },
+        {
+          "path": "summary/gyeonggi31/age/series/용인시-1.json",
+          "kind": "summary_part",
+          "rows": 14,
+          "bytes": 29600,
+          "sha256": "22747a69e239bfd4000fa96899b2ec7834d12c01d6fdb0a1b9485991685b230d"
+        },
+        {
+          "path": "summary/gyeonggi31/age/series/의왕시-1.json",
+          "kind": "summary_part",
+          "rows": 14,
+          "bytes": 29608,
+          "sha256": "be4beccec7b33fd11446b71c40793b90d2f2e5a349973785974f0a9601bdaf86"
+        },
+        {
+          "path": "summary/gyeonggi31/age/series/의정부시-1.json",
+          "kind": "summary_part",
+          "rows": 14,
+          "bytes": 29766,
+          "sha256": "a63d1af9d6dbbbb2f75541a59ca201c01c7b3f2b7f16926231c8503eb252eddb"
+        },
+        {
+          "path": "summary/gyeonggi31/age/series/이천시-1.json",
+          "kind": "summary_part",
+          "rows": 14,
+          "bytes": 29763,
+          "sha256": "a6c0cb627a5afc2de7eb68a0a9927e0a874f54b7eda7f5d81d38308f616f1fd0"
+        },
+        {
+          "path": "summary/gyeonggi31/age/series/파주시-1.json",
+          "kind": "summary_part",
+          "rows": 14,
+          "bytes": 29650,
+          "sha256": "74bf39abd729888837d8722fddcc6fc41d3ffff0c8a13fb8fe848f6eee4e5656"
+        },
+        {
+          "path": "summary/gyeonggi31/age/series/평택시-1.json",
+          "kind": "summary_part",
+          "rows": 14,
+          "bytes": 29765,
+          "sha256": "79ecc6a5e529547ab4465d42d9bebc1baa890e1bd9331735ba8a4a7ef28c7794"
+        },
+        {
+          "path": "summary/gyeonggi31/age/series/포천시-1.json",
+          "kind": "summary_part",
+          "rows": 14,
+          "bytes": 29651,
+          "sha256": "7bc4c27d073308b1a55c79ebca28c5b7d922b957dfee61a72bbca1cdb0ffb09d"
+        },
+        {
+          "path": "summary/gyeonggi31/age/series/하남시-1.json",
+          "kind": "summary_part",
+          "rows": 14,
+          "bytes": 29415,
+          "sha256": "22eefce34a27e5247b774b7a963bf838cb12abf7a0fbbb3ac09b1255b0bd9fe8"
+        },
+        {
+          "path": "summary/gyeonggi31/age/series/화성시-1.json",
+          "kind": "summary_part",
+          "rows": 14,
+          "bytes": 29617,
+          "sha256": "af0bfd945518f8830f38ff1af4a084fd2b13a8d1ccb6e333a95e829066c5b2a9"
+        }
+      ],
+      "new_rows": 11148,
+      "revised_rows": 0,
+      "error": null
+    },
+    "gyeonggi31/status": {
+      "scope": "gyeonggi31",
+      "dataset": "status",
+      "title": "종사상지위별 취업자",
+      "org_id": "101",
+      "table_id": "DT_1ES3A07S",
+      "source_url": "https://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=DT_1ES3A07S",
+      "frequency": "H",
+      "status": "success",
+      "data_changed": true,
+      "row_count": 4185,
+      "last_attempt_at": "2026-12-15T01:16:14+00:00",
+      "last_success_at": "2026-12-15T01:16:14+00:00",
+      "last_data_change_at": "2026-12-15T01:16:14+00:00",
+      "first_period": "2013-상반기",
+      "latest_period": "2026-상반기",
+      "files": [
+        {
+          "path": "datasets/gyeonggi31/status/history/2013.csv",
+          "kind": "history",
+          "rows": 310,
+          "bytes": 45902,
+          "sha256": "213abf31e9761e725c7845918251429bc19633252ca042c70aac1c3a13dca02b"
+        },
+        {
+          "path": "datasets/gyeonggi31/status/history/2014.csv",
+          "kind": "history",
+          "rows": 310,
+          "bytes": 75936,
+          "sha256": "e3b650bf9fe0b656f92d6b5ba4be5ef29cbd5f9a5e9b6a467b927796478956ad"
+        },
+        {
+          "path": "datasets/gyeonggi31/status/history/2015.csv",
+          "kind": "history",
+          "rows": 310,
+          "bytes": 75650,
+          "sha256": "3cfa5aab43cfc8fe9b1fd8398ecebfca3000598a70d3833d00635dabebb37836"
+        },
+        {
+          "path": "datasets/gyeonggi31/status/history/2016.csv",
+          "kind": "history",
+          "rows": 310,
+          "bytes": 75671,
+          "sha256": "cdb935650014d65de9f2812a9597e14fb95503b28f2a6ae2ebe66f64cf459202"
+        },
+        {
+          "path": "datasets/gyeonggi31/status/history/2017.csv",
+          "kind": "history",
+          "rows": 310,
+          "bytes": 75974,
+          "sha256": "15c9b0ca14498e3492a52fb0151376b036c4170b714562c35783ef714c1daa43"
+        },
+        {
+          "path": "datasets/gyeonggi31/status/history/2018.csv",
+          "kind": "history",
+          "rows": 310,
+          "bytes": 75643,
+          "sha256": "5587d5d42aeb5b2021b70b672391f335b664dd11fdad4992dd8b71da854da79b"
+        },
+        {
+          "path": "datasets/gyeonggi31/status/history/2019.csv",
+          "kind": "history",
+          "rows": 310,
+          "bytes": 75433,
+          "sha256": "f6854d57bccce5bc5e1593c5598e0331368b60fd021f81cda417b34bed122a38"
+        },
+        {
+          "path": "datasets/gyeonggi31/status/history/2020.csv",
+          "kind": "history",
+          "rows": 310,
+          "bytes": 76407,
+          "sha256": "027160ff98ab4ed5b008f6c6d6e8125c034b787126e7f2e72940501629fd1787"
+        },
+        {
+          "path": "datasets/gyeonggi31/status/history/2021.csv",
+          "kind": "history",
+          "rows": 310,
+          "bytes": 75382,
+          "sha256": "af67b606200a6aa537ad461d48c6330fc629f97d76bb9dcdf386a06904d03b83"
+        },
+        {
+          "path": "datasets/gyeonggi31/status/history/2022.csv",
+          "kind": "history",
+          "rows": 310,
+          "bytes": 75394,
+          "sha256": "2b287804241a350a7e8c2a7511f93bf40bffcf35c1583a7eb6912c6a2b1e0458"
+        },
+        {
+          "path": "datasets/gyeonggi31/status/history/2023.csv",
+          "kind": "history",
+          "rows": 310,
+          "bytes": 75567,
+          "sha256": "f0fc0dec9cd179b2ae5662bbe79464985d111b392871d4f5beee18d3198e74cb"
+        },
+        {
+          "path": "datasets/gyeonggi31/status/history/2024.csv",
+          "kind": "history",
+          "rows": 310,
+          "bytes": 76175,
+          "sha256": "da1585bbeb5c5ebb895d88f514b739192ac5bc5e1c9a733b7510439c4981e579"
+        },
+        {
+          "path": "datasets/gyeonggi31/status/history/2025.csv",
+          "kind": "history",
+          "rows": 310,
+          "bytes": 75661,
+          "sha256": "412c150631143c465ea45707bc0da06e7f91a92e62ef3abaffdc6aa92e685449"
+        },
+        {
+          "path": "datasets/gyeonggi31/status/history/2026.csv",
+          "kind": "history",
+          "rows": 155,
+          "bytes": 38437,
+          "sha256": "dea9b951377b216f3a94016f1d51caf4feebef712e8eb6ef70972dd92a1fc430"
+        },
+        {
+          "path": "datasets/gyeonggi31/status/latest.csv",
+          "kind": "latest",
+          "rows": 155,
+          "bytes": 38437,
+          "sha256": "dea9b951377b216f3a94016f1d51caf4feebef712e8eb6ef70972dd92a1fc430"
+        },
+        {
+          "path": "summary/gyeonggi31/status/latest.json",
+          "kind": "summary",
+          "rows": null,
+          "bytes": 427077,
+          "sha256": "9fa93e404dd27712dc15608051328c4c8628bf691115183ee81252808b5e0357"
+        }
+      ],
+      "new_rows": 4185,
+      "revised_rows": 0,
+      "error": null
+    },
+    "gyeonggi31/industry": {
+      "scope": "gyeonggi31",
+      "dataset": "industry",
+      "title": "산업별 취업자수",
+      "org_id": "101",
+      "table_id": "DT_1ES3A30S",
+      "source_url": "https://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=DT_1ES3A30S",
+      "frequency": "H",
+      "status": "success",
+      "data_changed": true,
+      "row_count": 5838,
+      "last_attempt_at": "2026-12-15T01:16:14+00:00",
+      "last_success_at": "2026-12-15T01:16:14+00:00",
+      "last_data_change_at": "2026-12-15T01:16:14+00:00",
+      "first_period": "2013-상반기",
+      "latest_period": "2026-상반기",
+      "files": [
+        {
+          "path": "datasets/gyeonggi31/industry/history/2013.csv",
+          "kind": "history",
+          "rows": 427,
+          "bytes": 65348,
+          "sha256": "b5a657e65cec9b395d07d63d1e8fe36078a2361449a9e33681306d0111e0b839"
+        },
+        {
+          "path": "datasets/gyeonggi31/industry/history/2014.csv",
+          "kind": "history",
+          "rows": 434,
+          "bytes": 107774,
+          "sha256": "c27ea6086a06ea3207819d32fe4036dd7f74c3da44e410e6cc690cb255572891"
+        },
+        {
+          "path": "datasets/gyeonggi31/industry/history/2015.csv",
+          "kind": "history",
+          "rows": 434,
+          "bytes": 108685,
+          "sha256": "89db2ae8a2895754fb20c989b933b02f2bd06238560f0f4ecbf9047c526c425e"
+        },
+        {
+          "path": "datasets/gyeonggi31/industry/history/2016.csv",
+          "kind": "history",
+          "rows": 434,
+          "bytes": 108850,
+          "sha256": "9b4dc936d2095b42f94736c77520f3c822c1099b6958c43812afee92745bb4d3"
+        },
+        {
+          "path": "datasets/gyeonggi31/industry/history/2017.csv",
+          "kind": "history",
+          "rows": 432,
+          "bytes": 108191,
+          "sha256": "c0301f7ded315d78d72a1d8dc128585c353e5e64ac946cf94c402f0873fd5749"
+        },
+        {
+          "path": "datasets/gyeonggi31/industry/history/2018.csv",
+          "kind": "history",
+          "rows": 433,
+          "bytes": 108260,
+          "sha256": "f3f368b5730ad2c6c219f3797e79f905b118d9121c6c3974b19494d7b18bf2e5"
+        },
+        {
+          "path": "datasets/gyeonggi31/industry/history/2019.csv",
+          "kind": "history",
+          "rows": 433,
+          "bytes": 107487,
+          "sha256": "d39c612b9dbdde06c7cd22f3aa3bf4b8a6c5fa2fe26ffa99d766ea08dca8568c"
+        },
+        {
+          "path": "datasets/gyeonggi31/industry/history/2020.csv",
+          "kind": "history",
+          "rows": 434,
+          "bytes": 108467,
+          "sha256": "44e7002a82024b067f979e5855518454a2a23eae01a5599c680e92e7c6d02392"
+        },
+        {
+          "path": "datasets/gyeonggi31/industry/history/2021.csv",
+          "kind": "history",
+          "rows": 433,
+          "bytes": 107214,
+          "sha256": "44bc4006275e77bc6a890e8a05eb908f30dffd6dea1d1c6151a110f78a5536a7"
+        },
+        {
+          "path": "datasets/gyeonggi31/industry/history/2022.csv",
+          "kind": "history",
+          "rows": 433,
+          "bytes": 107273,
+          "sha256": "7477ac0af264945cb06f007c7b34d9c7df4d05cd02a83ab7d5c9f995db18a3dc"
+        },
+        {
+          "path": "datasets/gyeonggi31/industry/history/2023.csv",
+          "kind": "history",
+          "rows": 433,
+          "bytes": 107606,
+          "sha256": "4de61a0a84d6172bb9b1ab0cc8e8a8909f9d2a50b1f0e1cb3b6eb3478278d89c"
+        },
+        {
+          "path": "datasets/gyeonggi31/industry/history/2024.csv",
+          "kind": "history",
+          "rows": 432,
+          "bytes": 108157,
+          "sha256": "ec13ee5f4296f7fa625f52986b7704ce15674f7d194581902f3bf69430ff6e35"
+        },
+        {
+          "path": "datasets/gyeonggi31/industry/history/2025.csv",
+          "kind": "history",
+          "rows": 430,
+          "bytes": 107678,
+          "sha256": "cc2769f7a5cb1f8ea1ef10b86da306b96e23165ff9ea0b41c575ac836e9a4166"
+        },
+        {
+          "path": "datasets/gyeonggi31/industry/history/2026.csv",
+          "kind": "history",
+          "rows": 216,
+          "bytes": 53899,
+          "sha256": "f851ba0b8f75b18064d1994bb5fd359b90b222d1f0d2b9ad1cca921f24835b72"
+        },
+        {
+          "path": "datasets/gyeonggi31/industry/latest.csv",
+          "kind": "latest",
+          "rows": 216,
+          "bytes": 53899,
+          "sha256": "f851ba0b8f75b18064d1994bb5fd359b90b222d1f0d2b9ad1cca921f24835b72"
+        },
+        {
+          "path": "summary/gyeonggi31/industry/latest.json",
+          "kind": "summary",
+          "rows": null,
+          "bytes": 574499,
+          "sha256": "703d577db7f4479c6c75f946a21fc89edf820108f19908df2a3bd94ef08b0356"
+        }
+      ],
+      "new_rows": 5838,
+      "revised_rows": 0,
+      "error": null
+    },
+    "gyeonggi31/occupation": {
+      "scope": "gyeonggi31",
+      "dataset": "occupation",
+      "title": "직종별 취업자수",
+      "org_id": "101",
+      "table_id": "DT_1ES3A31S",
+      "source_url": "https://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=DT_1ES3A31S",
+      "frequency": "H",
+      "status": "success",
+      "data_changed": true,
+      "row_count": 5844,
+      "last_attempt_at": "2026-12-15T07:13:21+00:00",
+      "last_success_at": "2026-12-15T07:13:21+00:00",
+      "last_data_change_at": "2026-12-15T07:13:21+00:00",
+      "first_period": "2013-상반기",
+      "latest_period": "2026-상반기",
+      "files": [
+        {
+          "path": "datasets/gyeonggi31/occupation/history/2013.csv",
+          "kind": "history",
+          "rows": 427,
+          "bytes": 66204,
+          "sha256": "aba3d501955a9303ae40b0dec50e4cdca11def43845b6394c19a54f503965191"
+        },
+        {
+          "path": "datasets/gyeonggi31/occupation/history/2014.csv",
+          "kind": "history",
+          "rows": 434,
+          "bytes": 109083,
+          "sha256": "8ac8e1204f51a1cd19ce4ea888f592c28bfc0e9ba19ead14634399320b9e8a73"
+        },
+        {
+          "path": "datasets/gyeonggi31/occupation/history/2015.csv",
+          "kind": "history",
+          "rows": 434,
+          "bytes": 109235,
+          "sha256": "b63e703787434503309c9e4214e093bb1402a45e427852c39633eaee59a04ee5"
+        },
+        {
+          "path": "datasets/gyeonggi31/occupation/history/2016.csv",
+          "kind": "history",
+          "rows": 434,
+          "bytes": 109170,
+          "sha256": "11e98e92923246ab90aa2bbc8c0e5314d5a9875b0244ecd6cd8fa1d534d5a87a"
+        },
+        {
+          "path": "datasets/gyeonggi31/occupation/history/2017.csv",
+          "kind": "history",
+          "rows": 432,
+          "bytes": 108971,
+          "sha256": "8df81dcba59c112b2d83494497b8b07db4cd2a3a35e2e44f1f4f97b9c262a85e"
+        },
+        {
+          "path": "datasets/gyeonggi31/occupation/history/2018.csv",
+          "kind": "history",
+          "rows": 434,
+          "bytes": 109173,
+          "sha256": "6b1fa51d020a2d8af110ace5648d7d6ad45ec4cf78154ea3d03a0e2c35665559"
+        },
+        {
+          "path": "datasets/gyeonggi31/occupation/history/2019.csv",
+          "kind": "history",
+          "rows": 434,
+          "bytes": 109162,
+          "sha256": "b6d23729e541e10cb3918c8cc274377e57daab9ab80b17f96998c137b970203f"
+        },
+        {
+          "path": "datasets/gyeonggi31/occupation/history/2020.csv",
+          "kind": "history",
+          "rows": 434,
+          "bytes": 110166,
+          "sha256": "06cf2d46c76a22c93ae151973ab1c5bc6fab7d97ea63775e0282662f3e0670c3"
+        },
+        {
+          "path": "datasets/gyeonggi31/occupation/history/2021.csv",
+          "kind": "history",
+          "rows": 434,
+          "bytes": 108706,
+          "sha256": "4b28fab24c300fb2187d609d2522dba5fd4c7e2575f6b534f286f2ed3bd90c22"
+        },
+        {
+          "path": "datasets/gyeonggi31/occupation/history/2022.csv",
+          "kind": "history",
+          "rows": 433,
+          "bytes": 108629,
+          "sha256": "359f629ff5c778629e4681e7a34bf09d36176454f40d1799b10543127688b076"
+        },
+        {
+          "path": "datasets/gyeonggi31/occupation/history/2023.csv",
+          "kind": "history",
+          "rows": 433,
+          "bytes": 109320,
+          "sha256": "cb22bb056c600650b9f6a397978aa976a145fbe71245eefd7188e324a7af3e9a"
+        },
+        {
+          "path": "datasets/gyeonggi31/occupation/history/2024.csv",
+          "kind": "history",
+          "rows": 433,
+          "bytes": 109842,
+          "sha256": "5b49953ced10306212e16e6988ab75729e82eef16f22a256193b674429f8a8dc"
+        },
+        {
+          "path": "datasets/gyeonggi31/occupation/history/2025.csv",
+          "kind": "history",
+          "rows": 432,
+          "bytes": 108614,
+          "sha256": "2c3305dab3aad77b2c5e53edacd27038141e55403ba3c3c0662d6a0aa071e611"
+        },
+        {
+          "path": "datasets/gyeonggi31/occupation/history/2026.csv",
+          "kind": "history",
+          "rows": 216,
+          "bytes": 54825,
+          "sha256": "54a94c41d3f640c15e04ed654b01d3a5bbd405527e9856652bb921f1ad17d96d"
+        },
+        {
+          "path": "datasets/gyeonggi31/occupation/latest.csv",
+          "kind": "latest",
+          "rows": 216,
+          "bytes": 54825,
+          "sha256": "54a94c41d3f640c15e04ed654b01d3a5bbd405527e9856652bb921f1ad17d96d"
+        },
+        {
+          "path": "summary/gyeonggi31/occupation/latest.json",
+          "kind": "summary",
+          "rows": null,
+          "bytes": 567356,
+          "sha256": "47ab0e1a6b97ed904e8ba180f482ae5d9f811bd0edf9dc37f794384172fdaa40"
+        }
+      ],
+      "new_rows": 5844,
+      "revised_rows": 0,
+      "error": null,
+      "latest_source_missing": [
+        {
+          "region_name": "가평군",
+          "indicator_name": "RSE",
+          "category_name": "계"
+        },
+        {
+          "region_name": "가평군",
+          "indicator_name": "RSE",
+          "category_name": "관리자 전문가 및 관련종사자"
+        },
+        {
+          "region_name": "가평군",
+          "indicator_name": "RSE",
+          "category_name": "기능·기계조작·조립 종사자"
+        },
+        {
+          "region_name": "가평군",
+          "indicator_name": "RSE",
+          "category_name": "농림어업 숙련종사자"
+        },
+        {
+          "region_name": "가평군",
+          "indicator_name": "RSE",
+          "category_name": "단순노무 종사자"
+        },
+        {
+          "region_name": "가평군",
+          "indicator_name": "RSE",
+          "category_name": "사무 종사자"
+        },
+        {
+          "region_name": "가평군",
+          "indicator_name": "RSE",
+          "category_name": "서비스·판매 종사자"
+        },
+        {
+          "region_name": "고양시",
+          "indicator_name": "RSE",
+          "category_name": "계"
+        },
+        {
+          "region_name": "고양시",
+          "indicator_name": "RSE",
+          "category_name": "관리자 전문가 및 관련종사자"
+        },
+        {
+          "region_name": "고양시",
+          "indicator_name": "RSE",
+          "category_name": "기능·기계조작·조립 종사자"
+        },
+        {
+          "region_name": "고양시",
+          "indicator_name": "RSE",
+          "category_name": "단순노무 종사자"
+        },
+        {
+          "region_name": "고양시",
+          "indicator_name": "RSE",
+          "category_name": "사무 종사자"
+        },
+        {
+          "region_name": "고양시",
+          "indicator_name": "RSE",
+          "category_name": "서비스·판매 종사자"
+        },
+        {
+          "region_name": "과천시",
+          "indicator_name": "RSE",
+          "category_name": "계"
+        },
+        {
+          "region_name": "과천시",
+          "indicator_name": "RSE",
+          "category_name": "관리자 전문가 및 관련종사자"
+        },
+        {
+          "region_name": "과천시",
+          "indicator_name": "RSE",
+          "category_name": "기능·기계조작·조립 종사자"
+        },
+        {
+          "region_name": "과천시",
+          "indicator_name": "RSE",
+          "category_name": "단순노무 종사자"
+        },
+        {
+          "region_name": "과천시",
+          "indicator_name": "RSE",
+          "category_name": "사무 종사자"
+        },
+        {
+          "region_name": "과천시",
+          "indicator_name": "RSE",
+          "category_name": "서비스·판매 종사자"
+        },
+        {
+          "region_name": "광명시",
+          "indicator_name": "RSE",
+          "category_name": "계"
+        },
+        {
+          "region_name": "광명시",
+          "indicator_name": "RSE",
+          "category_name": "관리자 전문가 및 관련종사자"
+        },
+        {
+          "region_name": "광명시",
+          "indicator_name": "RSE",
+          "category_name": "기능·기계조작·조립 종사자"
+        },
+        {
+          "region_name": "광명시",
+          "indicator_name": "RSE",
+          "category_name": "농림어업 숙련종사자"
+        },
+        {
+          "region_name": "광명시",
+          "indicator_name": "RSE",
+          "category_name": "단순노무 종사자"
+        },
+        {
+          "region_name": "광명시",
+          "indicator_name": "RSE",
+          "category_name": "사무 종사자"
+        },
+        {
+          "region_name": "광명시",
+          "indicator_name": "RSE",
+          "category_name": "서비스·판매 종사자"
+        },
+        {
+          "region_name": "광명시",
+          "indicator_name": "취업자",
+          "category_name": "농림어업 숙련종사자"
+        },
+        {
+          "region_name": "광주시",
+          "indicator_name": "RSE",
+          "category_name": "계"
+        },
+        {
+          "region_name": "광주시",
+          "indicator_name": "RSE",
+          "category_name": "관리자 전문가 및 관련종사자"
+        },
+        {
+          "region_name": "광주시",
+          "indicator_name": "RSE",
+          "category_name": "기능·기계조작·조립 종사자"
+        },
+        {
+          "region_name": "광주시",
+          "indicator_name": "RSE",
+          "category_name": "단순노무 종사자"
+        },
+        {
+          "region_name": "광주시",
+          "indicator_name": "RSE",
+          "category_name": "사무 종사자"
+        },
+        {
+          "region_name": "광주시",
+          "indicator_name": "RSE",
+          "category_name": "서비스·판매 종사자"
+        },
+        {
+          "region_name": "구리시",
+          "indicator_name": "RSE",
+          "category_name": "계"
+        },
+        {
+          "region_name": "구리시",
+          "indicator_name": "RSE",
+          "category_name": "관리자 전문가 및 관련종사자"
+        },
+        {
+          "region_name": "구리시",
+          "indicator_name": "RSE",
+          "category_name": "기능·기계조작·조립 종사자"
+        },
+        {
+          "region_name": "구리시",
+          "indicator_name": "RSE",
+          "category_name": "단순노무 종사자"
+        },
+        {
+          "region_name": "구리시",
+          "indicator_name": "RSE",
+          "category_name": "사무 종사자"
+        },
+        {
+          "region_name": "구리시",
+          "indicator_name": "RSE",
+          "category_name": "서비스·판매 종사자"
+        },
+        {
+          "region_name": "군포시",
+          "indicator_name": "RSE",
+          "category_name": "계"
+        },
+        {
+          "region_name": "군포시",
+          "indicator_name": "RSE",
+          "category_name": "관리자 전문가 및 관련종사자"
+        },
+        {
+          "region_name": "군포시",
+          "indicator_name": "RSE",
+          "category_name": "기능·기계조작·조립 종사자"
+        },
+        {
+          "region_name": "군포시",
+          "indicator_name": "RSE",
+          "category_name": "단순노무 종사자"
+        },
+        {
+          "region_name": "군포시",
+          "indicator_name": "RSE",
+          "category_name": "사무 종사자"
+        },
+        {
+          "region_name": "군포시",
+          "indicator_name": "RSE",
+          "category_name": "서비스·판매 종사자"
+        },
+        {
+          "region_name": "김포시",
+          "indicator_name": "RSE",
+          "category_name": "계"
+        },
+        {
+          "region_name": "김포시",
+          "indicator_name": "RSE",
+          "category_name": "관리자 전문가 및 관련종사자"
+        },
+        {
+          "region_name": "김포시",
+          "indicator_name": "RSE",
+          "category_name": "기능·기계조작·조립 종사자"
+        },
+        {
+          "region_name": "김포시",
+          "indicator_name": "RSE",
+          "category_name": "단순노무 종사자"
+        },
+        {
+          "region_name": "김포시",
+          "indicator_name": "RSE",
+          "category_name": "사무 종사자"
+        },
+        {
+          "region_name": "김포시",
+          "indicator_name": "RSE",
+          "category_name": "서비스·판매 종사자"
+        },
+        {
+          "region_name": "남양주시",
+          "indicator_name": "RSE",
+          "category_name": "계"
+        },
+        {
+          "region_name": "남양주시",
+          "indicator_name": "RSE",
+          "category_name": "관리자 전문가 및 관련종사자"
+        },
+        {
+          "region_name": "남양주시",
+          "indicator_name": "RSE",
+          "category_name": "기능·기계조작·조립 종사자"
+        },
+        {
+          "region_name": "남양주시",
+          "indicator_name": "RSE",
+          "category_name": "단순노무 종사자"
+        },
+        {
+          "region_name": "남양주시",
+          "indicator_name": "RSE",
+          "category_name": "사무 종사자"
+        },
+        {
+          "region_name": "남양주시",
+          "indicator_name": "RSE",
+          "category_name": "서비스·판매 종사자"
+        },
+        {
+          "region_name": "동두천시",
+          "indicator_name": "RSE",
+          "category_name": "계"
+        },
+        {
+          "region_name": "동두천시",
+          "indicator_name": "RSE",
+          "category_name": "관리자 전문가 및 관련종사자"
+        },
+        {
+          "region_name": "동두천시",
+          "indicator_name": "RSE",
+          "category_name": "기능·기계조작·조립 종사자"
+        },
+        {
+          "region_name": "동두천시",
+          "indicator_name": "RSE",
+          "category_name": "단순노무 종사자"
+        },
+        {
+          "region_name": "동두천시",
+          "indicator_name": "RSE",
+          "category_name": "사무 종사자"
+        },
+        {
+          "region_name": "동두천시",
+          "indicator_name": "RSE",
+          "category_name": "서비스·판매 종사자"
+        },
+        {
+          "region_name": "부천시",
+          "indicator_name": "RSE",
+          "category_name": "계"
+        },
+        {
+          "region_name": "부천시",
+          "indicator_name": "RSE",
+          "category_name": "관리자 전문가 및 관련종사자"
+        },
+        {
+          "region_name": "부천시",
+          "indicator_name": "RSE",
+          "category_name": "기능·기계조작·조립 종사자"
+        },
+        {
+          "region_name": "부천시",
+          "indicator_name": "RSE",
+          "category_name": "단순노무 종사자"
+        },
+        {
+          "region_name": "부천시",
+          "indicator_name": "RSE",
+          "category_name": "사무 종사자"
+        },
+        {
+          "region_name": "부천시",
+          "indicator_name": "RSE",
+          "category_name": "서비스·판매 종사자"
+        },
+        {
+          "region_name": "성남시",
+          "indicator_name": "RSE",
+          "category_name": "계"
+        },
+        {
+          "region_name": "성남시",
+          "indicator_name": "RSE",
+          "category_name": "관리자 전문가 및 관련종사자"
+        },
+        {
+          "region_name": "성남시",
+          "indicator_name": "RSE",
+          "category_name": "기능·기계조작·조립 종사자"
+        },
+        {
+          "region_name": "성남시",
+          "indicator_name": "RSE",
+          "category_name": "단순노무 종사자"
+        },
+        {
+          "region_name": "성남시",
+          "indicator_name": "RSE",
+          "category_name": "사무 종사자"
+        },
+        {
+          "region_name": "성남시",
+          "indicator_name": "RSE",
+          "category_name": "서비스·판매 종사자"
+        },
+        {
+          "region_name": "수원시",
+          "indicator_name": "RSE",
+          "category_name": "계"
+        },
+        {
+          "region_name": "수원시",
+          "indicator_name": "RSE",
+          "category_name": "관리자 전문가 및 관련종사자"
+        },
+        {
+          "region_name": "수원시",
+          "indicator_name": "RSE",
+          "category_name": "기능·기계조작·조립 종사자"
+        },
+        {
+          "region_name": "수원시",
+          "indicator_name": "RSE",
+          "category_name": "단순노무 종사자"
+        },
+        {
+          "region_name": "수원시",
+          "indicator_name": "RSE",
+          "category_name": "사무 종사자"
+        },
+        {
+          "region_name": "수원시",
+          "indicator_name": "RSE",
+          "category_name": "서비스·판매 종사자"
+        },
+        {
+          "region_name": "시흥시",
+          "indicator_name": "RSE",
+          "category_name": "계"
+        },
+        {
+          "region_name": "시흥시",
+          "indicator_name": "RSE",
+          "category_name": "관리자 전문가 및 관련종사자"
+        },
+        {
+          "region_name": "시흥시",
+          "indicator_name": "RSE",
+          "category_name": "기능·기계조작·조립 종사자"
+        },
+        {
+          "region_name": "시흥시",
+          "indicator_name": "RSE",
+          "category_name": "단순노무 종사자"
+        },
+        {
+          "region_name": "시흥시",
+          "indicator_name": "RSE",
+          "category_name": "사무 종사자"
+        },
+        {
+          "region_name": "시흥시",
+          "indicator_name": "RSE",
+          "category_name": "서비스·판매 종사자"
+        },
+        {
+          "region_name": "안산시",
+          "indicator_name": "RSE",
+          "category_name": "계"
+        },
+        {
+          "region_name": "안산시",
+          "indicator_name": "RSE",
+          "category_name": "관리자 전문가 및 관련종사자"
+        },
+        {
+          "region_name": "안산시",
+          "indicator_name": "RSE",
+          "category_name": "기능·기계조작·조립 종사자"
+        },
+        {
+          "region_name": "안산시",
+          "indicator_name": "RSE",
+          "category_name": "단순노무 종사자"
+        },
+        {
+          "region_name": "안산시",
+          "indicator_name": "RSE",
+          "category_name": "사무 종사자"
+        },
+        {
+          "region_name": "안산시",
+          "indicator_name": "RSE",
+          "category_name": "서비스·판매 종사자"
+        },
+        {
+          "region_name": "안성시",
+          "indicator_name": "RSE",
+          "category_name": "계"
+        },
+        {
+          "region_name": "안성시",
+          "indicator_name": "RSE",
+          "category_name": "관리자 전문가 및 관련종사자"
+        },
+        {
+          "region_name": "안성시",
+          "indicator_name": "RSE",
+          "category_name": "기능·기계조작·조립 종사자"
+        },
+        {
+          "region_name": "안성시",
+          "indicator_name": "RSE",
+          "category_name": "단순노무 종사자"
+        },
+        {
+          "region_name": "안성시",
+          "indicator_name": "RSE",
+          "category_name": "사무 종사자"
+        },
+        {
+          "region_name": "안성시",
+          "indicator_name": "RSE",
+          "category_name": "서비스·판매 종사자"
+        },
+        {
+          "region_name": "안양시",
+          "indicator_name": "RSE",
+          "category_name": "계"
+        },
+        {
+          "region_name": "안양시",
+          "indicator_name": "RSE",
+          "category_name": "관리자 전문가 및 관련종사자"
+        },
+        {
+          "region_name": "안양시",
+          "indicator_name": "RSE",
+          "category_name": "기능·기계조작·조립 종사자"
+        },
+        {
+          "region_name": "안양시",
+          "indicator_name": "RSE",
+          "category_name": "단순노무 종사자"
+        },
+        {
+          "region_name": "안양시",
+          "indicator_name": "RSE",
+          "category_name": "사무 종사자"
+        },
+        {
+          "region_name": "안양시",
+          "indicator_name": "RSE",
+          "category_name": "서비스·판매 종사자"
+        },
+        {
+          "region_name": "양주시",
+          "indicator_name": "RSE",
+          "category_name": "계"
+        },
+        {
+          "region_name": "양주시",
+          "indicator_name": "RSE",
+          "category_name": "관리자 전문가 및 관련종사자"
+        },
+        {
+          "region_name": "양주시",
+          "indicator_name": "RSE",
+          "category_name": "기능·기계조작·조립 종사자"
+        },
+        {
+          "region_name": "양주시",
+          "indicator_name": "RSE",
+          "category_name": "단순노무 종사자"
+        },
+        {
+          "region_name": "양주시",
+          "indicator_name": "RSE",
+          "category_name": "사무 종사자"
+        },
+        {
+          "region_name": "양주시",
+          "indicator_name": "RSE",
+          "category_name": "서비스·판매 종사자"
+        },
+        {
+          "region_name": "양평군",
+          "indicator_name": "RSE",
+          "category_name": "계"
+        },
+        {
+          "region_name": "양평군",
+          "indicator_name": "RSE",
+          "category_name": "관리자 전문가 및 관련종사자"
+        },
+        {
+          "region_name": "양평군",
+          "indicator_name": "RSE",
+          "category_name": "기능·기계조작·조립 종사자"
+        },
+        {
+          "region_name": "양평군",
+          "indicator_name": "RSE",
+          "category_name": "농림어업 숙련종사자"
+        },
+        {
+          "region_name": "양평군",
+          "indicator_name": "RSE",
+          "category_name": "단순노무 종사자"
+        },
+        {
+          "region_name": "양평군",
+          "indicator_name": "RSE",
+          "category_name": "사무 종사자"
+        },
+        {
+          "region_name": "양평군",
+          "indicator_name": "RSE",
+          "category_name": "서비스·판매 종사자"
+        },
+        {
+          "region_name": "여주시",
+          "indicator_name": "RSE",
+          "category_name": "계"
+        },
+        {
+          "region_name": "여주시",
+          "indicator_name": "RSE",
+          "category_name": "관리자 전문가 및 관련종사자"
+        },
+        {
+          "region_name": "여주시",
+          "indicator_name": "RSE",
+          "category_name": "기능·기계조작·조립 종사자"
+        },
+        {
+          "region_name": "여주시",
+          "indicator_name": "RSE",
+          "category_name": "농림어업 숙련종사자"
+        },
+        {
+          "region_name": "여주시",
+          "indicator_name": "RSE",
+          "category_name": "단순노무 종사자"
+        },
+        {
+          "region_name": "여주시",
+          "indicator_name": "RSE",
+          "category_name": "사무 종사자"
+        },
+        {
+          "region_name": "여주시",
+          "indicator_name": "RSE",
+          "category_name": "서비스·판매 종사자"
+        },
+        {
+          "region_name": "연천군",
+          "indicator_name": "RSE",
+          "category_name": "계"
+        },
+        {
+          "region_name": "연천군",
+          "indicator_name": "RSE",
+          "category_name": "관리자 전문가 및 관련종사자"
+        },
+        {
+          "region_name": "연천군",
+          "indicator_name": "RSE",
+          "category_name": "기능·기계조작·조립 종사자"
+        },
+        {
+          "region_name": "연천군",
+          "indicator_name": "RSE",
+          "category_name": "농림어업 숙련종사자"
+        },
+        {
+          "region_name": "연천군",
+          "indicator_name": "RSE",
+          "category_name": "단순노무 종사자"
+        },
+        {
+          "region_name": "연천군",
+          "indicator_name": "RSE",
+          "category_name": "사무 종사자"
+        },
+        {
+          "region_name": "연천군",
+          "indicator_name": "RSE",
+          "category_name": "서비스·판매 종사자"
+        },
+        {
+          "region_name": "오산시",
+          "indicator_name": "RSE",
+          "category_name": "계"
+        },
+        {
+          "region_name": "오산시",
+          "indicator_name": "RSE",
+          "category_name": "관리자 전문가 및 관련종사자"
+        },
+        {
+          "region_name": "오산시",
+          "indicator_name": "RSE",
+          "category_name": "기능·기계조작·조립 종사자"
+        },
+        {
+          "region_name": "오산시",
+          "indicator_name": "RSE",
+          "category_name": "단순노무 종사자"
+        },
+        {
+          "region_name": "오산시",
+          "indicator_name": "RSE",
+          "category_name": "사무 종사자"
+        },
+        {
+          "region_name": "오산시",
+          "indicator_name": "RSE",
+          "category_name": "서비스·판매 종사자"
+        },
+        {
+          "region_name": "용인시",
+          "indicator_name": "RSE",
+          "category_name": "계"
+        },
+        {
+          "region_name": "용인시",
+          "indicator_name": "RSE",
+          "category_name": "관리자 전문가 및 관련종사자"
+        },
+        {
+          "region_name": "용인시",
+          "indicator_name": "RSE",
+          "category_name": "기능·기계조작·조립 종사자"
+        },
+        {
+          "region_name": "용인시",
+          "indicator_name": "RSE",
+          "category_name": "단순노무 종사자"
+        },
+        {
+          "region_name": "용인시",
+          "indicator_name": "RSE",
+          "category_name": "사무 종사자"
+        },
+        {
+          "region_name": "용인시",
+          "indicator_name": "RSE",
+          "category_name": "서비스·판매 종사자"
+        },
+        {
+          "region_name": "의왕시",
+          "indicator_name": "RSE",
+          "category_name": "계"
+        },
+        {
+          "region_name": "의왕시",
+          "indicator_name": "RSE",
+          "category_name": "관리자 전문가 및 관련종사자"
+        },
+        {
+          "region_name": "의왕시",
+          "indicator_name": "RSE",
+          "category_name": "기능·기계조작·조립 종사자"
+        },
+        {
+          "region_name": "의왕시",
+          "indicator_name": "RSE",
+          "category_name": "단순노무 종사자"
+        },
+        {
+          "region_name": "의왕시",
+          "indicator_name": "RSE",
+          "category_name": "사무 종사자"
+        },
+        {
+          "region_name": "의왕시",
+          "indicator_name": "RSE",
+          "category_name": "서비스·판매 종사자"
+        },
+        {
+          "region_name": "의정부시",
+          "indicator_name": "RSE",
+          "category_name": "계"
+        },
+        {
+          "region_name": "의정부시",
+          "indicator_name": "RSE",
+          "category_name": "관리자 전문가 및 관련종사자"
+        },
+        {
+          "region_name": "의정부시",
+          "indicator_name": "RSE",
+          "category_name": "기능·기계조작·조립 종사자"
+        },
+        {
+          "region_name": "의정부시",
+          "indicator_name": "RSE",
+          "category_name": "단순노무 종사자"
+        },
+        {
+          "region_name": "의정부시",
+          "indicator_name": "RSE",
+          "category_name": "사무 종사자"
+        },
+        {
+          "region_name": "의정부시",
+          "indicator_name": "RSE",
+          "category_name": "서비스·판매 종사자"
+        },
+        {
+          "region_name": "이천시",
+          "indicator_name": "RSE",
+          "category_name": "계"
+        },
+        {
+          "region_name": "이천시",
+          "indicator_name": "RSE",
+          "category_name": "관리자 전문가 및 관련종사자"
+        },
+        {
+          "region_name": "이천시",
+          "indicator_name": "RSE",
+          "category_name": "기능·기계조작·조립 종사자"
+        },
+        {
+          "region_name": "이천시",
+          "indicator_name": "RSE",
+          "category_name": "단순노무 종사자"
+        },
+        {
+          "region_name": "이천시",
+          "indicator_name": "RSE",
+          "category_name": "사무 종사자"
+        },
+        {
+          "region_name": "이천시",
+          "indicator_name": "RSE",
+          "category_name": "서비스·판매 종사자"
+        },
+        {
+          "region_name": "파주시",
+          "indicator_name": "RSE",
+          "category_name": "계"
+        },
+        {
+          "region_name": "파주시",
+          "indicator_name": "RSE",
+          "category_name": "관리자 전문가 및 관련종사자"
+        },
+        {
+          "region_name": "파주시",
+          "indicator_name": "RSE",
+          "category_name": "기능·기계조작·조립 종사자"
+        },
+        {
+          "region_name": "파주시",
+          "indicator_name": "RSE",
+          "category_name": "단순노무 종사자"
+        },
+        {
+          "region_name": "파주시",
+          "indicator_name": "RSE",
+          "category_name": "사무 종사자"
+        },
+        {
+          "region_name": "파주시",
+          "indicator_name": "RSE",
+          "category_name": "서비스·판매 종사자"
+        },
+        {
+          "region_name": "평택시",
+          "indicator_name": "RSE",
+          "category_name": "계"
+        },
+        {
+          "region_name": "평택시",
+          "indicator_name": "RSE",
+          "category_name": "관리자 전문가 및 관련종사자"
+        },
+        {
+          "region_name": "평택시",
+          "indicator_name": "RSE",
+          "category_name": "기능·기계조작·조립 종사자"
+        },
+        {
+          "region_name": "평택시",
+          "indicator_name": "RSE",
+          "category_name": "단순노무 종사자"
+        },
+        {
+          "region_name": "평택시",
+          "indicator_name": "RSE",
+          "category_name": "사무 종사자"
+        },
+        {
+          "region_name": "평택시",
+          "indicator_name": "RSE",
+          "category_name": "서비스·판매 종사자"
+        },
+        {
+          "region_name": "포천시",
+          "indicator_name": "RSE",
+          "category_name": "계"
+        },
+        {
+          "region_name": "포천시",
+          "indicator_name": "RSE",
+          "category_name": "관리자 전문가 및 관련종사자"
+        },
+        {
+          "region_name": "포천시",
+          "indicator_name": "RSE",
+          "category_name": "기능·기계조작·조립 종사자"
+        },
+        {
+          "region_name": "포천시",
+          "indicator_name": "RSE",
+          "category_name": "농림어업 숙련종사자"
+        },
+        {
+          "region_name": "포천시",
+          "indicator_name": "RSE",
+          "category_name": "단순노무 종사자"
+        },
+        {
+          "region_name": "포천시",
+          "indicator_name": "RSE",
+          "category_name": "사무 종사자"
+        },
+        {
+          "region_name": "포천시",
+          "indicator_name": "RSE",
+          "category_name": "서비스·판매 종사자"
+        },
+        {
+          "region_name": "하남시",
+          "indicator_name": "RSE",
+          "category_name": "계"
+        },
+        {
+          "region_name": "하남시",
+          "indicator_name": "RSE",
+          "category_name": "관리자 전문가 및 관련종사자"
+        },
+        {
+          "region_name": "하남시",
+          "indicator_name": "RSE",
+          "category_name": "기능·기계조작·조립 종사자"
+        },
+        {
+          "region_name": "하남시",
+          "indicator_name": "RSE",
+          "category_name": "단순노무 종사자"
+        },
+        {
+          "region_name": "하남시",
+          "indicator_name": "RSE",
+          "category_name": "사무 종사자"
+        },
+        {
+          "region_name": "하남시",
+          "indicator_name": "RSE",
+          "category_name": "서비스·판매 종사자"
+        },
+        {
+          "region_name": "화성시",
+          "indicator_name": "RSE",
+          "category_name": "계"
+        },
+        {
+          "region_name": "화성시",
+          "indicator_name": "RSE",
+          "category_name": "관리자 전문가 및 관련종사자"
+        },
+        {
+          "region_name": "화성시",
+          "indicator_name": "RSE",
+          "category_name": "기능·기계조작·조립 종사자"
+        },
+        {
+          "region_name": "화성시",
+          "indicator_name": "RSE",
+          "category_name": "단순노무 종사자"
+        },
+        {
+          "region_name": "화성시",
+          "indicator_name": "RSE",
+          "category_name": "사무 종사자"
+        },
+        {
+          "region_name": "화성시",
+          "indicator_name": "RSE",
+          "category_name": "서비스·판매 종사자"
+        }
+      ]
+    }
+  }
+}

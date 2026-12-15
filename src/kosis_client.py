@@ -41,9 +41,10 @@ class KosisClient:
     _MAX_HALVES_PER_REQUEST = 8
     _MAX_QUARTERS_PER_REQUEST = 20
 
-    def __init__(self, api_key: str, timeout: int = 90):
+    def __init__(self, api_key: str, timeout: int = 90, *, halfyear_api_code: str = "H"):
         self.api_key = api_key
         self.timeout = timeout
+        self.halfyear_api_code = halfyear_api_code
         self.connect_timeout = 30
         self._debug_logs: List[str] = []
         self._request_retry_count = 3
@@ -300,6 +301,8 @@ class KosisClient:
         return None
 
     def _request(self, params: Dict[str, str]) -> Any:
+        if params.get("prdSe") == "H" and self.halfyear_api_code != "H":
+            params = {**params, "prdSe": self.halfyear_api_code}
         last_error: Optional[Exception] = None
         for attempt in range(1, self._request_retry_count + 1):
             try:
