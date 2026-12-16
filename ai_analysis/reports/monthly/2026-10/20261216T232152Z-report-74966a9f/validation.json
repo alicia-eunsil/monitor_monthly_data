@@ -1,0 +1,111 @@
+{
+  "passed": true,
+  "period": "2026-10",
+  "issue_count": 8,
+  "verified_refs": 43,
+  "checked_sheets": {
+    "선택차트": 788,
+    "검증수치": 937,
+    "월별비교": 293,
+    "통계계열": 15161,
+    "출처": 12
+  },
+  "region_count": 17,
+  "sources": {
+    "province/activity": {
+      "label": "주요 고용지표",
+      "period": "2026-10",
+      "frequency": "M",
+      "rows": 51599,
+      "url": "https://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=DT_1DA7004S"
+    },
+    "province/age": {
+      "label": "연령별 취업자",
+      "period": "2026-10",
+      "frequency": "M",
+      "rows": 59931,
+      "url": "https://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=DT_1DA7031S"
+    },
+    "province/industry": {
+      "label": "산업별 취업자",
+      "period": "2026-10",
+      "frequency": "M",
+      "rows": 29630,
+      "url": "https://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=DT_1DA7E33S_NEW"
+    },
+    "province/occupation": {
+      "label": "직종별 취업자",
+      "period": "2026-10",
+      "frequency": "M",
+      "rows": 38503,
+      "url": "https://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=DT_1DA7E34S_NEW"
+    },
+    "province/status": {
+      "label": "종사상지위별 취업자",
+      "period": "2026-10",
+      "frequency": "M",
+      "rows": 60220,
+      "url": "https://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=DT_1DA7035S"
+    },
+    "province/inactive_population": {
+      "label": "비경제활동인구",
+      "period": "2026-10",
+      "frequency": "M",
+      "rows": 31623,
+      "url": "https://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=DT_1DA7146S"
+    },
+    "province/age_unemployment_q": {
+      "label": "연령별 실업자",
+      "period": "2026-06",
+      "frequency": "Q",
+      "rows": 8217,
+      "url": "https://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=DT_1DA7095S"
+    },
+    "gyeonggi31/activity": {
+      "label": "경제활동인구현황",
+      "period": "2026-06",
+      "frequency": "H",
+      "rows": 7524,
+      "url": "https://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=DT_1ES3A01S"
+    },
+    "gyeonggi31/age": {
+      "label": "연령별 취업자",
+      "period": "2026-06",
+      "frequency": "H",
+      "rows": 11148,
+      "url": "https://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=DT_1ES3A03_A01S"
+    },
+    "gyeonggi31/status": {
+      "label": "종사상지위별 취업자",
+      "period": "2026-06",
+      "frequency": "H",
+      "rows": 4185,
+      "url": "https://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=DT_1ES3A07S"
+    },
+    "gyeonggi31/industry": {
+      "label": "산업별 취업자수",
+      "period": "2026-06",
+      "frequency": "H",
+      "rows": 5838,
+      "url": "https://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=DT_1ES3A30S"
+    },
+    "gyeonggi31/occupation": {
+      "label": "직종별 취업자수",
+      "period": "2026-06",
+      "frequency": "H",
+      "rows": 5844,
+      "url": "https://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=DT_1ES3A31S"
+    }
+  },
+  "limitations": [
+    "계절조정치와 표본오차는 저장된 원자료에 없어 공식 계절조정·유의성 비교를 수행하지 않았습니다.",
+    "산업·직종 분류의 변경을 연계할 공식 변환표가 없어 동일 계열과 동일 단위만 비교합니다."
+  ],
+  "files": {
+    "monthly_report.md": "7f0f2575f680376ca2d1164d4edcef2236921eb74e9c0fcde9ab88cb275b7542",
+    "key_findings.md": "f66adfa63838ea7a05869ff25c629cfb1e6dc28dd13a597ae7207be664e8a0bb",
+    "analysis.json": "c359dd5630e669b710a242e61a42dfe5dd5e9d92aa2e2cf93cfe8689037928dc",
+    "chart_data.xlsx": "9338fc343c575442443a317b9ae09bf475612ed1849d0519986e1fd606af8967",
+    "infographic_brief.md": "339f0e32d0d7d59f879b949d74c552a88f3870a8866d2d5035026b8754edcc82"
+  }
+}

@@ -117,3 +117,21 @@ ChatGPT에서 GitHub를 연결한 뒤 이 저장소를 선택한다. 분석 요�
 GitHub Actions의 `Collect KOSIS analysis data`는 현재 수동 실행만 지원한다. GitHub 저장소의 Actions Secrets에 `KOSIS_API_KEY`를 등록하고, 테스트 후 `publish`를 선택하면 검증된 데이터와 매니페스트를 `main`에 커밋한다. 브랜치 보호 규칙에 따라 해당 쓰기 작업이 허용되어야 한다. 예약 수집을 승인한 뒤에만 워크플로우에 `schedule`을 추가하고 예약 이벤트에서 게시하도록 조건을 바꾼다.
 
 로컬 검증에 사용한 경기도 공개 원자료 예시는 `data/ai_analysis_public_sample/`에 생성했다. 시범 자료와 정식 게시본의 매니페스트를 구분하므로 시범 자료를 정식 경로에 복사하거나 병합할 필요가 없다.
+### 월간 AI 고용 분석
+
+- 실행: `python scripts/generate_monthly_report.py --use-existing --month 2026-10`. `--use-existing`을 빼면 기존 수집기를 먼저 실행한다.
+- 상태 조회: `python scripts/generate_monthly_report.py --status --month 2026-10`.
+- 로컬 피드백: `python scripts/generate_monthly_report.py --month 2026-10 --feedback "비교 기준을 명확히 표시"`.
+- ChatGPT에서 이미지를 제작할 때는 결과 폴더의 `infographic_brief.md`와 `chart_data.xlsx`를 함께 첨부한다.
+
+Streamlit의 **시도·월간 → 요약** 상단에는 공개 검증 보고서의 대표 이슈와 주요 지표, 8개 인사이트(2026년 10월 기준), 보고서와 브리프 보기 및 다운로드가 표시된다. 분석 기준월은 아래 기존 요약의 시도·기준월 선택과 별도다. 시군·반기 요약에는 표시하지 않는다. 웹 서버는 Codex나 수집기를 실행할 필요가 없다.
+
+#### GitHub 반영 범위
+
+- 앱과 보고서 UI: `app.py`, `src/features/monthly_report_view.py`
+- 오프라인 분석: `scripts/generate_monthly_report.py`, `src/features/monthly_analysis.py`, `src/features/monthly_content.py`, `src/features/monthly_report.py`, `src/features/infographic_state.py`, `src/services/codex_client.py`, `requirements.txt`
+- 최신 검증본: `ai_analysis/reports/monthly/2026-10/20261216T232152Z-report-74966a9f/`의 파일 6개. 다음 달 보고서를 공개할 때는 해당 검증 결과 폴더를 `ai_analysis/reports/monthly/.gitignore`의 허용 목록에 추가한다.
+- 지침·테스트: `ai_analysis/reference/analysis_guidelines.md`, `README.md`, 관련 테스트
+- 제외: `.env`, 로컬 실행 캐시 `.pipeline`, 사용자 피드백, 수작업 참고 이미지, 기존 이미지 실험 산출물과 중간 보고서. 로컬 원본은 보존한다.
+
+보고서를 새로 공개하기 전에는 `validation.json`의 검증 상태와 파일 체크섬을 확인한다. 사용자 피드백과 보고서 단계를 로컬에서 캐시하며, 웹에 피드백을 자동 게시하지 않는다. 인증이나 사용량 오류 시 다른 API로 전환하지 않는다.

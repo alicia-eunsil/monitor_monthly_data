@@ -38,6 +38,7 @@ from src.features.insights import (
     compute_rate_factor_decomposition as _compute_rate_factor_decomposition,
     render_ai_insights as _render_ai_insights,
 )
+from src.features.monthly_report_view import render_monthly_report
 from src.features.new_history import (
     collect_new_events as _collect_new_events,
     get_report_period_options as _get_report_period_options,
@@ -1937,6 +1938,9 @@ elif active_page == "⑧ 비경제활동인구":
             scope_tag=region_scope,
         )
 elif active_page == "⑨ 요약":
+    if region_scope == "province":
+        render_monthly_report(Path(__file__).resolve().parent/"ai_analysis"/"reports"/"monthly")
+        st.divider()
     if region_scope == "gyeonggi31":
         summary_scope = "31개 시군"
         sigungu_options = _get_report_region_options(events, summary_scope)

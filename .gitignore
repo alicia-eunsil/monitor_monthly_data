@@ -15,3 +15,8 @@ venv/
 data/
 .pytest_cache/
 .mypy_cache/
+
+# Local analysis feedback and retired design references
+/ai_analysis/feedback/????-??-*.json
+/ai_analysis/reference/design/
+/ai_analysis/reference/infographics/
