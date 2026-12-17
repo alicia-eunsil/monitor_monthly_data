@@ -2,7 +2,7 @@
   "source_table":"DT_1DA7004S",
   "region":"경기도",
   "first_period":"1999-06",
-  "latest_period":"2026-10",
+  "latest_period":"2026-11",
   "aggregation":"arithmetic_mean_of_available_monthly_observations",
   "series":[
     {
@@ -556,11 +556,12 @@
             7,
             8,
             9,
-            10
+            10,
+            11
           ],
           "full_year":false,
-          "monthly_mean":70.379999999999995,
-          "mean_change_vs_same_months_last_year":-0.44
+          "monthly_mean":70.409000000000006,
+          "mean_change_vs_same_months_last_year":-0.373
         }
       ]
     },
@@ -1115,11 +1116,12 @@
             7,
             8,
             9,
-            10
+            10,
+            11
           ],
           "full_year":false,
-          "monthly_mean":12320.170000000000073,
-          "mean_change_vs_same_months_last_year":126.680000000000007
+          "monthly_mean":12325.536000000000058,
+          "mean_change_vs_same_months_last_year":126.281999999999996
         }
       ]
     },
@@ -1674,11 +1676,12 @@
             7,
             8,
             9,
-            10
+            10,
+            11
           ],
           "full_year":false,
-          "monthly_mean":8047.0600000000004,
-          "mean_change_vs_same_months_last_year":45.07
+          "monthly_mean":8044.83600000000024,
+          "mean_change_vs_same_months_last_year":41.354999999999997
         }
       ]
     },
@@ -2233,11 +2236,12 @@
             7,
             8,
             9,
-            10
+            10,
+            11
           ],
           "full_year":false,
-          "monthly_mean":65.319999999999993,
-          "mean_change_vs_same_months_last_year":-0.3
+          "monthly_mean":65.272999999999996,
+          "mean_change_vs_same_months_last_year":-0.327
         }
       ]
     },
@@ -2792,11 +2796,12 @@
             7,
             8,
             9,
-            10
+            10,
+            11
           ],
           "full_year":false,
-          "monthly_mean":63.380000000000003,
-          "mean_change_vs_same_months_last_year":-0.55
+          "monthly_mean":63.390999999999998,
+          "mean_change_vs_same_months_last_year":-0.509
         }
       ]
     },
@@ -3351,11 +3356,12 @@
             7,
             8,
             9,
-            10
+            10,
+            11
           ],
           "full_year":false,
-          "monthly_mean":4273.109999999999673,
-          "mean_change_vs_same_months_last_year":81.629999999999996
+          "monthly_mean":4280.690999999999804,
+          "mean_change_vs_same_months_last_year":84.936000000000007
         }
       ]
     },
@@ -3910,11 +3916,12 @@
             7,
             8,
             9,
-            10
+            10,
+            11
           ],
           "full_year":false,
-          "monthly_mean":2.98,
-          "mean_change_vs_same_months_last_year":0.37
+          "monthly_mean":2.9,
+          "mean_change_vs_same_months_last_year":0.282
         }
       ]
     },
@@ -4469,11 +4476,12 @@
             7,
             8,
             9,
-            10
+            10,
+            11
           ],
           "full_year":false,
-          "monthly_mean":239.759999999999991,
-          "mean_change_vs_same_months_last_year":32.07
+          "monthly_mean":233.173000000000002,
+          "mean_change_vs_same_months_last_year":24.472999999999999
         }
       ]
     },
@@ -5028,11 +5036,12 @@
             7,
             8,
             9,
-            10
+            10,
+            11
           ],
           "full_year":false,
-          "monthly_mean":7807.300000000000182,
-          "mean_change_vs_same_months_last_year":12.98
+          "monthly_mean":7811.66399999999976,
+          "mean_change_vs_same_months_last_year":16.864000000000001
         }
       ]
     }

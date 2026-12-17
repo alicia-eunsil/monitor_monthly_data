@@ -12,12 +12,12 @@
       "frequency": "M",
       "status": "success",
       "data_changed": true,
-      "row_count": 51599,
-      "last_attempt_at": "2026-12-15T01:16:14+00:00",
-      "last_success_at": "2026-12-15T01:16:14+00:00",
-      "last_data_change_at": "2026-12-15T01:16:14+00:00",
+      "row_count": 51770,
+      "last_attempt_at": "2026-12-17T04:44:19+00:00",
+      "last_success_at": "2026-12-17T04:44:19+00:00",
+      "last_data_change_at": "2026-12-17T04:44:19+00:00",
       "first_period": "1999-06",
-      "latest_period": "2026-10",
+      "latest_period": "2026-11",
       "files": [
         {
           "path": "datasets/province/activity/history/1999.csv",
@@ -211,35 +211,36 @@
         {
           "path": "datasets/province/activity/history/2026.csv",
           "kind": "history",
-          "rows": 1710,
-          "bytes": 409513,
-          "sha256": "9f082c8bcb116fea9d5e11812fc2200e84c99fce41880542975a696ed0d148ef"
+          "rows": 1881,
+          "bytes": 450731,
+          "sha256": "c1c166aa733710fbc1befa5ec0e46b7a72f00ec2aa9c5de325646ab4e6639797"
         },
         {
           "path": "datasets/province/activity/latest.csv",
           "kind": "latest",
           "rows": 171,
-          "bytes": 41486,
-          "sha256": "66e4b148c994d758d94d468f26ae487315a456f90c0fed4444f9ce2f9fa8d9bf"
+          "bytes": 41464,
+          "sha256": "87af971ece252c37fe54e79540a2bea1a56d2a1e15adaf6567af434a427cbbc8"
         },
         {
           "path": "summary/province/activity/gyeonggi_annual_trend.json",
           "kind": "annual_trend",
           "rows": null,
-          "bytes": 98771,
-          "sha256": "688c1286e45bb15200d7ef94ec6f2d495465117361ee4689d934ff109b79c1fa"
+          "bytes": 98958,
+          "sha256": "23d48f9daebd54a0c9bdf1a10ee175dd5b1dfa39fcf3fd1596263319e8b48da5"
         },
         {
           "path": "summary/province/activity/latest.json",
           "kind": "summary",
           "rows": null,
-          "bytes": 404009,
-          "sha256": "cc5f701fa7e5fb22144199e5e9469dbebb01a44d7d455f05af26fca69ada8e93"
+          "bytes": 407117,
+          "sha256": "5c9b0f21fbe91b2c5f716bbacd9b4613f696405348df78003a77e06fe86b3d64"
         }
       ],
-      "new_rows": 51599,
+      "new_rows": 171,
       "revised_rows": 0,
-      "error": null
+      "error": null,
+      "latest_source_missing": []
     },
     "province/age": {
       "scope": "province",
@@ -251,12 +252,12 @@
       "frequency": "M",
       "status": "success",
       "data_changed": true,
-      "row_count": 59931,
-      "last_attempt_at": "2026-12-15T01:16:14+00:00",
-      "last_success_at": "2026-12-15T01:16:14+00:00",
-      "last_data_change_at": "2026-12-15T01:16:14+00:00",
+      "row_count": 60121,
+      "last_attempt_at": "2026-12-17T04:44:19+00:00",
+      "last_success_at": "2026-12-17T04:44:19+00:00",
+      "last_data_change_at": "2026-12-17T04:44:19+00:00",
       "first_period": "1998-01",
-      "latest_period": "2026-10",
+      "latest_period": "2026-11",
       "files": [
         {
           "path": "datasets/province/age/history/1998.csv",
@@ -457,28 +458,29 @@
         {
           "path": "datasets/province/age/history/2026.csv",
           "kind": "history",
-          "rows": 1900,
-          "bytes": 517478,
-          "sha256": "b3a76247f2f33aaa23f556747306784c7d92872295551565ca0466d2f20d8de5"
+          "rows": 2090,
+          "bytes": 569382,
+          "sha256": "aed571fa7ca1b8f2e6c867addc7c0619202f0e6b8c4faaa44c008e96eb14d8ab"
         },
         {
           "path": "datasets/province/age/latest.csv",
           "kind": "latest",
           "rows": 190,
-          "bytes": 52387,
-          "sha256": "02c23f4f6e312bf091b754a8b7185831ab9669e1bf3faefbddc5a28983f2cf53"
+          "bytes": 52150,
+          "sha256": "37db13b85afdf6c823da7d3d80b230a41715038debaf6ffbe78e6bce22b4c455"
         },
         {
           "path": "summary/province/age/latest.json",
           "kind": "summary",
           "rows": null,
-          "bytes": 466875,
-          "sha256": "5d56e470ab02d72a96262382ccc032ba9cf0398a9618030b08788872b3838a0b"
+          "bytes": 456307,
+          "sha256": "2ceb682fd55e016863d056f157141cb44d976304779cb3020a4fc02b33a1440b"
         }
       ],
-      "new_rows": 59931,
+      "new_rows": 190,
       "revised_rows": 0,
-      "error": null
+      "error": null,
+      "latest_source_missing": []
     },
     "province/status": {
       "scope": "province",
@@ -490,12 +492,12 @@
       "frequency": "M",
       "status": "success",
       "data_changed": true,
-      "row_count": 60220,
-      "last_attempt_at": "2026-12-15T01:16:14+00:00",
-      "last_success_at": "2026-12-15T01:16:14+00:00",
-      "last_data_change_at": "2026-12-15T01:16:14+00:00",
+      "row_count": 60410,
+      "last_attempt_at": "2026-12-17T04:44:19+00:00",
+      "last_success_at": "2026-12-17T04:44:19+00:00",
+      "last_data_change_at": "2026-12-17T04:44:19+00:00",
       "first_period": "1998-01",
-      "latest_period": "2026-10",
+      "latest_period": "2026-11",
       "files": [
         {
           "path": "datasets/province/status/history/1998.csv",
@@ -696,28 +698,29 @@
         {
           "path": "datasets/province/status/history/2026.csv",
           "kind": "history",
-          "rows": 1900,
-          "bytes": 555344,
-          "sha256": "40ccfd0b7da90e3f0c46342d452a573d7c1d4450bce22ac55055079aff3816e2"
+          "rows": 2090,
+          "bytes": 611065,
+          "sha256": "e48f02006edddc97e960d45d53a7a05c7b9907bb465dcb59bcdee89625a8352a"
         },
         {
           "path": "datasets/province/status/latest.csv",
           "kind": "latest",
           "rows": 190,
-          "bytes": 55634,
-          "sha256": "c47bdaaf8839066b307837742a62dcc52c4b52bcb4f14271c632ffc10d2693e9"
+          "bytes": 55967,
+          "sha256": "c64ddb3853f28bbeeb46cad9271f654dcaf789c6c607133dcc99aee3e9723495"
         },
         {
           "path": "summary/province/status/latest.json",
           "kind": "summary",
           "rows": null,
-          "bytes": 456352,
-          "sha256": "ffe7a1ca4d876107c1ae7a93bb0663c7e0c6e463381a17410c58f2b50edbc1af"
+          "bytes": 465325,
+          "sha256": "761c1e9a4005eb823869e4c93cfab3cdcfdf493142acd55eaa773515c8004c33"
         }
       ],
-      "new_rows": 60220,
+      "new_rows": 190,
       "revised_rows": 0,
-      "error": null
+      "error": null,
+      "latest_source_missing": []
     },
     "province/industry": {
       "scope": "province",
@@ -729,12 +732,12 @@
       "frequency": "M",
       "status": "success",
       "data_changed": true,
-      "row_count": 29630,
-      "last_attempt_at": "2026-12-15T01:16:14+00:00",
-      "last_success_at": "2026-12-15T01:16:14+00:00",
-      "last_data_change_at": "2026-12-15T01:16:14+00:00",
+      "row_count": 29819,
+      "last_attempt_at": "2026-12-17T04:44:19+00:00",
+      "last_success_at": "2026-12-17T04:44:19+00:00",
+      "last_data_change_at": "2026-12-17T04:44:19+00:00",
       "first_period": "2013-01",
-      "latest_period": "2026-10",
+      "latest_period": "2026-11",
       "files": [
         {
           "path": "datasets/province/industry/history/2013.csv",
@@ -830,28 +833,29 @@
         {
           "path": "datasets/province/industry/history/2026.csv",
           "kind": "history",
-          "rows": 1886,
-          "bytes": 563780,
-          "sha256": "6a77432b5e99cd0805dcdf3f026979ef34943a4e74d98d9b81168da141532c30"
+          "rows": 2075,
+          "bytes": 620404,
+          "sha256": "b06296d792f522030b93d0b23eb41d162e69231fcf6733d3153ae2858bea092b"
         },
         {
           "path": "datasets/province/industry/latest.csv",
           "kind": "latest",
           "rows": 189,
-          "bytes": 56669,
-          "sha256": "f446d14c052d7337f7702093439e4531d9f25cb262c4eb5552fa03b21d868b09"
+          "bytes": 56870,
+          "sha256": "8c55b18387097f0e722293a6b4b6ff9d4771101acc29dcaa5b708f017ca4acbe"
         },
         {
           "path": "summary/province/industry/latest.json",
           "kind": "summary",
           "rows": null,
-          "bytes": 465663,
-          "sha256": "46bfb674c1da32d8710d5e9343cf6f513164124766cea7709494ddb63d4d7e0d"
+          "bytes": 465842,
+          "sha256": "a3598a9b1a36463e72eba4132c17d509ec8f98c60e72a67ad45527905b9ad32d"
         }
       ],
-      "new_rows": 29630,
+      "new_rows": 189,
       "revised_rows": 0,
-      "error": null
+      "error": null,
+      "latest_source_missing": []
     },
     "province/occupation": {
       "scope": "province",
@@ -863,12 +867,12 @@
       "frequency": "M",
       "status": "success",
       "data_changed": true,
-      "row_count": 38503,
-      "last_attempt_at": "2026-12-15T01:16:14+00:00",
-      "last_success_at": "2026-12-15T01:16:14+00:00",
-      "last_data_change_at": "2026-12-15T01:16:14+00:00",
+      "row_count": 38750,
+      "last_attempt_at": "2026-12-17T04:44:19+00:00",
+      "last_success_at": "2026-12-17T04:44:19+00:00",
+      "last_data_change_at": "2026-12-17T04:44:19+00:00",
       "first_period": "2013-01",
-      "latest_period": "2026-10",
+      "latest_period": "2026-11",
       "files": [
         {
           "path": "datasets/province/occupation/history/2013.csv",
@@ -2040,30 +2044,157 @@
           "sha256": "5f35fa08f0d7cc8cf1ecd79afd7f1df8832a143cc7b4be029c8dd3e74f10d7a6"
         },
         {
-          "path": "datasets/province/occupation/history/2026.csv",
+          "path": "datasets/province/occupation/history/2026/강원특별자치도.csv",
           "kind": "history",
-          "rows": 2469,
-          "bytes": 739468,
-          "sha256": "5fbdbd81ca205bcf2af7eab4f9cdacc33dddf262598a51f40498c7393f3800cf"
+          "rows": 143,
+          "bytes": 44184,
+          "sha256": "c3e654c5a8fe795d7f6e060c5d14007d2a04ef2c19261c75a8e2a2b2f5a8a8cf"
+        },
+        {
+          "path": "datasets/province/occupation/history/2026/경기도.csv",
+          "kind": "history",
+          "rows": 143,
+          "bytes": 43000,
+          "sha256": "86d981f85f4e24b186438af66141223c516467862bf75083f561cfdadd8e5606"
+        },
+        {
+          "path": "datasets/province/occupation/history/2026/경상남도.csv",
+          "kind": "history",
+          "rows": 143,
+          "bytes": 42720,
+          "sha256": "646652245424a4f58c8e97a66a9ca71c31b6b98599815634041b67a9b8458012"
+        },
+        {
+          "path": "datasets/province/occupation/history/2026/경상북도.csv",
+          "kind": "history",
+          "rows": 143,
+          "bytes": 42665,
+          "sha256": "b111293bec64e000823933c4d09c159fc6bbea1699480692a513e9812a0699fa"
+        },
+        {
+          "path": "datasets/province/occupation/history/2026/광주광역시.csv",
+          "kind": "history",
+          "rows": 143,
+          "bytes": 43167,
+          "sha256": "2b2c7fa328b38f09f2d16ac682a943014646e2c857beef7673293b904c60e4ee"
+        },
+        {
+          "path": "datasets/province/occupation/history/2026/대구광역시.csv",
+          "kind": "history",
+          "rows": 143,
+          "bytes": 42985,
+          "sha256": "bd55bea2871f64af0e0b7f4c302b21dd4619a12d483c6b5b3dd66c2d3528707b"
+        },
+        {
+          "path": "datasets/province/occupation/history/2026/대전광역시.csv",
+          "kind": "history",
+          "rows": 143,
+          "bytes": 42954,
+          "sha256": "1767051c1ab1de5aafa45a5945d3b8190bbd23003fab28b1147cfe1d421ee1e0"
+        },
+        {
+          "path": "datasets/province/occupation/history/2026/부산광역시.csv",
+          "kind": "history",
+          "rows": 143,
+          "bytes": 43082,
+          "sha256": "ca20de55fcef00be675ba0eb00d3774cf758e7fd6220e3c4296de3a035adc942"
+        },
+        {
+          "path": "datasets/province/occupation/history/2026/서울특별시.csv",
+          "kind": "history",
+          "rows": 142,
+          "bytes": 43021,
+          "sha256": "2fa269e48e067bd2d2f2b8b9093c7f7608b939a7c826f6422df314787d564632"
+        },
+        {
+          "path": "datasets/province/occupation/history/2026/세종특별자치시.csv",
+          "kind": "history",
+          "rows": 143,
+          "bytes": 43215,
+          "sha256": "6d7163638758ed8959073cb617f19a9be5f3dee77ae23afe18d0de815fb7971f"
+        },
+        {
+          "path": "datasets/province/occupation/history/2026/울산광역시.csv",
+          "kind": "history",
+          "rows": 143,
+          "bytes": 42811,
+          "sha256": "676c7cd1ef86aa940ac884341855e1da0e8f74bb24054f4db6d2a94eb2c2e400"
+        },
+        {
+          "path": "datasets/province/occupation/history/2026/인천광역시.csv",
+          "kind": "history",
+          "rows": 143,
+          "bytes": 43419,
+          "sha256": "3cc3182c35928f2e61851821e1ff6d51af0255c9c0b1cb26e46fc1c3ed17c053"
+        },
+        {
+          "path": "datasets/province/occupation/history/2026/전국.csv",
+          "kind": "history",
+          "rows": 143,
+          "bytes": 42221,
+          "sha256": "5c1237984fa6025fe87dde0f26d49e65defb66ce137becf8dfab21915eca9f7d"
+        },
+        {
+          "path": "datasets/province/occupation/history/2026/전남광주통합특별시.csv",
+          "kind": "history",
+          "rows": 143,
+          "bytes": 45225,
+          "sha256": "c7d750660c266054f56e3585cf09a31f55eeed5fe829492c76bdb9dba86c33c6"
+        },
+        {
+          "path": "datasets/province/occupation/history/2026/전라남도.csv",
+          "kind": "history",
+          "rows": 143,
+          "bytes": 42635,
+          "sha256": "cfd66d6a61bf03ae43b8fa6ede71b52837a92e80adf65c2d076620ceb24aefb4"
+        },
+        {
+          "path": "datasets/province/occupation/history/2026/전라북도.csv",
+          "kind": "history",
+          "rows": 143,
+          "bytes": 42375,
+          "sha256": "c14cbaf40e37df6a48aad4a556471a521f08880c519e5bce2cd3fd7c576d7960"
+        },
+        {
+          "path": "datasets/province/occupation/history/2026/제주특별자치도.csv",
+          "kind": "history",
+          "rows": 143,
+          "bytes": 43333,
+          "sha256": "e68ab6b7da09787aa0daed78e28cc2ebda2933f2d2a5ac32a3afa4a6f409a15c"
+        },
+        {
+          "path": "datasets/province/occupation/history/2026/충청남도.csv",
+          "kind": "history",
+          "rows": 143,
+          "bytes": 42571,
+          "sha256": "e63fc6ba6fad99b973c43dd45131dc040a424ea6e6b0517806fc3055e559549c"
+        },
+        {
+          "path": "datasets/province/occupation/history/2026/충청북도.csv",
+          "kind": "history",
+          "rows": 143,
+          "bytes": 42851,
+          "sha256": "05556663c20227924654f45cfea5a6d4379364df302ed4c8e15696be48075dd3"
         },
         {
           "path": "datasets/province/occupation/latest.csv",
           "kind": "latest",
           "rows": 247,
-          "bytes": 74303,
-          "sha256": "97c93edf1b6438a08a9505edbeacb511a7c9f75606807d013dbb6817a600cf6d"
+          "bytes": 74784,
+          "sha256": "ddcab8dd0157a3b172466afc27ebf3f4f39f25e7e62c51cf698f0f4628d48e90"
         },
         {
           "path": "summary/province/occupation/latest.json",
           "kind": "summary",
           "rows": null,
-          "bytes": 615782,
-          "sha256": "456360daae37c082092978f2d75b56d473022142ca6c2bea3423b9fd81d6b42f"
+          "bytes": 600568,
+          "sha256": "65a16b4549cc0ed88040c61d3da94c2e71e2541ec7dd0f221e4d3ef3d2a0c473"
         }
       ],
-      "new_rows": 38503,
+      "new_rows": 247,
       "revised_rows": 0,
-      "error": null
+      "error": null,
+      "latest_source_missing": []
     },
     "province/age_unemployment_q": {
       "scope": "province",
@@ -2074,10 +2205,10 @@
       "source_url": "https://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=DT_1DA7095S",
       "frequency": "Q",
       "status": "success",
-      "data_changed": true,
+      "data_changed": false,
       "row_count": 8312,
-      "last_attempt_at": "2026-12-15T01:16:14+00:00",
-      "last_success_at": "2026-12-15T01:16:14+00:00",
+      "last_attempt_at": "2026-12-17T04:44:19+00:00",
+      "last_success_at": "2026-12-17T04:44:19+00:00",
       "last_data_change_at": "2026-12-15T01:16:14+00:00",
       "first_period": "1999-Q3",
       "latest_period": "2026-Q3",
@@ -2293,9 +2424,10 @@
           "sha256": "d670ab3dfbd7d205bc3e3e01d6d25a9d06475067373215de2a4f716f3ace05cc"
         }
       ],
-      "new_rows": 8312,
+      "new_rows": 0,
       "revised_rows": 0,
-      "error": null
+      "error": null,
+      "latest_source_missing": []
     },
     "province/inactive_population": {
       "scope": "province",
@@ -2307,12 +2439,12 @@
       "frequency": "M",
       "status": "success",
       "data_changed": true,
-      "row_count": 31623,
-      "last_attempt_at": "2026-12-15T01:16:14+00:00",
-      "last_success_at": "2026-12-15T01:16:14+00:00",
-      "last_data_change_at": "2026-12-15T01:16:14+00:00",
+      "row_count": 31728,
+      "last_attempt_at": "2026-12-17T04:44:19+00:00",
+      "last_success_at": "2026-12-17T04:44:19+00:00",
+      "last_data_change_at": "2026-12-17T04:44:19+00:00",
       "first_period": "1999-06",
-      "latest_period": "2026-10",
+      "latest_period": "2026-11",
       "files": [
         {
           "path": "datasets/province/inactive_population/history/1999.csv",
@@ -2506,28 +2638,29 @@
         {
           "path": "datasets/province/inactive_population/history/2026.csv",
           "kind": "history",
-          "rows": 1050,
-          "bytes": 315040,
-          "sha256": "5c86e685c4de535163514913579fcdb582a46cce32b0459b41340eb43aff0bbf"
+          "rows": 1155,
+          "bytes": 346585,
+          "sha256": "57f5371ce6e7f488d070a00e00587e305bd6fd7a31b5081c60d6eb7f31ffad81"
         },
         {
           "path": "datasets/province/inactive_population/latest.csv",
           "kind": "latest",
           "rows": 105,
-          "bytes": 31497,
-          "sha256": "d19edfca14f7af5fc63df5c3d6b9e19869678699f46ffdf94013548f818e09dd"
+          "bytes": 31791,
+          "sha256": "76b96f5d6044bfda89fb8909e6762b1e0b06d74d5a81e2047c14672cb06a5fe3"
         },
         {
           "path": "summary/province/inactive_population/latest.json",
           "kind": "summary",
           "rows": null,
-          "bytes": 252847,
-          "sha256": "28b69b804ad4d29908886e15b56ed42eb0ac5adf5f5d1663e73bb3680c456b80"
+          "bytes": 253011,
+          "sha256": "3dbb1154e99ab19e1e7de3e8a783f227acac338384de6f3ced0340563a274b44"
         }
       ],
-      "new_rows": 31623,
+      "new_rows": 105,
       "revised_rows": 0,
-      "error": null
+      "error": null,
+      "latest_source_missing": []
     },
     "gyeonggi31/activity": {
       "scope": "gyeonggi31",
@@ -2538,10 +2671,10 @@
       "source_url": "https://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=DT_1ES3A01S",
       "frequency": "H",
       "status": "success",
-      "data_changed": true,
+      "data_changed": false,
       "row_count": 7524,
-      "last_attempt_at": "2026-12-15T01:16:14+00:00",
-      "last_success_at": "2026-12-15T01:16:14+00:00",
+      "last_attempt_at": "2026-12-17T04:44:19+00:00",
+      "last_success_at": "2026-12-17T04:44:19+00:00",
       "last_data_change_at": "2026-12-15T01:16:14+00:00",
       "first_period": "2013-상반기",
       "latest_period": "2026-상반기",
@@ -2659,9 +2792,10 @@
           "sha256": "ede3c6db920a050a993a3e914fad33d3295d3d6403ee0defd97469887ffeda6b"
         }
       ],
-      "new_rows": 7524,
+      "new_rows": 0,
       "revised_rows": 0,
-      "error": null
+      "error": null,
+      "latest_source_missing": []
     },
     "gyeonggi31/age": {
       "scope": "gyeonggi31",
@@ -2672,10 +2806,10 @@
       "source_url": "https://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=DT_1ES3A03_A01S",
       "frequency": "H",
       "status": "success",
-      "data_changed": true,
+      "data_changed": false,
       "row_count": 11148,
-      "last_attempt_at": "2026-12-15T01:16:14+00:00",
-      "last_success_at": "2026-12-15T01:16:14+00:00",
+      "last_attempt_at": "2026-12-17T04:44:19+00:00",
+      "last_success_at": "2026-12-17T04:44:19+00:00",
       "last_data_change_at": "2026-12-15T01:16:14+00:00",
       "first_period": "2013-상반기",
       "latest_period": "2026-상반기",
@@ -3227,9 +3361,10 @@
           "sha256": "af0bfd945518f8830f38ff1af4a084fd2b13a8d1ccb6e333a95e829066c5b2a9"
         }
       ],
-      "new_rows": 11148,
+      "new_rows": 0,
       "revised_rows": 0,
-      "error": null
+      "error": null,
+      "latest_source_missing": []
     },
     "gyeonggi31/status": {
       "scope": "gyeonggi31",
@@ -3240,10 +3375,10 @@
       "source_url": "https://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=DT_1ES3A07S",
       "frequency": "H",
       "status": "success",
-      "data_changed": true,
+      "data_changed": false,
       "row_count": 4185,
-      "last_attempt_at": "2026-12-15T01:16:14+00:00",
-      "last_success_at": "2026-12-15T01:16:14+00:00",
+      "last_attempt_at": "2026-12-17T04:44:19+00:00",
+      "last_success_at": "2026-12-17T04:44:19+00:00",
       "last_data_change_at": "2026-12-15T01:16:14+00:00",
       "first_period": "2013-상반기",
       "latest_period": "2026-상반기",
@@ -3361,9 +3496,10 @@
           "sha256": "9fa93e404dd27712dc15608051328c4c8628bf691115183ee81252808b5e0357"
         }
       ],
-      "new_rows": 4185,
+      "new_rows": 0,
       "revised_rows": 0,
-      "error": null
+      "error": null,
+      "latest_source_missing": []
     },
     "gyeonggi31/industry": {
       "scope": "gyeonggi31",
@@ -3374,10 +3510,10 @@
       "source_url": "https://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=DT_1ES3A30S",
       "frequency": "H",
       "status": "success",
-      "data_changed": true,
+      "data_changed": false,
       "row_count": 5838,
-      "last_attempt_at": "2026-12-15T01:16:14+00:00",
-      "last_success_at": "2026-12-15T01:16:14+00:00",
+      "last_attempt_at": "2026-12-17T04:44:19+00:00",
+      "last_success_at": "2026-12-17T04:44:19+00:00",
       "last_data_change_at": "2026-12-15T01:16:14+00:00",
       "first_period": "2013-상반기",
       "latest_period": "2026-상반기",
@@ -3495,9 +3631,976 @@
           "sha256": "703d577db7f4479c6c75f946a21fc89edf820108f19908df2a3bd94ef08b0356"
         }
       ],
-      "new_rows": 5838,
+      "new_rows": 0,
       "revised_rows": 0,
-      "error": null
+      "error": null,
+      "latest_source_missing": [
+        {
+          "region_name": "가평군",
+          "indicator_name": "RSE",
+          "category_name": "건설업 (F)"
+        },
+        {
+          "region_name": "가평군",
+          "indicator_name": "RSE",
+          "category_name": "계"
+        },
+        {
+          "region_name": "가평군",
+          "indicator_name": "RSE",
+          "category_name": "광·제조업(BC)"
+        },
+        {
+          "region_name": "가평군",
+          "indicator_name": "RSE",
+          "category_name": "농업 임업 및 어업 (A)"
+        },
+        {
+          "region_name": "가평군",
+          "indicator_name": "RSE",
+          "category_name": "도소매·숙박음식업(GI)"
+        },
+        {
+          "region_name": "가평군",
+          "indicator_name": "RSE",
+          "category_name": "사업·개인·공공서비스 및 기타(EL~U)"
+        },
+        {
+          "region_name": "가평군",
+          "indicator_name": "RSE",
+          "category_name": "전기·운수·통신·금융(DHJK)"
+        },
+        {
+          "region_name": "고양시",
+          "indicator_name": "RSE",
+          "category_name": "건설업 (F)"
+        },
+        {
+          "region_name": "고양시",
+          "indicator_name": "RSE",
+          "category_name": "계"
+        },
+        {
+          "region_name": "고양시",
+          "indicator_name": "RSE",
+          "category_name": "광·제조업(BC)"
+        },
+        {
+          "region_name": "고양시",
+          "indicator_name": "RSE",
+          "category_name": "도소매·숙박음식업(GI)"
+        },
+        {
+          "region_name": "고양시",
+          "indicator_name": "RSE",
+          "category_name": "사업·개인·공공서비스 및 기타(EL~U)"
+        },
+        {
+          "region_name": "고양시",
+          "indicator_name": "RSE",
+          "category_name": "전기·운수·통신·금융(DHJK)"
+        },
+        {
+          "region_name": "과천시",
+          "indicator_name": "RSE",
+          "category_name": "건설업 (F)"
+        },
+        {
+          "region_name": "과천시",
+          "indicator_name": "RSE",
+          "category_name": "계"
+        },
+        {
+          "region_name": "과천시",
+          "indicator_name": "RSE",
+          "category_name": "광·제조업(BC)"
+        },
+        {
+          "region_name": "과천시",
+          "indicator_name": "RSE",
+          "category_name": "도소매·숙박음식업(GI)"
+        },
+        {
+          "region_name": "과천시",
+          "indicator_name": "RSE",
+          "category_name": "사업·개인·공공서비스 및 기타(EL~U)"
+        },
+        {
+          "region_name": "과천시",
+          "indicator_name": "RSE",
+          "category_name": "전기·운수·통신·금융(DHJK)"
+        },
+        {
+          "region_name": "광명시",
+          "indicator_name": "RSE",
+          "category_name": "건설업 (F)"
+        },
+        {
+          "region_name": "광명시",
+          "indicator_name": "RSE",
+          "category_name": "계"
+        },
+        {
+          "region_name": "광명시",
+          "indicator_name": "RSE",
+          "category_name": "광·제조업(BC)"
+        },
+        {
+          "region_name": "광명시",
+          "indicator_name": "RSE",
+          "category_name": "농업 임업 및 어업 (A)"
+        },
+        {
+          "region_name": "광명시",
+          "indicator_name": "RSE",
+          "category_name": "도소매·숙박음식업(GI)"
+        },
+        {
+          "region_name": "광명시",
+          "indicator_name": "RSE",
+          "category_name": "사업·개인·공공서비스 및 기타(EL~U)"
+        },
+        {
+          "region_name": "광명시",
+          "indicator_name": "RSE",
+          "category_name": "전기·운수·통신·금융(DHJK)"
+        },
+        {
+          "region_name": "광명시",
+          "indicator_name": "취업자",
+          "category_name": "농업 임업 및 어업 (A)"
+        },
+        {
+          "region_name": "광주시",
+          "indicator_name": "RSE",
+          "category_name": "건설업 (F)"
+        },
+        {
+          "region_name": "광주시",
+          "indicator_name": "RSE",
+          "category_name": "계"
+        },
+        {
+          "region_name": "광주시",
+          "indicator_name": "RSE",
+          "category_name": "광·제조업(BC)"
+        },
+        {
+          "region_name": "광주시",
+          "indicator_name": "RSE",
+          "category_name": "도소매·숙박음식업(GI)"
+        },
+        {
+          "region_name": "광주시",
+          "indicator_name": "RSE",
+          "category_name": "사업·개인·공공서비스 및 기타(EL~U)"
+        },
+        {
+          "region_name": "광주시",
+          "indicator_name": "RSE",
+          "category_name": "전기·운수·통신·금융(DHJK)"
+        },
+        {
+          "region_name": "구리시",
+          "indicator_name": "RSE",
+          "category_name": "건설업 (F)"
+        },
+        {
+          "region_name": "구리시",
+          "indicator_name": "RSE",
+          "category_name": "계"
+        },
+        {
+          "region_name": "구리시",
+          "indicator_name": "RSE",
+          "category_name": "광·제조업(BC)"
+        },
+        {
+          "region_name": "구리시",
+          "indicator_name": "RSE",
+          "category_name": "도소매·숙박음식업(GI)"
+        },
+        {
+          "region_name": "구리시",
+          "indicator_name": "RSE",
+          "category_name": "사업·개인·공공서비스 및 기타(EL~U)"
+        },
+        {
+          "region_name": "구리시",
+          "indicator_name": "RSE",
+          "category_name": "전기·운수·통신·금융(DHJK)"
+        },
+        {
+          "region_name": "군포시",
+          "indicator_name": "RSE",
+          "category_name": "건설업 (F)"
+        },
+        {
+          "region_name": "군포시",
+          "indicator_name": "RSE",
+          "category_name": "계"
+        },
+        {
+          "region_name": "군포시",
+          "indicator_name": "RSE",
+          "category_name": "광·제조업(BC)"
+        },
+        {
+          "region_name": "군포시",
+          "indicator_name": "RSE",
+          "category_name": "도소매·숙박음식업(GI)"
+        },
+        {
+          "region_name": "군포시",
+          "indicator_name": "RSE",
+          "category_name": "사업·개인·공공서비스 및 기타(EL~U)"
+        },
+        {
+          "region_name": "군포시",
+          "indicator_name": "RSE",
+          "category_name": "전기·운수·통신·금융(DHJK)"
+        },
+        {
+          "region_name": "김포시",
+          "indicator_name": "RSE",
+          "category_name": "건설업 (F)"
+        },
+        {
+          "region_name": "김포시",
+          "indicator_name": "RSE",
+          "category_name": "계"
+        },
+        {
+          "region_name": "김포시",
+          "indicator_name": "RSE",
+          "category_name": "광·제조업(BC)"
+        },
+        {
+          "region_name": "김포시",
+          "indicator_name": "RSE",
+          "category_name": "도소매·숙박음식업(GI)"
+        },
+        {
+          "region_name": "김포시",
+          "indicator_name": "RSE",
+          "category_name": "사업·개인·공공서비스 및 기타(EL~U)"
+        },
+        {
+          "region_name": "김포시",
+          "indicator_name": "RSE",
+          "category_name": "전기·운수·통신·금융(DHJK)"
+        },
+        {
+          "region_name": "남양주시",
+          "indicator_name": "RSE",
+          "category_name": "건설업 (F)"
+        },
+        {
+          "region_name": "남양주시",
+          "indicator_name": "RSE",
+          "category_name": "계"
+        },
+        {
+          "region_name": "남양주시",
+          "indicator_name": "RSE",
+          "category_name": "광·제조업(BC)"
+        },
+        {
+          "region_name": "남양주시",
+          "indicator_name": "RSE",
+          "category_name": "도소매·숙박음식업(GI)"
+        },
+        {
+          "region_name": "남양주시",
+          "indicator_name": "RSE",
+          "category_name": "사업·개인·공공서비스 및 기타(EL~U)"
+        },
+        {
+          "region_name": "남양주시",
+          "indicator_name": "RSE",
+          "category_name": "전기·운수·통신·금융(DHJK)"
+        },
+        {
+          "region_name": "동두천시",
+          "indicator_name": "RSE",
+          "category_name": "건설업 (F)"
+        },
+        {
+          "region_name": "동두천시",
+          "indicator_name": "RSE",
+          "category_name": "계"
+        },
+        {
+          "region_name": "동두천시",
+          "indicator_name": "RSE",
+          "category_name": "광·제조업(BC)"
+        },
+        {
+          "region_name": "동두천시",
+          "indicator_name": "RSE",
+          "category_name": "도소매·숙박음식업(GI)"
+        },
+        {
+          "region_name": "동두천시",
+          "indicator_name": "RSE",
+          "category_name": "사업·개인·공공서비스 및 기타(EL~U)"
+        },
+        {
+          "region_name": "동두천시",
+          "indicator_name": "RSE",
+          "category_name": "전기·운수·통신·금융(DHJK)"
+        },
+        {
+          "region_name": "부천시",
+          "indicator_name": "RSE",
+          "category_name": "건설업 (F)"
+        },
+        {
+          "region_name": "부천시",
+          "indicator_name": "RSE",
+          "category_name": "계"
+        },
+        {
+          "region_name": "부천시",
+          "indicator_name": "RSE",
+          "category_name": "광·제조업(BC)"
+        },
+        {
+          "region_name": "부천시",
+          "indicator_name": "RSE",
+          "category_name": "도소매·숙박음식업(GI)"
+        },
+        {
+          "region_name": "부천시",
+          "indicator_name": "RSE",
+          "category_name": "사업·개인·공공서비스 및 기타(EL~U)"
+        },
+        {
+          "region_name": "부천시",
+          "indicator_name": "RSE",
+          "category_name": "전기·운수·통신·금융(DHJK)"
+        },
+        {
+          "region_name": "성남시",
+          "indicator_name": "RSE",
+          "category_name": "건설업 (F)"
+        },
+        {
+          "region_name": "성남시",
+          "indicator_name": "RSE",
+          "category_name": "계"
+        },
+        {
+          "region_name": "성남시",
+          "indicator_name": "RSE",
+          "category_name": "광·제조업(BC)"
+        },
+        {
+          "region_name": "성남시",
+          "indicator_name": "RSE",
+          "category_name": "도소매·숙박음식업(GI)"
+        },
+        {
+          "region_name": "성남시",
+          "indicator_name": "RSE",
+          "category_name": "사업·개인·공공서비스 및 기타(EL~U)"
+        },
+        {
+          "region_name": "성남시",
+          "indicator_name": "RSE",
+          "category_name": "전기·운수·통신·금융(DHJK)"
+        },
+        {
+          "region_name": "수원시",
+          "indicator_name": "RSE",
+          "category_name": "건설업 (F)"
+        },
+        {
+          "region_name": "수원시",
+          "indicator_name": "RSE",
+          "category_name": "계"
+        },
+        {
+          "region_name": "수원시",
+          "indicator_name": "RSE",
+          "category_name": "광·제조업(BC)"
+        },
+        {
+          "region_name": "수원시",
+          "indicator_name": "RSE",
+          "category_name": "도소매·숙박음식업(GI)"
+        },
+        {
+          "region_name": "수원시",
+          "indicator_name": "RSE",
+          "category_name": "사업·개인·공공서비스 및 기타(EL~U)"
+        },
+        {
+          "region_name": "수원시",
+          "indicator_name": "RSE",
+          "category_name": "전기·운수·통신·금융(DHJK)"
+        },
+        {
+          "region_name": "시흥시",
+          "indicator_name": "RSE",
+          "category_name": "건설업 (F)"
+        },
+        {
+          "region_name": "시흥시",
+          "indicator_name": "RSE",
+          "category_name": "계"
+        },
+        {
+          "region_name": "시흥시",
+          "indicator_name": "RSE",
+          "category_name": "광·제조업(BC)"
+        },
+        {
+          "region_name": "시흥시",
+          "indicator_name": "RSE",
+          "category_name": "도소매·숙박음식업(GI)"
+        },
+        {
+          "region_name": "시흥시",
+          "indicator_name": "RSE",
+          "category_name": "사업·개인·공공서비스 및 기타(EL~U)"
+        },
+        {
+          "region_name": "시흥시",
+          "indicator_name": "RSE",
+          "category_name": "전기·운수·통신·금융(DHJK)"
+        },
+        {
+          "region_name": "안산시",
+          "indicator_name": "RSE",
+          "category_name": "건설업 (F)"
+        },
+        {
+          "region_name": "안산시",
+          "indicator_name": "RSE",
+          "category_name": "계"
+        },
+        {
+          "region_name": "안산시",
+          "indicator_name": "RSE",
+          "category_name": "광·제조업(BC)"
+        },
+        {
+          "region_name": "안산시",
+          "indicator_name": "RSE",
+          "category_name": "도소매·숙박음식업(GI)"
+        },
+        {
+          "region_name": "안산시",
+          "indicator_name": "RSE",
+          "category_name": "사업·개인·공공서비스 및 기타(EL~U)"
+        },
+        {
+          "region_name": "안산시",
+          "indicator_name": "RSE",
+          "category_name": "전기·운수·통신·금융(DHJK)"
+        },
+        {
+          "region_name": "안성시",
+          "indicator_name": "RSE",
+          "category_name": "건설업 (F)"
+        },
+        {
+          "region_name": "안성시",
+          "indicator_name": "RSE",
+          "category_name": "계"
+        },
+        {
+          "region_name": "안성시",
+          "indicator_name": "RSE",
+          "category_name": "광·제조업(BC)"
+        },
+        {
+          "region_name": "안성시",
+          "indicator_name": "RSE",
+          "category_name": "도소매·숙박음식업(GI)"
+        },
+        {
+          "region_name": "안성시",
+          "indicator_name": "RSE",
+          "category_name": "사업·개인·공공서비스 및 기타(EL~U)"
+        },
+        {
+          "region_name": "안성시",
+          "indicator_name": "RSE",
+          "category_name": "전기·운수·통신·금융(DHJK)"
+        },
+        {
+          "region_name": "안양시",
+          "indicator_name": "RSE",
+          "category_name": "건설업 (F)"
+        },
+        {
+          "region_name": "안양시",
+          "indicator_name": "RSE",
+          "category_name": "계"
+        },
+        {
+          "region_name": "안양시",
+          "indicator_name": "RSE",
+          "category_name": "광·제조업(BC)"
+        },
+        {
+          "region_name": "안양시",
+          "indicator_name": "RSE",
+          "category_name": "도소매·숙박음식업(GI)"
+        },
+        {
+          "region_name": "안양시",
+          "indicator_name": "RSE",
+          "category_name": "사업·개인·공공서비스 및 기타(EL~U)"
+        },
+        {
+          "region_name": "안양시",
+          "indicator_name": "RSE",
+          "category_name": "전기·운수·통신·금융(DHJK)"
+        },
+        {
+          "region_name": "양주시",
+          "indicator_name": "RSE",
+          "category_name": "건설업 (F)"
+        },
+        {
+          "region_name": "양주시",
+          "indicator_name": "RSE",
+          "category_name": "계"
+        },
+        {
+          "region_name": "양주시",
+          "indicator_name": "RSE",
+          "category_name": "광·제조업(BC)"
+        },
+        {
+          "region_name": "양주시",
+          "indicator_name": "RSE",
+          "category_name": "도소매·숙박음식업(GI)"
+        },
+        {
+          "region_name": "양주시",
+          "indicator_name": "RSE",
+          "category_name": "사업·개인·공공서비스 및 기타(EL~U)"
+        },
+        {
+          "region_name": "양주시",
+          "indicator_name": "RSE",
+          "category_name": "전기·운수·통신·금융(DHJK)"
+        },
+        {
+          "region_name": "양평군",
+          "indicator_name": "RSE",
+          "category_name": "건설업 (F)"
+        },
+        {
+          "region_name": "양평군",
+          "indicator_name": "RSE",
+          "category_name": "계"
+        },
+        {
+          "region_name": "양평군",
+          "indicator_name": "RSE",
+          "category_name": "광·제조업(BC)"
+        },
+        {
+          "region_name": "양평군",
+          "indicator_name": "RSE",
+          "category_name": "농업 임업 및 어업 (A)"
+        },
+        {
+          "region_name": "양평군",
+          "indicator_name": "RSE",
+          "category_name": "도소매·숙박음식업(GI)"
+        },
+        {
+          "region_name": "양평군",
+          "indicator_name": "RSE",
+          "category_name": "사업·개인·공공서비스 및 기타(EL~U)"
+        },
+        {
+          "region_name": "양평군",
+          "indicator_name": "RSE",
+          "category_name": "전기·운수·통신·금융(DHJK)"
+        },
+        {
+          "region_name": "여주시",
+          "indicator_name": "RSE",
+          "category_name": "건설업 (F)"
+        },
+        {
+          "region_name": "여주시",
+          "indicator_name": "RSE",
+          "category_name": "계"
+        },
+        {
+          "region_name": "여주시",
+          "indicator_name": "RSE",
+          "category_name": "광·제조업(BC)"
+        },
+        {
+          "region_name": "여주시",
+          "indicator_name": "RSE",
+          "category_name": "농업 임업 및 어업 (A)"
+        },
+        {
+          "region_name": "여주시",
+          "indicator_name": "RSE",
+          "category_name": "도소매·숙박음식업(GI)"
+        },
+        {
+          "region_name": "여주시",
+          "indicator_name": "RSE",
+          "category_name": "사업·개인·공공서비스 및 기타(EL~U)"
+        },
+        {
+          "region_name": "여주시",
+          "indicator_name": "RSE",
+          "category_name": "전기·운수·통신·금융(DHJK)"
+        },
+        {
+          "region_name": "연천군",
+          "indicator_name": "RSE",
+          "category_name": "건설업 (F)"
+        },
+        {
+          "region_name": "연천군",
+          "indicator_name": "RSE",
+          "category_name": "계"
+        },
+        {
+          "region_name": "연천군",
+          "indicator_name": "RSE",
+          "category_name": "광·제조업(BC)"
+        },
+        {
+          "region_name": "연천군",
+          "indicator_name": "RSE",
+          "category_name": "농업 임업 및 어업 (A)"
+        },
+        {
+          "region_name": "연천군",
+          "indicator_name": "RSE",
+          "category_name": "도소매·숙박음식업(GI)"
+        },
+        {
+          "region_name": "연천군",
+          "indicator_name": "RSE",
+          "category_name": "사업·개인·공공서비스 및 기타(EL~U)"
+        },
+        {
+          "region_name": "연천군",
+          "indicator_name": "RSE",
+          "category_name": "전기·운수·통신·금융(DHJK)"
+        },
+        {
+          "region_name": "오산시",
+          "indicator_name": "RSE",
+          "category_name": "건설업 (F)"
+        },
+        {
+          "region_name": "오산시",
+          "indicator_name": "RSE",
+          "category_name": "계"
+        },
+        {
+          "region_name": "오산시",
+          "indicator_name": "RSE",
+          "category_name": "광·제조업(BC)"
+        },
+        {
+          "region_name": "오산시",
+          "indicator_name": "RSE",
+          "category_name": "도소매·숙박음식업(GI)"
+        },
+        {
+          "region_name": "오산시",
+          "indicator_name": "RSE",
+          "category_name": "사업·개인·공공서비스 및 기타(EL~U)"
+        },
+        {
+          "region_name": "오산시",
+          "indicator_name": "RSE",
+          "category_name": "전기·운수·통신·금융(DHJK)"
+        },
+        {
+          "region_name": "용인시",
+          "indicator_name": "RSE",
+          "category_name": "건설업 (F)"
+        },
+        {
+          "region_name": "용인시",
+          "indicator_name": "RSE",
+          "category_name": "계"
+        },
+        {
+          "region_name": "용인시",
+          "indicator_name": "RSE",
+          "category_name": "광·제조업(BC)"
+        },
+        {
+          "region_name": "용인시",
+          "indicator_name": "RSE",
+          "category_name": "도소매·숙박음식업(GI)"
+        },
+        {
+          "region_name": "용인시",
+          "indicator_name": "RSE",
+          "category_name": "사업·개인·공공서비스 및 기타(EL~U)"
+        },
+        {
+          "region_name": "용인시",
+          "indicator_name": "RSE",
+          "category_name": "전기·운수·통신·금융(DHJK)"
+        },
+        {
+          "region_name": "의왕시",
+          "indicator_name": "RSE",
+          "category_name": "건설업 (F)"
+        },
+        {
+          "region_name": "의왕시",
+          "indicator_name": "RSE",
+          "category_name": "계"
+        },
+        {
+          "region_name": "의왕시",
+          "indicator_name": "RSE",
+          "category_name": "광·제조업(BC)"
+        },
+        {
+          "region_name": "의왕시",
+          "indicator_name": "RSE",
+          "category_name": "도소매·숙박음식업(GI)"
+        },
+        {
+          "region_name": "의왕시",
+          "indicator_name": "RSE",
+          "category_name": "사업·개인·공공서비스 및 기타(EL~U)"
+        },
+        {
+          "region_name": "의왕시",
+          "indicator_name": "RSE",
+          "category_name": "전기·운수·통신·금융(DHJK)"
+        },
+        {
+          "region_name": "의정부시",
+          "indicator_name": "RSE",
+          "category_name": "건설업 (F)"
+        },
+        {
+          "region_name": "의정부시",
+          "indicator_name": "RSE",
+          "category_name": "계"
+        },
+        {
+          "region_name": "의정부시",
+          "indicator_name": "RSE",
+          "category_name": "광·제조업(BC)"
+        },
+        {
+          "region_name": "의정부시",
+          "indicator_name": "RSE",
+          "category_name": "도소매·숙박음식업(GI)"
+        },
+        {
+          "region_name": "의정부시",
+          "indicator_name": "RSE",
+          "category_name": "사업·개인·공공서비스 및 기타(EL~U)"
+        },
+        {
+          "region_name": "의정부시",
+          "indicator_name": "RSE",
+          "category_name": "전기·운수·통신·금융(DHJK)"
+        },
+        {
+          "region_name": "이천시",
+          "indicator_name": "RSE",
+          "category_name": "건설업 (F)"
+        },
+        {
+          "region_name": "이천시",
+          "indicator_name": "RSE",
+          "category_name": "계"
+        },
+        {
+          "region_name": "이천시",
+          "indicator_name": "RSE",
+          "category_name": "광·제조업(BC)"
+        },
+        {
+          "region_name": "이천시",
+          "indicator_name": "RSE",
+          "category_name": "도소매·숙박음식업(GI)"
+        },
+        {
+          "region_name": "이천시",
+          "indicator_name": "RSE",
+          "category_name": "사업·개인·공공서비스 및 기타(EL~U)"
+        },
+        {
+          "region_name": "이천시",
+          "indicator_name": "RSE",
+          "category_name": "전기·운수·통신·금융(DHJK)"
+        },
+        {
+          "region_name": "파주시",
+          "indicator_name": "RSE",
+          "category_name": "건설업 (F)"
+        },
+        {
+          "region_name": "파주시",
+          "indicator_name": "RSE",
+          "category_name": "계"
+        },
+        {
+          "region_name": "파주시",
+          "indicator_name": "RSE",
+          "category_name": "광·제조업(BC)"
+        },
+        {
+          "region_name": "파주시",
+          "indicator_name": "RSE",
+          "category_name": "도소매·숙박음식업(GI)"
+        },
+        {
+          "region_name": "파주시",
+          "indicator_name": "RSE",
+          "category_name": "사업·개인·공공서비스 및 기타(EL~U)"
+        },
+        {
+          "region_name": "파주시",
+          "indicator_name": "RSE",
+          "category_name": "전기·운수·통신·금융(DHJK)"
+        },
+        {
+          "region_name": "평택시",
+          "indicator_name": "RSE",
+          "category_name": "건설업 (F)"
+        },
+        {
+          "region_name": "평택시",
+          "indicator_name": "RSE",
+          "category_name": "계"
+        },
+        {
+          "region_name": "평택시",
+          "indicator_name": "RSE",
+          "category_name": "광·제조업(BC)"
+        },
+        {
+          "region_name": "평택시",
+          "indicator_name": "RSE",
+          "category_name": "도소매·숙박음식업(GI)"
+        },
+        {
+          "region_name": "평택시",
+          "indicator_name": "RSE",
+          "category_name": "사업·개인·공공서비스 및 기타(EL~U)"
+        },
+        {
+          "region_name": "평택시",
+          "indicator_name": "RSE",
+          "category_name": "전기·운수·통신·금융(DHJK)"
+        },
+        {
+          "region_name": "포천시",
+          "indicator_name": "RSE",
+          "category_name": "건설업 (F)"
+        },
+        {
+          "region_name": "포천시",
+          "indicator_name": "RSE",
+          "category_name": "계"
+        },
+        {
+          "region_name": "포천시",
+          "indicator_name": "RSE",
+          "category_name": "광·제조업(BC)"
+        },
+        {
+          "region_name": "포천시",
+          "indicator_name": "RSE",
+          "category_name": "농업 임업 및 어업 (A)"
+        },
+        {
+          "region_name": "포천시",
+          "indicator_name": "RSE",
+          "category_name": "도소매·숙박음식업(GI)"
+        },
+        {
+          "region_name": "포천시",
+          "indicator_name": "RSE",
+          "category_name": "사업·개인·공공서비스 및 기타(EL~U)"
+        },
+        {
+          "region_name": "포천시",
+          "indicator_name": "RSE",
+          "category_name": "전기·운수·통신·금융(DHJK)"
+        },
+        {
+          "region_name": "하남시",
+          "indicator_name": "RSE",
+          "category_name": "건설업 (F)"
+        },
+        {
+          "region_name": "하남시",
+          "indicator_name": "RSE",
+          "category_name": "계"
+        },
+        {
+          "region_name": "하남시",
+          "indicator_name": "RSE",
+          "category_name": "광·제조업(BC)"
+        },
+        {
+          "region_name": "하남시",
+          "indicator_name": "RSE",
+          "category_name": "도소매·숙박음식업(GI)"
+        },
+        {
+          "region_name": "하남시",
+          "indicator_name": "RSE",
+          "category_name": "사업·개인·공공서비스 및 기타(EL~U)"
+        },
+        {
+          "region_name": "하남시",
+          "indicator_name": "RSE",
+          "category_name": "전기·운수·통신·금융(DHJK)"
+        },
+        {
+          "region_name": "화성시",
+          "indicator_name": "RSE",
+          "category_name": "건설업 (F)"
+        },
+        {
+          "region_name": "화성시",
+          "indicator_name": "RSE",
+          "category_name": "계"
+        },
+        {
+          "region_name": "화성시",
+          "indicator_name": "RSE",
+          "category_name": "광·제조업(BC)"
+        },
+        {
+          "region_name": "화성시",
+          "indicator_name": "RSE",
+          "category_name": "도소매·숙박음식업(GI)"
+        },
+        {
+          "region_name": "화성시",
+          "indicator_name": "RSE",
+          "category_name": "사업·개인·공공서비스 및 기타(EL~U)"
+        },
+        {
+          "region_name": "화성시",
+          "indicator_name": "RSE",
+          "category_name": "전기·운수·통신·금융(DHJK)"
+        }
+      ]
     },
     "gyeonggi31/occupation": {
       "scope": "gyeonggi31",
@@ -3508,10 +4611,10 @@
       "source_url": "https://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=DT_1ES3A31S",
       "frequency": "H",
       "status": "success",
-      "data_changed": true,
+      "data_changed": false,
       "row_count": 5844,
-      "last_attempt_at": "2026-12-15T07:13:21+00:00",
-      "last_success_at": "2026-12-15T07:13:21+00:00",
+      "last_attempt_at": "2026-12-17T04:44:19+00:00",
+      "last_success_at": "2026-12-17T04:44:19+00:00",
       "last_data_change_at": "2026-12-15T07:13:21+00:00",
       "first_period": "2013-상반기",
       "latest_period": "2026-상반기",
@@ -3629,7 +4732,7 @@
           "sha256": "47ab0e1a6b97ed904e8ba180f482ae5d9f811bd0edf9dc37f794384172fdaa40"
         }
       ],
-      "new_rows": 5844,
+      "new_rows": 0,
       "revised_rows": 0,
       "error": null,
       "latest_source_missing": [
