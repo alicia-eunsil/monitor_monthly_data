@@ -1640,6 +1640,12 @@ def _render_dataset(
 
 _require_access_gate()
 
+if st.sidebar.radio("작업 공간", ("고용 모니터링", "내 연구실")) == "내 연구실":
+    from src.features.research_view import render_research
+
+    render_research()
+    st.stop()
+
 git_meta = _latest_git_commit_meta()
 st.markdown(
     (
