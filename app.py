@@ -1650,7 +1650,6 @@ with st.container(border=True):
         "이용할 작업 공간", ("고용 모니터링", "내 연구실"), index=None,
         horizontal=True, key="active_workspace", label_visibility="collapsed",
     )
-    st.caption("고용 모니터링에서만 경제활동인구 자료를 불러옵니다. 저장한 기사를 보려면 내 연구실을 선택하세요.")
 if workspace is None:
     st.stop()
 
