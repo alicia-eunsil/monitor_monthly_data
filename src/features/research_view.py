@@ -25,18 +25,22 @@ def render_research():
     try:
         inbox=Inbox(token)
         rows=inbox.articles()
-        query=st.text_input("기사 제목·주소 검색").strip().casefold()
-        index={item["id"]:item for item in rows if query in (item["title"]+" "+item["url"]).casefold()}
-        if not index:
-            st.info("검색 결과가 없습니다." if query else "아직 저장된 기사가 없습니다.")
-            return
-        ident=st.selectbox("기사 수집함",list(index),format_func=lambda key:index[key]["title"])
-        row=index[ident]
-        state=inbox.state(row)
-        st.link_button("원문 기사",row["url"])
-        status="분석 완료" if state["result"] else "링크만 저장" if not row["body"] else "PC 분석 대기" if state["allowed"] else "AI 미허용"
-        st.caption(f"{row['saved']} · {status}")
+        with st.container(border=True):
+            st.subheader("기사 수집함")
+            st.caption("빨간 핀으로 저장한 기사 목록입니다. 한 편을 선택하면 그 기사의 원문과 분석 상태를 볼 수 있습니다.")
+            query=st.text_input("기사 제목·주소 검색").strip().casefold()
+            index={item["id"]:item for item in rows if query in (item["title"]+" "+item["url"]).casefold()}
+            if not index:
+                st.info("검색 결과가 없습니다." if query else "아직 저장된 기사가 없습니다.")
+                return
+            ident=st.selectbox("읽을 기사 선택",list(index),format_func=lambda key:index[key]["title"])
+            row=index[ident]
+            state=inbox.state(row)
+            st.link_button("선택한 기사 원문 열기",row["url"])
+            status="분석 완료" if state["result"] else "링크만 저장" if not row["body"] else "PC 분석 대기" if state["allowed"] else "AI 미허용"
+            st.caption(f"{row['saved']} · {status}")
         if state["result"]:
+            st.subheader("선택한 기사의 AI 분석")
             result=state["result"]
             for key,label in (("summary","핵심 내용"),("statistics","통계 수치"),("attributed_sources","기사 인용 출처 · 미검증"),
                               ("significance","시사점"),("application","업무 적용")):
@@ -48,8 +52,14 @@ def render_research():
                 source=next((entry for entry in rows if entry["id"]==item["id"]),None)
                 if source:
                     st.link_button(f"분석 근거 #{source['id']}",source["url"])
-        for other in related(rows,row)[:3]:
-            st.link_button(f"관련 기사 #{other['id']}: {other['title']}",other["url"])
+        with st.container(border=True):
+            st.subheader("함께 읽을 과거 기사")
+            st.caption("지금 고른 기사보다 먼저 저장한 기사 중, 제목과 본문 앞부분에서 같은 단어가 많이 나온 순으로 최대 3편을 보여줍니다. 웹에서 새로 검색한 결과는 아닙니다.")
+            matches=related(rows,row)[:3]
+            if not matches:
+                st.info("먼저 저장한 기사 중 겹치는 단어가 있는 기사가 아직 없습니다.")
+            for other in matches:
+                st.link_button(f"원문 열기 · {other['title']}",other["url"])
         password=setting("RESEARCH_OWNER_PASSWORD")
         write=setting("RESEARCH_OWNER_TOKEN")
         if password and write:

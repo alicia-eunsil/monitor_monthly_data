@@ -1640,12 +1640,18 @@ def _render_dataset(
 
 _require_access_gate()
 
-workspace = st.radio(
-    "작업 공간 선택", ("고용 모니터링", "내 연구실"), index=None,
-    horizontal=True, key="active_workspace",
+st.markdown(
+    '<h2 style="background:#164b50;color:white;border-radius:0.65rem;'
+    'padding:0.65rem 1rem;margin:0;font-size:1.25rem">작업 공간 선택</h2>',
+    unsafe_allow_html=True,
 )
+with st.container(border=True):
+    workspace = st.radio(
+        "이용할 작업 공간", ("고용 모니터링", "내 연구실"), index=None,
+        horizontal=True, key="active_workspace", label_visibility="collapsed",
+    )
+    st.caption("고용 모니터링에서만 경제활동인구 자료를 불러옵니다. 저장한 기사를 보려면 내 연구실을 선택하세요.")
 if workspace is None:
-    st.info("이용할 작업 공간을 선택하세요. 경제활동인구 자료는 ‘고용 모니터링’을 선택한 후에만 불러옵니다.")
     st.stop()
 
 if workspace == "내 연구실":
