@@ -97,3 +97,21 @@ class ReportTests(unittest.TestCase):
         self.assertFalse(app.exception)
         self.assertEqual([tab.label for tab in app.tabs],["종합 해석과 근거","주로 활용한 데이터"],str(app))
         self.assertIn("경제활동인구조사 · 인용 기사 1건 · 식별된 발표 1건",[item.label for item in app.expander])
+
+    def test_reader_shows_previews_and_switches_sections(self):
+        from streamlit.testing.v1 import AppTest
+
+        detail="첫 번째 발견입니다. 후속 설명은 근거와 함께 읽습니다."
+        finding={"text":detail,"articles":[1,1]}
+        job={"id":3,"report":{"trends":[finding,finding],"limits":[{"text":"비교 기준이 다릅니다.","articles":[1]}],"next_questions":[]}}
+        code="from src.features.collection_view import render_findings\nrender_findings("+ascii(job)+","+ascii({1:article(1)})+")"
+        app=AppTest.from_string(code).run()
+        self.assertFalse(app.exception)
+        self.assertNotIn("후속 설명",app.markdown[0].value)
+        self.assertIn(detail,app.expander[0].markdown[0].value)
+        self.assertEqual(app.expander[0].label,"01 자세히 보기 · 근거 기사 1건")
+        app.radio[0].set_value("해석 시 유의점").run()
+        self.assertIn("비교 기준",app.markdown[0].value)
+        app.radio[0].set_value("업무 적용·후속 질문").run()
+        self.assertFalse(app.expander)
+        self.assertTrue(app.caption)

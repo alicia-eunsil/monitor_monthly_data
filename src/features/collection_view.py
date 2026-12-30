@@ -1,8 +1,39 @@
 import hmac
+from html import escape
+import re
 import streamlit as st
 
 from src.services.github_inbox import Inbox
 from src.services.inbox_report import cards_for, inventory, jobs, request_report, snapshot, UNKNOWN
+
+
+def preview(text):
+    first=re.split(r"(?<=[.!?。])\s+|\n+",text.strip(),maxsplit=1)[0]
+    if len(first)<=140:
+        return first
+    shortened=first[:140].rsplit(" ",1)[0].rstrip()
+    return shortened+"…"
+
+
+def render_findings(job,cards):
+    sections={"핵심 발견":"trends","해석 시 유의점":"limits","업무 적용·후속 질문":"next_questions"}
+    section=st.radio("읽을 내용",list(sections),horizontal=True,key=f"reading_{job['id']}")
+    findings=job["report"][sections[section]]
+    if not findings:
+        st.caption("이 보고서에는 해당 항목이 없습니다.")
+        return
+    for number,item in enumerate(findings,1):
+        full=item["text"].strip()
+        lead=preview(full)
+        sources=[cards[ident] for ident in dict.fromkeys(item["articles"]) if ident in cards]
+        st.markdown(f"<p><strong>{number:02d} · {escape(lead)}</strong></p>",unsafe_allow_html=True)
+        with st.expander(f"{number:02d} 자세히 보기 · 근거 기사 {len(sources)}건"):
+            if lead!=full:
+                st.markdown(f"<p>{escape(full)}</p>",unsafe_allow_html=True)
+            if not sources:
+                st.caption("표시할 근거 기사 링크가 없습니다.")
+            for card in sources:
+                st.link_button(f"기사 #{card['id']} · {card['title']}",card["url"])
 
 
 def render_collection(inbox,rows,write,password):
@@ -13,8 +44,6 @@ def render_collection(inbox,rows,write,password):
         st.caption(f"저장 {len(rows)}건 · 본문 또는 발췌문 {len(entries)}건 · 내용 없는 기사 {len(rows)-len(entries)}건 제외")
         if not entries:
             st.info("전체 분석을 요청하려면 기사 본문이나 발췌문을 한 건 이상 저장하세요. 링크만으로는 분석할 수 없습니다.")
-        elif current and current["status"]=="complete":
-            st.info("현재 수집함의 전체 분석이 완료됐습니다. 아래에서 보고서를 확인하세요.")
         if current and current["status"]=="pending":
             st.info("PC 분석 대기 또는 처리 중입니다. PC 작업자가 완료한 뒤 결과를 새로고침하세요.")
         if st.button("결과 새로고침",key="refresh_collection"):
@@ -50,19 +79,10 @@ def render_collection(inbox,rows,write,password):
         groups=inventory(cards.values())
         reading,usage=st.tabs(["종합 해석과 근거","주로 활용한 데이터"])
         with reading:
-            for field,label in (("trends","기사들을 함께 읽으면"),("limits","비교의 한계와 데이터 공백"),("next_questions","업무 적용과 후속 질문")):
-                st.markdown(f"**{label}**")
-                for item in job["report"][field]:
-                    st.text(item["text"])
-                    for ident in dict.fromkeys(item["articles"]):
-                        if ident in cards:
-                            card=cards[ident]
-                            st.text(f"근거 #{ident} · "+card["title"])
-                            st.write(card["url"])
+            render_findings(job,cards)
         with usage:
-            st.caption("기사 수는 같은 기사 내 중복 인용을 제외합니다. 발표 수는 기사에 적힌 기관·발표명·발표일이 모두 같은 경우 한 건으로 셉니다. 원자료를 직접 검증한 횟수는 아닙니다.")
             with_source=sum(bool(card["sources"]) for card in cards.values())
-            st.write(f"데이터 인용을 찾은 기사 {with_source}건 · 인용을 찾지 못한 기사 {len(cards)-with_source}건")
+            st.caption(f"데이터 인용 기사 {with_source}건 / 전체 {len(cards)}건 · 자료명을 펼치면 기사별 근거를 볼 수 있어요.")
             for group in groups:
                 count=len(group["articles"])
                 releases=len(group["releases"])
@@ -79,3 +99,5 @@ def render_collection(inbox,rows,write,password):
                         st.text("발표: "+(use["release_title"] or "미확인")+" / "+(use["release_date"] or "미확인"))
                         if use["source_url"]:
                             st.text("기사에 기재된 원자료 주소: "+use["source_url"])
+            with st.expander("집계 기준"):
+                st.write("같은 기사 안의 중복 인용은 한 건으로 셉니다. 기관·발표명·발표일이 모두 같으면 같은 발표입니다. 기사에 적힌 내용을 집계한 것으로 원자료를 독립 검증한 결과는 아닙니다.")
