@@ -10,8 +10,11 @@ def render_collection(inbox,rows,write,password):
     history=jobs(inbox)
     current=next((item for item in history if item["snapshot"]==key and item["status"] in {"pending","complete"}),None)
     with st.container(border=True):
-        st.subheader("수집함 전체 분석")
         st.caption(f"저장 {len(rows)}건 · 본문 또는 발췌문 {len(entries)}건 · 내용 없는 기사 {len(rows)-len(entries)}건 제외")
+        if not entries:
+            st.info("전체 분석을 요청하려면 기사 본문이나 발췌문을 한 건 이상 저장하세요. 링크만으로는 분석할 수 없습니다.")
+        elif current and current["status"]=="complete":
+            st.info("현재 수집함의 전체 분석이 완료됐습니다. 아래에서 보고서를 확인하세요.")
         if current and current["status"]=="pending":
             st.info("PC 분석 대기 또는 처리 중입니다. PC 작업자가 완료한 뒤 결과를 새로고침하세요.")
         if st.button("결과 새로고침",key="refresh_collection"):

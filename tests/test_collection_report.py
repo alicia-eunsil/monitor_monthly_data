@@ -17,6 +17,18 @@ def source():
 
 
 class ReportTests(unittest.TestCase):
+    def test_research_heading_visible_without_connection(self):
+        from streamlit.testing.v1 import AppTest
+
+        code="from src.features.research_view import render_research\nrender_research()"
+        for token in ("","test"):
+            with self.subTest(configured=bool(token)),patch("src.features.research_view.setting",return_value=token),patch(
+                    "src.features.research_view.Inbox",side_effect=RuntimeError("offline")):
+                app=AppTest.from_string(code).run(timeout=30)
+                self.assertFalse(app.exception)
+                self.assertIn("수집함 전체 분석",[item.value for item in app.subheader])
+                self.assertTrue(app.error if token else app.info)
+
     def test_distinguish_article_counts_releases_and_unknowns(self):
         detail=source()
         groups=reports.inventory([{"id":1,"sources":[detail,detail]},

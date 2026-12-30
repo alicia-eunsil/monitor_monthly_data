@@ -19,6 +19,7 @@ def setting(name):
 
 def render_research():
     st.title("내 연구실")
+    st.subheader("수집함 전체 분석")
     token=setting("RESEARCH_READ_TOKEN")
     if not token:
         st.info("아직 웹 수집함을 연결하지 않았습니다. 앱 관리자가 Streamlit Secrets에 RESEARCH_READ_TOKEN을 설정해야 합니다.")
@@ -26,7 +27,10 @@ def render_research():
     try:
         inbox=Inbox(token)
         rows=inbox.articles()
-        render_collection(inbox,rows,setting("RESEARCH_OWNER_TOKEN"),setting("RESEARCH_OWNER_PASSWORD"))
+        try:
+            render_collection(inbox,rows,setting("RESEARCH_OWNER_TOKEN"),setting("RESEARCH_OWNER_PASSWORD"))
+        except (RuntimeError,ValueError,requests.RequestException):
+            st.warning("전체 분석 요청 또는 보고서를 불러오지 못했습니다. GitHub 연결과 수집함 접근 권한을 확인한 뒤 다시 시도하세요.")
         with st.container(border=True):
             st.subheader("기사 수집함")
             st.caption("빨간 핀으로 저장한 기사 목록입니다. 한 편을 선택하면 그 기사의 원문과 분석 상태를 볼 수 있습니다.")
