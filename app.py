@@ -1640,7 +1640,15 @@ def _render_dataset(
 
 _require_access_gate()
 
-if st.sidebar.radio("작업 공간", ("고용 모니터링", "내 연구실")) == "내 연구실":
+workspace = st.radio(
+    "작업 공간 선택", ("고용 모니터링", "내 연구실"), index=None,
+    horizontal=True, key="active_workspace",
+)
+if workspace is None:
+    st.info("이용할 작업 공간을 선택하세요. 경제활동인구 자료는 ‘고용 모니터링’을 선택한 후에만 불러옵니다.")
+    st.stop()
+
+if workspace == "내 연구실":
     from src.features.research_view import render_research
 
     render_research()
