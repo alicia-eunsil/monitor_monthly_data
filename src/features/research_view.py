@@ -5,6 +5,7 @@ import requests
 import streamlit as st
 
 from src.services.github_inbox import Inbox, related
+from src.features.collection_view import render_collection
 
 
 def setting(name):
@@ -25,6 +26,7 @@ def render_research():
     try:
         inbox=Inbox(token)
         rows=inbox.articles()
+        render_collection(inbox,rows,setting("RESEARCH_OWNER_TOKEN"),setting("RESEARCH_OWNER_PASSWORD"))
         with st.container(border=True):
             st.subheader("기사 수집함")
             st.caption("빨간 핀으로 저장한 기사 목록입니다. 한 편을 선택하면 그 기사의 원문과 분석 상태를 볼 수 있습니다.")
@@ -37,7 +39,7 @@ def render_research():
             row=index[ident]
             state=inbox.state(row)
             st.link_button("선택한 기사 원문 열기",row["url"])
-            status="분석 완료" if state["result"] else "링크만 저장" if not row["body"] else "PC 분석 대기" if state["allowed"] else "AI 미허용"
+            status="개별 분석 완료" if state["result"] else "링크만 저장" if not row["body"] else "개별 분석 허용" if state["allowed"] else "개별 분석 미허용"
             st.caption(f"{row['saved']} · {status}")
         if state["result"]:
             st.subheader("선택한 기사의 AI 분석")
