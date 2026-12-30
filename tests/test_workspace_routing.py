@@ -23,12 +23,12 @@ class WorkspaceRoutingTests(TestCase):
             loader.assert_not_called()
             research.assert_not_called()
 
-            app.radio(key="active_workspace").set_value("내 연구실").run()
+            app.radio(key="active_workspace").set_value("기사 분석 연구실").run()
             app.run()
             self.assertFalse(app.exception)
             research.assert_called()
             loader.assert_not_called()
 
-            app.radio(key="active_workspace").set_value("고용 모니터링").run()
+            app.radio(key="active_workspace").set_value("경제활동인구 모니터링").run()
             self.assertFalse(app.exception)
             loader.assert_called_once()
