@@ -18,7 +18,7 @@ def setting(name):
 
 
 def render_research():
-    st.title("기사 분석 연구실")
+    st.title("리서치 노트")
     st.subheader("수집함 전체 분석")
     token=setting("RESEARCH_READ_TOKEN")
     if not token:

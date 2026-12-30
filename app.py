@@ -1647,7 +1647,7 @@ st.markdown(
 )
 with st.container(border=True):
     workspace = st.radio(
-        "이용할 작업 공간", ("경제활동인구 모니터링", "기사 분석 연구실"), index=None,
+        "이용할 작업 공간", ("경제활동인구 모니터링", "리서치 노트"), index=None,
         horizontal=True, key="active_workspace", label_visibility="collapsed",
     )
 if workspace is None:
@@ -1657,7 +1657,7 @@ if workspace is None:
     )
     st.stop()
 
-if workspace == "기사 분석 연구실":
+if workspace == "리서치 노트":
     from src.features.research_view import render_research
 
     render_research()
