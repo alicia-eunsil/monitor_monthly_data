@@ -1641,7 +1641,7 @@ def _render_dataset(
 _require_access_gate()
 
 st.markdown(
-    '<h2 style="background:#164b50;color:white;border-radius:0.65rem;'
+    '<h2 style="background:#f5eee1;color:#58483f;border-radius:0.65rem;'
     'padding:0.65rem 1rem;margin:0;font-size:1.25rem">작업 공간 선택</h2>',
     unsafe_allow_html=True,
 )
