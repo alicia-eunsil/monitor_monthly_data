@@ -43,15 +43,15 @@ def render_collection(inbox,rows,write,password):
     with st.container(border=True):
         st.caption(f"저장 {len(rows)}건 · 본문 또는 발췌문 {len(entries)}건 · 내용 없는 기사 {len(rows)-len(entries)}건 제외")
         if not entries:
-            st.info("전체 분석을 요청하려면 기사 본문이나 발췌문을 한 건 이상 저장하세요. 링크만으로는 분석할 수 없습니다.")
-        if current and current["status"]=="pending":
-            st.info("PC 분석 대기 또는 처리 중입니다. PC 작업자가 완료한 뒤 결과를 새로고침하세요.")
-        if st.button("결과 새로고침",key="refresh_collection"):
-            st.rerun()
+            st.info("① 기사 저장 · 크롬 핀으로 본문이나 발췌문을 한 건 이상 저장하세요. 링크만으로는 분석할 수 없습니다.")
+        elif current and current["status"]=="pending":
+            st.info("③ 요청 접수됨 · 바탕화면의 ‘내 연구실 분석’을 더블클릭하세요. 이미 실행 중이면 기다렸다가 완료 메시지가 나오면 여기서 ‘결과 새로고침’을 누르세요.")
+        elif current:
+            st.success("④ 분석 완료 · 아래 ‘완료된 보고서’에서 결과를 읽으세요. PC 작업자를 다시 켤 필요가 없습니다.")
         if entries and not current:
             if write and password:
-                with st.expander("담당자 · 전체 분석 요청"):
-                    st.caption("요청 시점에 본문·발췌문이 있는 모든 기사를 PC Codex에 전달합니다. 개별 기사 허용 여부와 별도의 일괄 동의이며 개인 메모·이후 추가된 기사는 제외합니다.")
+                with st.expander("② 종합 보고서 요청 (담당자)",expanded=True):
+                    st.caption("현재 본문·발췌문이 있는 기사 전체를 PC Codex에 전달합니다. 개인 메모와 이후 추가된 기사는 제외합니다. 아래에서 한 번 동의하면 기사마다 따로 허용할 필요가 없습니다.")
                     with st.form("authorize_snapshot_"+key):
                         entered=st.text_input("전체 분석 담당자 비밀번호",type="password")
                         consent=st.checkbox(f"표시된 {len(entries)}건의 AI 전달에 동의합니다.")
@@ -63,6 +63,8 @@ def render_collection(inbox,rows,write,password):
                                 st.warning("담당자 비밀번호와 전달 동의를 확인하세요.")
             else:
                 st.caption("분석 요청에는 담당자 토큰과 비밀번호 설정이 필요합니다.")
+        if st.button("결과 새로고침",key="refresh_collection"):
+            st.rerun()
         if not current and history and history[0]["status"]=="changed":
             st.warning("요청 후 기사 내용이 바뀌어 이전 요청을 중단했습니다. 현재 범위로 다시 요청하세요.")
         completed=[item for item in history if item["status"]=="complete"]

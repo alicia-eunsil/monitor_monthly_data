@@ -20,6 +20,7 @@ def setting(name):
 def render_research():
     st.title("리서치 노트")
     st.subheader("수집함 전체 분석")
+    st.markdown("① 크롬 핀으로 기사 저장 → ② 웹에서 종합 보고서 요청 → ③ PC에서 작업자 실행 → ④ 웹에서 결과 확인")
     token=setting("RESEARCH_READ_TOKEN")
     if not token:
         st.info("아직 웹 수집함을 연결하지 않았습니다. 앱 관리자가 Streamlit Secrets에 RESEARCH_READ_TOKEN을 설정해야 합니다.")
@@ -69,11 +70,12 @@ def render_research():
         password=setting("RESEARCH_OWNER_PASSWORD")
         write=setting("RESEARCH_OWNER_TOKEN")
         if password and write:
-            with st.expander("담당자 전용 · 분석 허용 및 개인 메모"):
+            with st.expander("선택 기능 · 기사 한 편 분석 및 개인 메모 (담당자)"):
+                st.caption("지금 선택한 기사 한 편만 따로 분석하거나 메모할 때 사용하세요. 종합 보고서를 만들 때는 이곳에서 허용할 필요가 없습니다.")
                 entered=st.text_input("담당자 비밀번호",type="password")
                 if not entered or not hmac.compare_digest(entered.encode(),password.encode()):
                     return
-                if row["body"] and st.button("AI 전달 취소" if state["allowed"] else "AI 전달 허용"):
+                if row["body"] and st.button("이 기사만 분석 허용 취소" if state["allowed"] else "이 기사만 분석 허용"):
                     Inbox(write).event(ident,kind="consent",allowed=not state["allowed"])
                     st.rerun()
                 for note in state["notes"]:

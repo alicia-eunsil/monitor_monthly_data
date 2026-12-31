@@ -17,6 +17,21 @@ def source():
 
 
 class ReportTests(unittest.TestCase):
+    def test_next_step_matches_collection_status(self):
+        from streamlit.testing.v1 import AppTest
+
+        rows=[article(1)]
+        key=reports.snapshot(rows)[1]
+        code="from src.features.collection_view import render_collection\nrender_collection(None,"+ascii(rows)+",'write','password')"
+        with patch("src.features.collection_view.jobs",return_value=[]) as jobs:
+            app=AppTest.from_string(code).run()
+            self.assertIn("② 종합 보고서 요청 (담당자)",[item.label for item in app.expander])
+            jobs.return_value=[{"id":2,"snapshot":key,"status":"pending"}]
+            app.run()
+            self.assertIn("내 연구실 분석",app.info[0].value)
+            self.assertFalse(app.checkbox)
+            self.assertFalse(app.exception)
+
     def test_research_heading_visible_without_connection(self):
         from streamlit.testing.v1 import AppTest
 
