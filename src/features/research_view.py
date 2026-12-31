@@ -18,7 +18,6 @@ def setting(name):
 
 
 def render_research():
-    st.title("리서치 노트")
     st.subheader("수집함 전체 분석")
     st.markdown("① 크롬 핀으로 기사 저장 → ② 웹에서 종합 보고서 요청 → ③ PC에서 작업자 실행 → ④ 웹에서 결과 확인")
     token=setting("RESEARCH_READ_TOKEN")

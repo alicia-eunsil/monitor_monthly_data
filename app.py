@@ -1640,7 +1640,8 @@ def _render_dataset(
 
 _require_access_gate()
 
-if st.session_state.get("active_workspace") is None:
+selected_workspace = st.session_state.get("active_workspace")
+if selected_workspace is None:
     st.markdown(
         '<h2 style="background:#e5e7eb;color:#30343b;border-radius:0.65rem;'
         'padding:0.65rem 1rem;margin:0;font-size:1.25rem">Working Space</h2>',
@@ -1648,13 +1649,22 @@ if st.session_state.get("active_workspace") is None:
     )
     workspace_nav = st.container(border=True)
 else:
-    st.markdown(
-        "<style>.st-key-active_workspace [role=radiogroup] {"
-        "background:rgba(128,128,128,.09);border-radius:.4rem;"
-        "padding:.15rem .65rem;align-items:center;flex-wrap:wrap;}</style>",
+    heading, workspace_nav = st.columns([3, 2], vertical_alignment="center")
+    commit_label = ""
+    if selected_workspace == "경제활동인구 모니터링":
+        git_meta = _latest_git_commit_meta()
+        commit_label = (
+            "<small style='font-size:.85rem;font-weight:500;color:#777'>"
+            f"(Commit: {git_meta['sha']} | {git_meta['committed_at']})</small>"
+        )
+    heading.markdown(
+        "<style>[data-testid=stHorizontalBlock]:has(#workspace-heading) [role=radiogroup] {"
+        "width:fit-content;max-width:100%;margin-left:auto;justify-content:flex-end;"
+        "background:rgba(128,128,128,.09);border-radius:.4rem;padding:.15rem .65rem;"
+        "align-items:center;flex-wrap:wrap;}</style>"
+        f"<h1 id='workspace-heading' style='margin:0;padding:.25rem 0'>{selected_workspace} {commit_label}</h1>",
         unsafe_allow_html=True,
     )
-    workspace_nav = st
 workspace = workspace_nav.radio(
     "이용할 작업 공간", ("경제활동인구 모니터링", "리서치 노트"), index=None,
     horizontal=True, key="active_workspace", label_visibility="collapsed",
@@ -1671,17 +1681,6 @@ if workspace == "리서치 노트":
 
     render_research()
     st.stop()
-
-git_meta = _latest_git_commit_meta()
-st.markdown(
-    (
-        "<h1 style='margin:0;'>경제활동인구 모니터링 "
-        f"<span style='font-size:0.50em; font-weight:500; color:#9ca3af;'>"
-        f"(Commit: {git_meta.get('sha', '-')} | {git_meta.get('committed_at', '-')})"
-        "</span></h1>"
-    ),
-    unsafe_allow_html=True,
-)
 
 with st.sidebar:
     st.subheader("데이터 제어")
