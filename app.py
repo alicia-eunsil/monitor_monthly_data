@@ -69,7 +69,13 @@ st.set_page_config(
 
 st.markdown(
     """
-<style>
+<style id="monitor-base-styles">
+.block-container:has(#workspace-heading) {
+  padding-top: 4rem;
+}
+.block-container:has(#workspace-heading) :is(.element-container, [data-testid="stElementContainer"]):has(#monitor-base-styles) {
+  display: none;
+}
 .stApp {
   font-family: "Malgun Gothic", "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
 }
