@@ -1,5 +1,7 @@
 import hmac
 import os
+from datetime import datetime, timedelta, timezone
+from hashlib import sha256
 
 import requests
 import streamlit as st
@@ -33,18 +35,27 @@ def render_research():
             st.warning("전체 분석 요청 또는 보고서를 불러오지 못했습니다. GitHub 연결과 수집함 접근 권한을 확인한 뒤 다시 시도하세요.")
         with st.container(border=True):
             st.subheader("기사 수집함")
-            st.caption("빨간 핀으로 저장한 기사 목록입니다. 기사를 선택하면 원문과 관련 기사를 볼 수 있습니다.")
+            st.caption("최신 수집순 · 바로가기를 누르면 원문이 열립니다. 관련 기사나 개인 메모를 보려면 행을 선택하세요.")
             query=st.text_input("기사 제목·주소 검색").strip().casefold()
-            index={item["id"]:item for item in rows if query in (item["title"]+" "+item["url"]).casefold()}
-            if not index:
+            visible=sorted((item for item in rows if query in (item["title"]+" "+item["url"]).casefold()),
+                           key=lambda item:(item["saved"],item["id"]),reverse=True)
+            if not visible:
                 st.info("검색 결과가 없습니다." if query else "아직 저장된 기사가 없습니다.")
                 return
-            ident=st.selectbox("읽을 기사 선택",list(index),format_func=lambda key:index[key]["title"])
-            row=index[ident]
+            kst=timezone(timedelta(hours=9))
+            records=[{"수집일":datetime.fromisoformat(item["saved"].replace("Z","+00:00")).astimezone(kst).date(),
+                      "기사 제목":item["title"],"바로가기":item["url"]} for item in visible]
+            list_key=sha256(",".join(str(item["id"]) for item in visible).encode()).hexdigest()
+            selection=st.dataframe(records,use_container_width=True,hide_index=True,
+                                   column_config={"수집일":st.column_config.DateColumn(format="YYYY-MM-DD"),
+                                                  "기사 제목":st.column_config.TextColumn(width="large"),
+                                                  "바로가기":st.column_config.LinkColumn(display_text="원문 보기")},
+                                   key="article_list_"+list_key,on_select="rerun",selection_mode="single-row")
+            if not selection.selection.rows:
+                return
+            row=visible[selection.selection.rows[0]]
+            ident=row["id"]
             state=inbox.state(row)
-            st.link_button("선택한 기사 원문 열기",row["url"])
-            status="본문·발췌문 저장" if row["body"] else "링크만 저장"
-            st.caption(f"{row['saved']} · {status}")
         if state["result"]:
             st.subheader("선택한 기사의 AI 분석")
             result=state["result"]

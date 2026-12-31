@@ -17,6 +17,27 @@ def source():
 
 
 class ReportTests(unittest.TestCase):
+    def test_inbox_lists_articles_and_filters_without_loading_details(self):
+        from streamlit.testing.v1 import AppTest
+
+        rows=[article(1)|{"saved":"2026-12-29T16:00:00Z"},
+              article(2)|{"saved":"2026-12-30T16:00:00Z"}]
+        with patch("src.features.research_view.setting",return_value="test"),patch(
+                "src.features.research_view.Inbox") as factory,patch("src.features.research_view.render_collection"):
+            inbox=factory.return_value
+            inbox.articles.return_value=rows
+            app=AppTest.from_string("from src.features.research_view import render_research\nrender_research()").run()
+            self.assertFalse(app.exception)
+            table=app.dataframe[0].value
+            self.assertEqual(list(table.columns),["수집일","기사 제목","바로가기"])
+            self.assertEqual(table["기사 제목"].tolist(),["기사 2","기사 1"])
+            self.assertEqual(str(table["수집일"][0]),"2026-12-31")
+            app.text_input[0].input("org/1").run()
+            self.assertEqual(app.dataframe[0].value["바로가기"].tolist(),[rows[0]["url"]])
+            app.text_input[0].input("없는 기사").run()
+            self.assertFalse(app.dataframe)
+            inbox.state.assert_not_called()
+
     def test_next_step_matches_collection_status(self):
         from streamlit.testing.v1 import AppTest
 
