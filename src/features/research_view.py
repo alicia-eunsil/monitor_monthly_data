@@ -34,7 +34,7 @@ def render_research():
             st.warning("전체 분석 요청 또는 보고서를 불러오지 못했습니다. GitHub 연결과 수집함 접근 권한을 확인한 뒤 다시 시도하세요.")
         with st.container(border=True):
             st.subheader("기사 수집함")
-            st.caption("빨간 핀으로 저장한 기사 목록입니다. 한 편을 선택하면 그 기사의 원문과 분석 상태를 볼 수 있습니다.")
+            st.caption("빨간 핀으로 저장한 기사 목록입니다. 기사를 선택하면 원문과 관련 기사를 볼 수 있습니다.")
             query=st.text_input("기사 제목·주소 검색").strip().casefold()
             index={item["id"]:item for item in rows if query in (item["title"]+" "+item["url"]).casefold()}
             if not index:
@@ -44,7 +44,7 @@ def render_research():
             row=index[ident]
             state=inbox.state(row)
             st.link_button("선택한 기사 원문 열기",row["url"])
-            status="개별 분석 완료" if state["result"] else "링크만 저장" if not row["body"] else "개별 분석 허용" if state["allowed"] else "개별 분석 미허용"
+            status="본문·발췌문 저장" if row["body"] else "링크만 저장"
             st.caption(f"{row['saved']} · {status}")
         if state["result"]:
             st.subheader("선택한 기사의 AI 분석")
@@ -70,14 +70,11 @@ def render_research():
         password=setting("RESEARCH_OWNER_PASSWORD")
         write=setting("RESEARCH_OWNER_TOKEN")
         if password and write:
-            with st.expander("선택 기능 · 기사 한 편 분석 및 개인 메모 (담당자)"):
-                st.caption("지금 선택한 기사 한 편만 따로 분석하거나 메모할 때 사용하세요. 종합 보고서를 만들 때는 이곳에서 허용할 필요가 없습니다.")
+            with st.expander("개인 메모 (담당자)"):
+                st.caption("선택한 기사에 대한 생각을 기록하세요. 메모는 AI에 전달되지 않습니다.")
                 entered=st.text_input("담당자 비밀번호",type="password")
                 if not entered or not hmac.compare_digest(entered.encode(),password.encode()):
                     return
-                if row["body"] and st.button("이 기사만 분석 허용 취소" if state["allowed"] else "이 기사만 분석 허용"):
-                    Inbox(write).event(ident,kind="consent",allowed=not state["allowed"])
-                    st.rerun()
                 for note in state["notes"]:
                     st.text(note)
                 with st.form(f"note_{ident}",clear_on_submit=True):

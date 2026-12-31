@@ -51,7 +51,7 @@ def render_collection(inbox,rows,write,password):
         if entries and not current:
             if write and password:
                 with st.expander("② 종합 보고서 요청 (담당자)",expanded=True):
-                    st.caption("현재 본문·발췌문이 있는 기사 전체를 PC Codex에 전달합니다. 개인 메모와 이후 추가된 기사는 제외합니다. 아래에서 한 번 동의하면 기사마다 따로 허용할 필요가 없습니다.")
+                    st.caption("현재 본문·발췌문이 있는 기사 전체를 PC Codex에 전달합니다. 개인 메모와 이후 추가된 기사는 제외합니다.")
                     with st.form("authorize_snapshot_"+key):
                         entered=st.text_input("전체 분석 담당자 비밀번호",type="password")
                         consent=st.checkbox(f"표시된 {len(entries)}건의 AI 전달에 동의합니다.")
