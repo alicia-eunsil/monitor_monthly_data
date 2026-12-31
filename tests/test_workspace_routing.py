@@ -20,10 +20,13 @@ class WorkspaceRoutingTests(TestCase):
             app.button[0].click().run()
             self.assertFalse(app.exception)
             self.assertIsNone(app.radio(key="active_workspace").value)
+            self.assertTrue(any("Working Space</h2>" in item.value for item in app.markdown))
             loader.assert_not_called()
             research.assert_not_called()
 
             app.radio(key="active_workspace").set_value("리서치 노트").run()
+            self.assertFalse(any("Working Space</h2>" in item.value for item in app.markdown))
+            self.assertEqual(app.radio(key="active_workspace").value,"리서치 노트")
             app.run()
             self.assertFalse(app.exception)
             research.assert_called()
@@ -31,4 +34,8 @@ class WorkspaceRoutingTests(TestCase):
 
             app.radio(key="active_workspace").set_value("경제활동인구 모니터링").run()
             self.assertFalse(app.exception)
+            loader.assert_called_once()
+            app.radio(key="active_workspace").set_value("리서치 노트").run()
+            self.assertFalse(app.exception)
+            self.assertEqual(app.radio(key="active_workspace").value,"리서치 노트")
             loader.assert_called_once()

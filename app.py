@@ -1640,16 +1640,25 @@ def _render_dataset(
 
 _require_access_gate()
 
-st.markdown(
-    '<h2 style="background:#e5e7eb;color:#30343b;border-radius:0.65rem;'
-    'padding:0.65rem 1rem;margin:0;font-size:1.25rem">Working Space</h2>',
-    unsafe_allow_html=True,
-)
-with st.container(border=True):
-    workspace = st.radio(
-        "이용할 작업 공간", ("경제활동인구 모니터링", "리서치 노트"), index=None,
-        horizontal=True, key="active_workspace", label_visibility="collapsed",
+if st.session_state.get("active_workspace") is None:
+    st.markdown(
+        '<h2 style="background:#e5e7eb;color:#30343b;border-radius:0.65rem;'
+        'padding:0.65rem 1rem;margin:0;font-size:1.25rem">Working Space</h2>',
+        unsafe_allow_html=True,
     )
+    workspace_nav = st.container(border=True)
+else:
+    st.markdown(
+        "<style>.st-key-active_workspace [role=radiogroup] {"
+        "background:rgba(128,128,128,.09);border-radius:.4rem;"
+        "padding:.15rem .65rem;align-items:center;flex-wrap:wrap;}</style>",
+        unsafe_allow_html=True,
+    )
+    workspace_nav = st
+workspace = workspace_nav.radio(
+    "이용할 작업 공간", ("경제활동인구 모니터링", "리서치 노트"), index=None,
+    horizontal=True, key="active_workspace", label_visibility="collapsed",
+)
 if workspace is None:
     st.markdown(
         "<style>.stApp {background-color:color-mix(in srgb, var(--background-color) 92%, gray);}</style>",
